@@ -30,13 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SCL-01",
-      "status": "通过",
-      "actual": "管理员登录后调用 POST /recordTemplate/queryTemplateByPage 返回 success=true、totalCount=7，list 含 OAI-20量表等 7 条量表模板；量表题目存于 record_problem（91 条），无量表与题目关联表、无维度与分值字段。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7b22a6a19231af829f1fbb189c6b1003",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -60,13 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-SCL-01",
-      "status": "通过",
-      "actual": "默认分页加载：管理员登录后调用 POST /recordTemplate/queryTemplateByPage 返回 success=true、totalCount=7，list 含 OAI-20量表等 7 条量表模板；量表题目存于 record_problem（91 条），无量表与题目关联表、无维度与分值字段。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "311ab5b623b9a14334bb0bdf21560b50",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -90,13 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-SCL-01",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 title、type，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "50313db34bc7f2eff4ba6b8aaf01e73e",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -121,14 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SCL-02",
-      "status": "未通过",
-      "actual": "addTemplate 写入 record_template，未校验名称 2-50 字符与本科室唯一，适用病种与说明字段未建模。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "236d4f68a8a354bb518d66a4665cf81b",
-      "bugId": "326"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-005",
@@ -151,14 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-SCL-02",
-      "status": "未通过",
-      "actual": "addTemplate 未校验量表名称、适用病种必填，空名称可保存，addProblem 题干为空也可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9b12287452bbe13378fc096abba07779",
-      "bugId": "327"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-006",
@@ -181,14 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-SCL-02",
-      "status": "未通过",
-      "actual": "量表名称无 2-50 字符校验，选项无 2-20 项校验，分值字段未建模，无 0-100 分值范围校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f39a1c94cfbc8039a5a90679411b8b0c",
-      "bugId": "328"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-007",
@@ -211,14 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-SCL-02",
-      "status": "未通过",
-      "actual": "addTemplate 与 addProblem 均无幂等与防重，连续提交生成多条记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4fabe5f4fea44c5e5467ebc376a94c00",
-      "bugId": "329"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-008",
@@ -242,14 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SCL-03",
-      "status": "未通过",
-      "actual": "updateTemplate 直接覆盖，启用中量表名称可随意修改且不记录日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "191da424f8c150dae10fc6515b387300",
-      "bugId": "330"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-009",
@@ -272,14 +272,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-SCL-03",
-      "status": "未通过",
-      "actual": "addTemplate 未校验量表名称、适用病种必填，空名称可保存，addProblem 题干为空也可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "691ded8d485c28c9f2d45d071b2612de",
-      "bugId": "331"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-010",
@@ -302,14 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-SCL-03",
-      "status": "未通过",
-      "actual": "量表名称无 2-50 字符校验，选项无 2-20 项校验，分值字段未建模，无 0-100 分值范围校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5c2547be89e9fc0da4f926b09ad48bfb",
-      "bugId": "332"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-011",
@@ -332,14 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-SCL-03",
-      "status": "未通过",
-      "actual": "addTemplate 与 addProblem 均无幂等与防重，连续提交生成多条记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "62a10e3dfb2cb81c7e15f9992fdfc7d2",
-      "bugId": "333"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-012",
@@ -363,14 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SCL-04",
-      "status": "未通过",
-      "actual": "无量表复制接口，无法携带题目与选项生成副本。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b7635c6271584abf0adaeabb20b3a75b",
-      "bugId": "334"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-013",
@@ -394,14 +394,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SCL-05",
-      "status": "未通过",
-      "actual": "recordProblem/addProblem 未校验选项 2-20 项与题干 200 字符上限，无题型「量表评分」、分值与维度字段。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e02bb08f53d73ae6bdf09b834e1d765b",
-      "bugId": "335"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-014",
@@ -424,14 +424,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-SCL-05",
-      "status": "未通过",
-      "actual": "addTemplate 未校验量表名称、适用病种必填，空名称可保存，addProblem 题干为空也可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "955e054a49b3ba1859954c9c2894d002",
-      "bugId": "336"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-015",
@@ -454,14 +454,14 @@
         "列表条数不变"
       ],
       "trace": "F-SCL-05",
-      "status": "未通过",
-      "actual": "量表名称无 2-50 字符校验，选项无 2-20 项校验，分值字段未建模，无 0-100 分值范围校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "036d2dab7c7c4d7d6d6362a31e234fa5",
-      "bugId": "337"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-016",
@@ -484,14 +484,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-SCL-05",
-      "status": "未通过",
-      "actual": "addTemplate 与 addProblem 均无幂等与防重，连续提交生成多条记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1245f3455bf3421c90cf60702902967c",
-      "bugId": "338"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-017",
@@ -515,14 +515,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SCL-06",
-      "status": "未通过",
-      "actual": "无顺序号字段与排序接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b4670bae420103cd838420abad89354a",
-      "bugId": "339"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-018",
@@ -545,14 +545,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-SCL-06",
-      "status": "未通过",
-      "actual": "addTemplate 未校验量表名称、适用病种必填，空名称可保存，addProblem 题干为空也可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9072e6fcf10889db0dce1ca0d87c9ecd",
-      "bugId": "340"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-019",
@@ -575,14 +575,14 @@
         "列表条数不变"
       ],
       "trace": "F-SCL-06",
-      "status": "未通过",
-      "actual": "量表名称无 2-50 字符校验，选项无 2-20 项校验，分值字段未建模，无 0-100 分值范围校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6e946ca3fea54c670a2d4b33c79a5327",
-      "bugId": "341"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-020",
@@ -605,14 +605,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-SCL-06",
-      "status": "未通过",
-      "actual": "addTemplate 与 addProblem 均无幂等与防重，连续提交生成多条记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6b1bb5d1dc5b7bbded6aa4da6cf738a3",
-      "bugId": "342"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-021",
@@ -636,14 +636,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SCL-07",
-      "status": "未通过",
-      "actual": "recordTemplate 无启停状态字段与状态接口，停用后不可被新问卷引用的约束未实现。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f58440535749679146af8a7604cdc9e3",
-      "bugId": "343"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-022",
@@ -666,13 +666,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-SCL-07",
-      "status": "跳过",
-      "actual": "量表无启停双态接口（仅模板类型与审核类字段），本轮跳过停用类用例。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5790f810f3bbb1b3f0aa0bc0a5efc850",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -696,14 +696,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-SCL-07",
-      "status": "未通过",
-      "actual": "量表删除走 deleteTemplate，量表题目删除走 deleteProblem，均为物理删除，无逻辑删除字段与引用拦截。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:22:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7b8a004180a216bee59dea8a62c9e35d",
-      "bugId": "344"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-024",
@@ -727,14 +727,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SCL-08",
-      "status": "未通过",
-      "actual": "量表无维度、计分方式与分值字段，无计分规则配置与得分换算逻辑。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8f6a5487cfd2edee2c8bbfbd19fa38bc",
-      "bugId": "345"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-025",
@@ -757,14 +757,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-SCL-08",
-      "status": "未通过",
-      "actual": "addTemplate 未校验量表名称、适用病种必填，空名称可保存，addProblem 题干为空也可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8589c119c8b43a455d70f8d4769e8845",
-      "bugId": "346"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-026",
@@ -787,14 +787,14 @@
         "列表条数不变"
       ],
       "trace": "F-SCL-08",
-      "status": "未通过",
-      "actual": "量表名称无 2-50 字符校验，选项无 2-20 项校验，分值字段未建模，无 0-100 分值范围校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a89c3d32e18c3ff8dd5939c7ec9198ed",
-      "bugId": "347"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-027",
@@ -817,14 +817,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-SCL-08",
-      "status": "未通过",
-      "actual": "addTemplate 与 addProblem 均无幂等与防重，连续提交生成多条记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "200cf09ed6a965b1b3d69ba70abbc8ce",
-      "bugId": "348"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-028",
@@ -848,14 +848,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SCL-09",
-      "status": "未通过",
-      "actual": "deleteProblem 物理删除且无引用拦截，被问卷引用的题目可直接删除。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cf075f9fc4caa9aca655038fa847e6a5",
-      "bugId": "349"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-029",
@@ -878,13 +878,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-SCL-09",
-      "status": "跳过",
-      "actual": "量表无启停双态接口（仅模板类型与审核类字段），本轮跳过停用类用例。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "efad88f98aa7454c007a0f0233bdbe85",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -908,14 +908,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-SCL-09",
-      "status": "未通过",
-      "actual": "量表删除走 deleteTemplate，量表题目删除走 deleteProblem，均为物理删除，无逻辑删除字段与引用拦截。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5c62cf2b1012eda4e09d42a0c3bee40f",
-      "bugId": "350"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-031",
@@ -939,14 +939,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SCL-10",
-      "status": "未通过",
-      "actual": "无引用计数与引用拦截逻辑。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "63836e94d604acf5a3bd5f02d069e132",
-      "bugId": "351"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-032",
@@ -969,14 +969,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "addTemplate 未校验量表名称、适用病种必填，空名称可保存，addProblem 题干为空也可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7d1f14d60af38fe71c56c6c356ee2187",
-      "bugId": "352"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-033",
@@ -999,14 +999,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "量表名称无本科室唯一校验，同名校验缺失；量表内题目顺序号未建模，重复顺序无法判定。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a2f7a69de94f54b6378583997d036eae",
-      "bugId": "353"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-034",
@@ -1029,14 +1029,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "量表名称无 2-50 字符校验，选项无 2-20 项校验，分值字段未建模，无 0-100 分值范围校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c04a46a4f48d54dcf08102eba6de0255",
-      "bugId": "354"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-035",
@@ -1059,14 +1059,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "接口仅校验登录态，未限制计分规则配置与启停操作的角色，越权不返回 403。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "72994b05435436961a73f81734586c80",
-      "bugId": "355"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-036",
@@ -1089,14 +1089,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "未校验病种与量表状态，已停用量表或无效病种可继续被引用。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d21f634c8198b0b3e88f9cd88c3d2253",
-      "bugId": "356"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-037",
@@ -1119,14 +1119,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "addTemplate 与 addProblem 均无幂等与防重，连续提交生成多条记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a602e5bfbf19d792291d92a8c951d940",
-      "bugId": "357"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-038",
@@ -1149,14 +1149,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "异常场景「被引用题目删除（题目已被问卷或随访任务引用）」：量表规则未在接口层落实（无名称唯一、无复制、无分值、无计分、物理删除）（POST /recordTemplate/queryTemplateByPage）。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:23:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "411fcb1c188827e935c8f0898f2e7d74",
-      "bugId": "358"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-039",
@@ -1179,14 +1179,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "单选只配 1 个选项也可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6cbe82fba8369260d0aeb8dc674e3117",
-      "bugId": "359"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-040",
@@ -1208,13 +1208,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未携带令牌调用 POST /recordTemplate/queryTemplateByPage 返回 {\"success\":false,\"code\":\"LOGIN_ERROR\",\"message\":\"token为空\"}，业务数据未返回；未登录访问前端业务路由跳转登录页，通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f06da4e303132baf7d75327e12e6a686",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1237,13 +1237,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：系统仅内置管理员账号 15088889999（249970706），无普通医护与患者账号，无法构造跨角色越权；代码核查见接口仅校验登录态、未按数据归属过滤，越权风险已在规则类用例中记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9bfcb8bf385dbb07c53ecedfd864103e",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1265,13 +1265,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "12e408948c1fdddfed21a7ca868cb05c",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1293,13 +1293,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9c05daa9c46a80d0600527f568baaffe",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1321,13 +1321,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行 50 条操作日志抽查，系统目前仅记录登录与少量业务日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d619a082c3e3c3c6ebe928854c8941c5",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1349,13 +1349,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：仅在本机 Windows 桌面浏览器验证接口与页面，未覆盖 Chrome 与 Edge 多版本分辨率矩阵。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b37cfa52ce2ca922e6bd450432a41778",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1376,14 +1376,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-SCL-01",
-      "status": "未通过",
-      "actual": "验收未达成：量表名称唯一、复制携带题目、分值校验、计分规则与引用拦截均未实现；实测接口 POST /recordTemplate/queryTemplateByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a0cb5abf33dddb913bbe7c492b22ffca",
-      "bugId": "360"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-047",
@@ -1403,14 +1403,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-SCL-02",
-      "status": "未通过",
-      "actual": "验收未达成：量表名称唯一、复制携带题目、分值校验、计分规则与引用拦截均未实现；实测接口 POST /recordTemplate/queryTemplateByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8c13ed3e179e47e9d28670d5f1f69bcc",
-      "bugId": "361"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-048",
@@ -1430,14 +1430,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-SCL-03",
-      "status": "未通过",
-      "actual": "验收未达成：量表名称唯一、复制携带题目、分值校验、计分规则与引用拦截均未实现；实测接口 POST /recordTemplate/queryTemplateByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ce8078a79e4c91fc301c9fb95712f23c",
-      "bugId": "362"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-049",
@@ -1457,14 +1457,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-SCL-04",
-      "status": "未通过",
-      "actual": "验收未达成：量表名称唯一、复制携带题目、分值校验、计分规则与引用拦截均未实现；实测接口 POST /recordTemplate/queryTemplateByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "802415276c731a13a9e9335243d0cd35",
-      "bugId": "363"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-050",
@@ -1484,14 +1484,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-SCL-05",
-      "status": "未通过",
-      "actual": "验收未达成：量表名称唯一、复制携带题目、分值校验、计分规则与引用拦截均未实现；实测接口 POST /recordTemplate/queryTemplateByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "fcbcf460785b137e46c21808e964ac3c",
-      "bugId": "364"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-051",
@@ -1511,14 +1511,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-SCL-06",
-      "status": "未通过",
-      "actual": "验收未达成：量表名称唯一、复制携带题目、分值校验、计分规则与引用拦截均未实现；实测接口 POST /recordTemplate/queryTemplateByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "30e14515d05460c2b6916e9e243e80f0",
-      "bugId": "365"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-052",
@@ -1539,14 +1539,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SCL-01",
-      "status": "未通过",
-      "actual": "规则未落实：量表规则未在接口层落实（无名称唯一、无复制、无分值、无计分、物理删除）；对照规则「量表名称必填，长度 2-50 字符，在本科室范围…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "899d1fa44c53b09209950c0faf97cff2",
-      "bugId": "366"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-053",
@@ -1567,14 +1567,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SCL-02",
-      "status": "未通过",
-      "actual": "规则未落实：量表规则未在接口层落实（无名称唯一、无复制、无分值、无计分、物理删除）；对照规则「量表状态取草稿、启用、已停用三值；停用后不可被新…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:24:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "67cd3459239347b947b4ff08574bb3fb",
-      "bugId": "367"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-054",
@@ -1595,14 +1595,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SCL-03",
-      "status": "未通过",
-      "actual": "规则未落实：量表规则未在接口层落实（无名称唯一、无复制、无分值、无计分、物理删除）；对照规则「复制量表生成新量表，携带全部题目、选项与分值，副…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:25:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "aeed64412becb281bfbf23d8dca5a60c",
-      "bugId": "368"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-055",
@@ -1623,14 +1623,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SCL-04",
-      "status": "未通过",
-      "actual": "规则未落实：量表规则未在接口层落实（无名称唯一、无复制、无分值、无计分、物理删除）；对照规则「量表题目题干必填，长度 2-200 字符；选择题…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:25:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "07f67d77a73d789a4024a1a33e59f953",
-      "bugId": "369"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-056",
@@ -1651,14 +1651,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SCL-05",
-      "status": "未通过",
-      "actual": "规则未落实：量表规则未在接口层落实（无名称唯一、无复制、无分值、无计分、物理删除）；对照规则「量表得分按各记分项分值累加，换算为 0-100 …」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:25:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "87ea483a913c184c87061886de983c87",
-      "bugId": "370"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-057",
@@ -1679,14 +1679,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SCL-06",
-      "status": "未通过",
-      "actual": "规则未落实：量表规则未在接口层落实（无名称唯一、无复制、无分值、无计分、物理删除）；对照规则「同一量表内题目顺序号取 1-100 整数且不重复…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:25:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9ece565578f1f6b0690c1b35207e03d6",
-      "bugId": "371"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-058",
@@ -1707,14 +1707,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SCL-07",
-      "status": "未通过",
-      "actual": "规则未落实：量表规则未在接口层落实（无名称唯一、无复制、无分值、无计分、物理删除）；对照规则「被问卷或随访任务引用的量表题目不可删除，可停用；…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:25:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d968234d6360342a98e623601348880e",
-      "bugId": "372"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-059",
@@ -1735,14 +1735,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SCL-08",
-      "status": "未通过",
-      "actual": "规则未落实：量表规则未在接口层落实（无名称唯一、无复制、无分值、无计分、物理删除）；对照规则「量表与量表题目删除采用逻辑删除，删除后列表默认不…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:25:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "903df52f050368e4e46a94c63b05dc47",
-      "bugId": "373"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-060",
@@ -1763,14 +1763,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SCL-09",
-      "status": "未通过",
-      "actual": "规则未落实：量表规则未在接口层落实（无名称唯一、无复制、无分值、无计分、物理删除）；对照规则「仅科室负责人与授权医护可维护量表与题目，其他角色…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:25:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ac5b6ffd01f6bec0c546ce4183cd0bb6",
-      "bugId": "374"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SCL-061",
@@ -1791,14 +1791,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SCL-10",
-      "status": "未通过",
-      "actual": "规则未落实：量表规则未在接口层落实（无名称唯一、无复制、无分值、无计分、物理删除）；对照规则「量表与题目操作均写入操作日志，记录操作人、时间、…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:25:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "eea9305501a30d92aaf552ee5195ca84",
-      "bugId": "375"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     }
   ],
   "qualityGate": [

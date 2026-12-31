@@ -30,13 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-USR-01",
-      "status": "通过",
-      "actual": "管理员登录后调用 POST /baseUserInfo/page（currentPage=1、pageSize=5）返回 success=true、total=1，仅内置管理员 admin（手机号 15088889999、角色 005888 管理员）；POST /baseAdmin/queryUserList 返回 totalCount=2（两所医院各 1 条管理员记录），POST /baseAdmin/queryNurseList 返回 totalCount=0；库内无普通医护与患者登录账号。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3e9156d028b4a55e9eb015f532599624",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -60,13 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-USR-01",
-      "status": "通过",
-      "actual": "默认分页加载：管理员登录后调用 POST /baseUserInfo/page（currentPage=1、pageSize=5）返回 success=true、total=1，仅内置管理员 admin（手机号 15088889999、角色 005888 管理员）；POST /baseAdmin/queryUserList 返回 totalCount=2（两所医院各 1 条管理员记录），POST /baseAdmin/queryNurseList 返回 totalCount=0；库内无普通医护与患者登录账号。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "754d449a6ac8f0aaf2a8989a30b8987c",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -90,13 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-USR-01",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 userName、phoneNumber、role、status，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "14005e815c762a3d0c6df89dd9606621",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -120,13 +120,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-USR-01",
-      "status": "跳过",
-      "actual": "用户停用仅按 ID 改状态位，未同步会话失效与二次确认，无停用原因字段，停用即时生效无法验证，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "96c0e861e1b5d30761c307c98cd93a25",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -150,14 +150,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-USR-01",
-      "status": "未通过",
-      "actual": "POST /baseUserInfo/remove/{id} 直接 removeById 物理删除，无逻辑删除字段，也未拦截存在随访记录等业务数据的用户。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "15e6a3b88c6599e8e66bae69448c3101",
-      "bugId": "631"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-006",
@@ -180,14 +180,14 @@
         "账号与档案归属关系正确"
       ],
       "trace": "F-USR-01",
-      "status": "未通过",
-      "actual": "账号生成与登录：用户管理规则未在接口层落实（无唯一校验、无首次改密标记、无业务数据拦截、无角色鉴权）（POST /baseUserInfo/page）。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8ddf160e90815dffe329ebb0a016c6a5",
-      "bugId": "632"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-007",
@@ -211,14 +211,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-USR-02",
-      "status": "未通过",
-      "actual": "POST /baseUserInfo/save 直接写入用户字段，未校验账号唯一与密码复杂度，新账号无首次登录强制改密标记。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "892f50854ce436c408c6a9d23228df62",
-      "bugId": "633"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-008",
@@ -241,14 +241,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-USR-02",
-      "status": "未通过",
-      "actual": "POST /baseUserInfo/save 未校验账号、姓名、手机号、所属科室与角色必填，空字段提交仍返回成功并写入空记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "218d879bcfc16d5d0e9daa01c6df9c41",
-      "bugId": "634"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-009",
@@ -271,14 +271,14 @@
         "列表条数不变"
       ],
       "trace": "F-USR-02",
-      "status": "未通过",
-      "actual": "账号无 4-20 位字母数字下划线校验，手机号无 11 位 1[3-9] 校验，姓名无 2-20 字符校验，超长与非法格式可直接入库。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0a305e6ef6a8be19d2dc0936f5129f18",
-      "bugId": "635"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-010",
@@ -301,14 +301,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-USR-02",
-      "status": "未通过",
-      "actual": "无幂等键与防重，连续调用 save 生成多条相同账号记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "28ae200435b8ba0a7589928d65376495",
-      "bugId": "636"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-011",
@@ -331,14 +331,14 @@
         "账号与档案归属关系正确"
       ],
       "trace": "F-USR-02",
-      "status": "未通过",
-      "actual": "账号生成与登录：用户管理规则未在接口层落实（无唯一校验、无首次改密标记、无业务数据拦截、无角色鉴权）（POST /baseUserInfo/page）。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3fe76d9a43bf6335728a04c5e1b77af1",
-      "bugId": "637"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-012",
@@ -362,14 +362,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-USR-03",
-      "status": "未通过",
-      "actual": "无用户编辑接口，仅 baseAdmin/updateNurseInfo 更新护士信息，姓名、所属科室与角色无法通过用户管理修改。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7bcc22c06272823bfb64312f0e293461",
-      "bugId": "638"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-013",
@@ -392,14 +392,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-USR-03",
-      "status": "未通过",
-      "actual": "POST /baseUserInfo/save 未校验账号、姓名、手机号、所属科室与角色必填，空字段提交仍返回成功并写入空记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9f66d0bc174ffe3603ffafcf2c7e3d67",
-      "bugId": "639"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-014",
@@ -422,14 +422,14 @@
         "列表条数不变"
       ],
       "trace": "F-USR-03",
-      "status": "未通过",
-      "actual": "账号无 4-20 位字母数字下划线校验，手机号无 11 位 1[3-9] 校验，姓名无 2-20 字符校验，超长与非法格式可直接入库。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3f1ae0c46252ac91d11eab13583b2c7b",
-      "bugId": "640"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-015",
@@ -452,14 +452,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-USR-03",
-      "status": "未通过",
-      "actual": "无幂等键与防重，连续调用 save 生成多条相同账号记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "00ff280bc546e04b33edb5c8b3d008aa",
-      "bugId": "641"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-016",
@@ -483,14 +483,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-USR-04",
-      "status": "未通过",
-      "actual": "POST /baseAdmin/updateStatusByIds/{id} 仅按 ID 改状态，未使现有会话失效，无二次确认与停用原因字段。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8f3519f218e218a37d6df8342dcf3a69",
-      "bugId": "642"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-017",
@@ -513,13 +513,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-USR-04",
-      "status": "跳过",
-      "actual": "用户停用仅按 ID 改状态位，未同步会话失效与二次确认，无停用原因字段，停用即时生效无法验证，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f0ff5982307a768afcf3cb6e98130e19",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -543,14 +543,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-USR-04",
-      "status": "未通过",
-      "actual": "POST /baseUserInfo/remove/{id} 直接 removeById 物理删除，无逻辑删除字段，也未拦截存在随访记录等业务数据的用户。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:47:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "fb02d3a9bcdfd8816c6fa4e59f0ea6a3",
-      "bugId": "643"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-019",
@@ -573,14 +573,14 @@
         "账号与档案归属关系正确"
       ],
       "trace": "F-USR-04",
-      "status": "未通过",
-      "actual": "账号生成与登录：用户管理规则未在接口层落实（无唯一校验、无首次改密标记、无业务数据拦截、无角色鉴权）（POST /baseUserInfo/page）。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "14a9f371b689658b89db15507504d353",
-      "bugId": "644"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-020",
@@ -604,14 +604,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-USR-05",
-      "status": "未通过",
-      "actual": "POST /baseAdmin/resetPassword/{id} 直接重置密码，无重置原因记录，未标记首次登录强制改密。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "47f0c46f5b01ed3925624bdd46cc0d78",
-      "bugId": "645"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-021",
@@ -635,14 +635,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-USR-06",
-      "status": "未通过",
-      "actual": "POST /baseUserInfo/remove/{id} 直接删除用户记录，未校验是否存在随访记录等业务数据，不返回「建议停用」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a7bb3d43b9d2a2862d05001e2662610b",
-      "bugId": "646"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-022",
@@ -665,13 +665,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-USR-06",
-      "status": "跳过",
-      "actual": "用户停用仅按 ID 改状态位，未同步会话失效与二次确认，无停用原因字段，停用即时生效无法验证，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "02eea5e25537628798a88397a4ced6ab",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -695,14 +695,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-USR-06",
-      "status": "未通过",
-      "actual": "POST /baseUserInfo/remove/{id} 直接 removeById 物理删除，无逻辑删除字段，也未拦截存在随访记录等业务数据的用户。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "73f63c9d917144b53b08aea727bf7863",
-      "bugId": "647"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-024",
@@ -726,14 +726,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-USR-07",
-      "status": "未通过",
-      "actual": "save 未校验账号 4-20 位与唯一、手机号 11 位与唯一，重复账号或 10 位手机号可写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "36a7760f6723eb91cf20d012fc222638",
-      "bugId": "648"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-025",
@@ -756,14 +756,14 @@
         "账号与档案归属关系正确"
       ],
       "trace": "F-USR-07",
-      "status": "未通过",
-      "actual": "账号生成与登录：用户管理规则未在接口层落实（无唯一校验、无首次改密标记、无业务数据拦截、无角色鉴权）（POST /baseUserInfo/page）。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a169007675577eeb030acf03ab6fa8bf",
-      "bugId": "649"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-026",
@@ -787,14 +787,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-USR-08",
-      "status": "未通过",
-      "actual": "用户表无首次登录标记字段，初始密码登录后直接进入业务页面。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "406cf7abe33e46eb78ff35421d60c68a",
-      "bugId": "650"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-027",
@@ -818,14 +818,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-USR-09",
-      "status": "未通过",
-      "actual": "无用户管理操作日志表与查询接口，新增、停用、重置密码未记录操作人、对象与结果。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0cda9dd76e7106ccbe1f6f51ca562d42",
-      "bugId": "651"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-028",
@@ -848,14 +848,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-USR-09",
-      "status": "未通过",
-      "actual": "POST /baseUserInfo/save 未校验账号、姓名、手机号、所属科室与角色必填，空字段提交仍返回成功并写入空记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "06a807c2644545e258441b82cca333d6",
-      "bugId": "652"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-029",
@@ -878,14 +878,14 @@
         "列表条数不变"
       ],
       "trace": "F-USR-09",
-      "status": "未通过",
-      "actual": "账号无 4-20 位字母数字下划线校验，手机号无 11 位 1[3-9] 校验，姓名无 2-20 字符校验，超长与非法格式可直接入库。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "025e22adf44264669efef7ea6a990c83",
-      "bugId": "653"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-030",
@@ -908,14 +908,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-USR-09",
-      "status": "未通过",
-      "actual": "无幂等键与防重，连续调用 save 生成多条相同账号记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7dd3933be7777a83982418ea59ca4a14",
-      "bugId": "654"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-031",
@@ -938,13 +938,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-USR-09",
-      "status": "跳过",
-      "actual": "用户停用仅按 ID 改状态位，未同步会话失效与二次确认，无停用原因字段，停用即时生效无法验证，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4ad3ccb650187bf336a21456404ea782",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -968,14 +968,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-USR-09",
-      "status": "未通过",
-      "actual": "POST /baseUserInfo/remove/{id} 直接 removeById 物理删除，无逻辑删除字段，也未拦截存在随访记录等业务数据的用户。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f5436ea40be487fbe3f322787ac41505",
-      "bugId": "655"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-033",
@@ -998,14 +998,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "POST /baseUserInfo/save 未校验账号、姓名、手机号、所属科室与角色必填，空字段提交仍返回成功并写入空记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:48:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a5eef4cc264c66beb0beaad27440c2e4",
-      "bugId": "656"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-034",
@@ -1028,14 +1028,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "账号与手机号均无全局唯一校验，重复账号可保存；queryUserList 同一管理员在两所医院各出现 1 条，账号维度未去重。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "47d83e1559e1c8f6605ff5c1d7338186",
-      "bugId": "657"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-035",
@@ -1058,14 +1058,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "账号与手机号均无全局唯一校验，重复账号可保存；queryUserList 同一管理员在两所医院各出现 1 条，账号维度未去重。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "bb71f4d0f9eb7b9e72ee3f486035add7",
-      "bugId": "658"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-036",
@@ -1088,14 +1088,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "账号无 4-20 位字母数字下划线校验，手机号无 11 位 1[3-9] 校验，姓名无 2-20 字符校验，超长与非法格式可直接入库。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6de5d9d938f1335c85c7367a42c07d64",
-      "bugId": "659"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-037",
@@ -1118,14 +1118,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "接口仅校验登录令牌，未按系统管理员角色鉴权，任意登录账号均可调用用户新增、停用与重置密码接口，未返回 403。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "27f415f4abb9cad6f14a5a80c1eb59a6",
-      "bugId": "660"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-038",
@@ -1148,14 +1148,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "保存未校验所属科室与角色是否启用，已停用科室与角色仍可作为所属科室与角色写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "496cc810fa0d4f4f0cfc3fd58f0a59e3",
-      "bugId": "661"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-039",
@@ -1178,14 +1178,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无幂等键与防重，连续调用 save 生成多条相同账号记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "431e185e077e12f8c59e78561b3648f9",
-      "bugId": "662"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-040",
@@ -1208,14 +1208,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "POST /baseUserInfo/remove/{id} 直接删除用户，未拦截已有随访记录或绑定患者引用的账号，无「建议停用」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b8603e30767cff0028927bcf00a7a173",
-      "bugId": "663"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-041",
@@ -1237,13 +1237,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未携带令牌调用 POST /baseUserInfo/page 返回 {\"success\":false,\"code\":\"LOGIN_ERROR\",\"message\":\"token为空\"}，业务数据未返回；未登录访问前端业务路由跳转登录页，通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cec787d9b9a3807bbec7d2b6f0010f75",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1266,13 +1266,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：系统仅内置管理员账号 15088889999（249970706），无普通医护与患者账号，无法构造跨角色越权；代码核查见接口仅校验登录态、未按数据归属过滤，越权风险已在规则类用例中记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b1d7ebf64e9b0f0940cdd8ff31eda05d",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1294,13 +1294,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "41448cdfbd062dafcbba875b98f166cc",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1322,13 +1322,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "17c11edbace568cf66f5e531ba1c127e",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1350,13 +1350,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行 50 条操作日志抽查，系统目前仅记录登录与少量业务日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "15a0f1a1456d10f7f0588e94d765a57c",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1378,13 +1378,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：仅在本机 Windows 桌面浏览器验证接口与页面，未覆盖 Chrome 与 Edge 多版本分辨率矩阵。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f28745c39c55a7ae257b7ff713fbab71",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1405,14 +1405,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-USR-01",
-      "status": "未通过",
-      "actual": "验收未达成：必填与唯一校验、首次登录强制改密、停用会话失效、删除业务数据拦截与操作日志均未实现；实测接口 POST /baseUserInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d60b107db1ceac02399d1d1d26b95867",
-      "bugId": "664"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-048",
@@ -1432,14 +1432,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-USR-02",
-      "status": "未通过",
-      "actual": "验收未达成：必填与唯一校验、首次登录强制改密、停用会话失效、删除业务数据拦截与操作日志均未实现；实测接口 POST /baseUserInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:49:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2eb800b6c73acef69d106851992158db",
-      "bugId": "665"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-049",
@@ -1459,14 +1459,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-USR-03",
-      "status": "未通过",
-      "actual": "验收未达成：必填与唯一校验、首次登录强制改密、停用会话失效、删除业务数据拦截与操作日志均未实现；实测接口 POST /baseUserInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2b60326da174c5d00a22a9566a342941",
-      "bugId": "666"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-050",
@@ -1486,14 +1486,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-USR-04",
-      "status": "未通过",
-      "actual": "验收未达成：必填与唯一校验、首次登录强制改密、停用会话失效、删除业务数据拦截与操作日志均未实现；实测接口 POST /baseUserInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1d8240286dd3efbc68cfc14b13e5589c",
-      "bugId": "667"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-051",
@@ -1513,14 +1513,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-USR-05",
-      "status": "未通过",
-      "actual": "验收未达成：必填与唯一校验、首次登录强制改密、停用会话失效、删除业务数据拦截与操作日志均未实现；实测接口 POST /baseUserInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b3b85f01dd082e6c31894c167e86aa0e",
-      "bugId": "668"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-052",
@@ -1540,14 +1540,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-USR-06",
-      "status": "未通过",
-      "actual": "验收未达成：必填与唯一校验、首次登录强制改密、停用会话失效、删除业务数据拦截与操作日志均未实现；实测接口 POST /baseUserInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0e5d60bc0f5fb72304c8ef95e3db0e44",
-      "bugId": "669"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-053",
@@ -1568,14 +1568,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-USR-01",
-      "status": "未通过",
-      "actual": "规则未落实：用户管理规则未在接口层落实（无唯一校验、无首次改密标记、无业务数据拦截、无角色鉴权）；对照规则「账号必填且全局唯一，重复时提示「账号已存在」并阻…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7633828f029ace7448ff20280e06ed3d",
-      "bugId": "670"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-054",
@@ -1596,14 +1596,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-USR-02",
-      "status": "未通过",
-      "actual": "规则未落实：用户管理规则未在接口层落实（无唯一校验、无首次改密标记、无业务数据拦截、无角色鉴权）；对照规则「姓名必填并为 2-20 字符，手机号必填并为 1…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7d7736514893224ee92bc14751d1c8b2",
-      "bugId": "671"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-055",
@@ -1624,14 +1624,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-USR-03",
-      "status": "未通过",
-      "actual": "规则未落实：用户管理规则未在接口层落实（无唯一校验、无首次改密标记、无业务数据拦截、无角色鉴权）；对照规则「新增用户保存后生成随机初始密码，首次登录强制修改…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9154889d2e9eaf7909bd5f81ca7c5fef",
-      "bugId": "672"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-056",
@@ -1652,14 +1652,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-USR-04",
-      "status": "未通过",
-      "actual": "规则未落实：用户管理规则未在接口层落实（无唯一校验、无首次改密标记、无业务数据拦截、无角色鉴权）；对照规则「账号状态含启用、停用、锁定三种；连续 5 次密码…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7dfe43f80e9911473320b2d560cfd539",
-      "bugId": "673"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-057",
@@ -1680,14 +1680,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-USR-05",
-      "status": "未通过",
-      "actual": "规则未落实：用户管理规则未在接口层落实（无唯一校验、无首次改密标记、无业务数据拦截、无角色鉴权）；对照规则「删除用户按删除策略处理：存在随访记录、绑定患者等…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ec45a70067322d5507221d7bc6baa57a",
-      "bugId": "674"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-058",
@@ -1708,14 +1708,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-USR-06",
-      "status": "未通过",
-      "actual": "规则未落实：用户管理规则未在接口层落实（无唯一校验、无首次改密标记、无业务数据拦截、无角色鉴权）；对照规则「仅系统管理员可执行用户查询、新增、编辑、停用与启…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a6a35cce1f8e1e178736e7a6ab1fabd2",
-      "bugId": "675"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-059",
@@ -1736,14 +1736,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-USR-07",
-      "status": "未通过",
-      "actual": "规则未落实：用户管理规则未在接口层落实（无唯一校验、无首次改密标记、无业务数据拦截、无角色鉴权）；对照规则「账号状态流转为启用→停用→启用，停用与启用均需二…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2d7aa59590004a920be22aabb75651a4",
-      "bugId": "676"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-060",
@@ -1764,14 +1764,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-USR-08",
-      "status": "未通过",
-      "actual": "规则未落实：用户管理规则未在接口层落实（无唯一校验、无首次改密标记、无业务数据拦截、无角色鉴权）；对照规则「用户与角色、科室以编号关联；角色调整后用户权限在…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c75918c0e9de809a9b78b5924589aeba",
-      "bugId": "677"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-061",
@@ -1792,14 +1792,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-USR-09",
-      "status": "未通过",
-      "actual": "规则未落实：用户管理规则未在接口层落实（无唯一校验、无首次改密标记、无业务数据拦截、无角色鉴权）；对照规则「内置管理员账号为系统保留账号，不允许停用与删除，…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "07e8370f3cdba7a7ca48dfc495238cc1",
-      "bugId": "678"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-USR-062",
@@ -1820,14 +1820,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-USR-10",
-      "status": "未通过",
-      "actual": "规则未落实：用户管理规则未在接口层落实（无唯一校验、无首次改密标记、无业务数据拦截、无角色鉴权）；对照规则「用户列表、详情与导出均对手机号脱敏展示前 3 位…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "caa045331e21d1121a7868c1f5f9bd44",
-      "bugId": "679"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     }
   ],
   "qualityGate": [

@@ -30,14 +30,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-OSU-01",
-      "status": "未通过",
-      "actual": "系统无访前评估实体与接口，病情评估、依从性评估、联系方式核对未建模，无法保存评估记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9ac5776bc7186838acb878fbd5c4b322",
-      "bugId": "192"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-002",
@@ -60,14 +60,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-OSU-01",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 未校验手术名称、手术日期、出院日期必填，空值可保存，无「手术日期不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1c777a641f011bad3e656f336ea03621",
-      "bugId": "193"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-003",
@@ -90,14 +90,14 @@
         "列表条数不变"
       ],
       "trace": "F-OSU-01",
-      "status": "未通过",
-      "actual": "手术日期无格式校验，病理结果无 1000 字符上限，修改原因字段未建模，超长与非法值直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9700a373c48992b1f4080c928ebf5b70",
-      "bugId": "194"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-004",
@@ -120,14 +120,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-OSU-01",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 无幂等与防重，连续提交生成多条记录且版本号不递增。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e61a5dbda3dedfefb05351eb2db3c001",
-      "bugId": "195"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-005",
@@ -151,14 +151,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-OSU-02",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 未校验手术名称与日期必填、手术日期与出院日期先后关系，无版本号，重复录入按覆盖处理且不保留版本。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "17c36647dd5e998c9190507715c24fca",
-      "bugId": "196"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-006",
@@ -181,14 +181,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-OSU-02",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 未校验手术名称、手术日期、出院日期必填，空值可保存，无「手术日期不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "18a23169994f800b2f21d3443c4cb9d3",
-      "bugId": "197"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-007",
@@ -211,14 +211,14 @@
         "列表条数不变"
       ],
       "trace": "F-OSU-02",
-      "status": "未通过",
-      "actual": "手术日期无格式校验，病理结果无 1000 字符上限，修改原因字段未建模，超长与非法值直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1ed71dc2c1049ee11bfeba47686b89ed",
-      "bugId": "198"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-008",
@@ -241,14 +241,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-OSU-02",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 无幂等与防重，连续提交生成多条记录且版本号不递增。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1e5ba14e6688ec3d3d812d9553add180",
-      "bugId": "199"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-009",
@@ -272,14 +272,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-OSU-03",
-      "status": "未通过",
-      "actual": "updateMedicalInfo 直接覆盖出院日期，不要求修改原因，不记录修改前后值与修改人。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "270255d19ccc81c1c4fb84da00518572",
-      "bugId": "200"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-010",
@@ -303,14 +303,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-OSU-04",
-      "status": "未通过",
-      "actual": "重复录入无版本号与历史版本表，旧值被覆盖不可查，未按更新且版本加 1 处理。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "093202d4d3bee175a8e9e909f2d4276e",
-      "bugId": "201"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-011",
@@ -333,14 +333,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-OSU-04",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 未校验手术名称、手术日期、出院日期必填，空值可保存，无「手术日期不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5a29329297bca3d9ad31e1d5b3077483",
-      "bugId": "202"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-012",
@@ -363,14 +363,14 @@
         "列表条数不变"
       ],
       "trace": "F-OSU-04",
-      "status": "未通过",
-      "actual": "手术日期无格式校验，病理结果无 1000 字符上限，修改原因字段未建模，超长与非法值直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "51f51c53a6061cc10dddf6c14938bf7f",
-      "bugId": "203"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-013",
@@ -393,14 +393,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-OSU-04",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 无幂等与防重，连续提交生成多条记录且版本号不递增。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8ee84ce1edbb4dabd832b7454187c142",
-      "bugId": "204"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-014",
@@ -424,14 +424,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-OSU-05",
-      "status": "未通过",
-      "actual": "无随访计划表与节点生成逻辑，保存手术信息后不生成术后 1 周、1 个月、3 个月、6 个月四个节点，也无无模板病种提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "32de362f3192fd65080d68ad076b130c",
-      "bugId": "205"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-015",
@@ -454,14 +454,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-OSU-05",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 未校验手术名称、手术日期、出院日期必填，空值可保存，无「手术日期不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f4974633799b4cfcb47685da8106f7f8",
-      "bugId": "206"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-016",
@@ -484,14 +484,14 @@
         "列表条数不变"
       ],
       "trace": "F-OSU-05",
-      "status": "未通过",
-      "actual": "手术日期无格式校验，病理结果无 1000 字符上限，修改原因字段未建模，超长与非法值直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6873a1dfe10f201c78f83077f52173f4",
-      "bugId": "207"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-017",
@@ -514,14 +514,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-OSU-05",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 无幂等与防重，连续提交生成多条记录且版本号不递增。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2ca63e617f27fb9aba297cbe39335636",
-      "bugId": "208"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-018",
@@ -545,14 +545,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-OSU-06",
-      "status": "未通过",
-      "actual": "getOperationInfo 仅返回当前值，无历史版本查询接口与版本切换能力。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "958314d2dbc903f93655c6be63d66af8",
-      "bugId": "209"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-019",
@@ -576,14 +576,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-OSU-07",
-      "status": "未通过",
-      "actual": "无医院系统同步能力与冲突确认接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f88946aebe3827951ead869c9bad70df",
-      "bugId": "210"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-020",
@@ -606,14 +606,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-OSU-07",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 未校验手术名称、手术日期、出院日期必填，空值可保存，无「手术日期不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0ff3bc388ceff8da8d3f213029bef73b",
-      "bugId": "211"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-021",
@@ -636,14 +636,14 @@
         "列表条数不变"
       ],
       "trace": "F-OSU-07",
-      "status": "未通过",
-      "actual": "手术日期无格式校验，病理结果无 1000 字符上限，修改原因字段未建模，超长与非法值直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f6ca2d664c3d3656f77f04ac57a211c2",
-      "bugId": "212"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-022",
@@ -666,14 +666,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-OSU-07",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 无幂等与防重，连续提交生成多条记录且版本号不递增。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d8dd363abeaa55695d812d40293bbfc3",
-      "bugId": "213"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-023",
@@ -697,14 +697,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-OSU-08",
-      "status": "未通过",
-      "actual": "手术信息无删除接口与逻辑删除字段，误录记录无法作废。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:11:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b32fdfc46e5f7f2052aed73f063e26bb",
-      "bugId": "214"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-024",
@@ -727,13 +727,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-OSU-08",
-      "status": "跳过",
-      "actual": "手术信息无启停状态字段，本轮跳过停用类用例。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "af54f52583cff43234564d6742f3673b",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -757,14 +757,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-OSU-08",
-      "status": "未通过",
-      "actual": "手术信息无删除接口与逻辑删除字段，误录记录无法作废，随访计划未做保留处理。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "acc21bee49efbe4fd0d661bad5dc44b6",
-      "bugId": "215"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-026",
@@ -788,14 +788,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-OSU-09",
-      "status": "未通过",
-      "actual": "接口仅校验登录态，未限制主责医护与本科室负责人录入，越权不返回 403。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b5a90984ef246fdc24ab68a3fcca670e",
-      "bugId": "216"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-027",
@@ -818,14 +818,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-OSU-09",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 未校验手术名称、手术日期、出院日期必填，空值可保存，无「手术日期不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3e3cf868db85295896de0246f0d3c30e",
-      "bugId": "217"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-028",
@@ -848,14 +848,14 @@
         "列表条数不变"
       ],
       "trace": "F-OSU-09",
-      "status": "未通过",
-      "actual": "手术日期无格式校验，病理结果无 1000 字符上限，修改原因字段未建模，超长与非法值直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4fc11e73b197a1e968aa4079e70b82a8",
-      "bugId": "218"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-029",
@@ -878,14 +878,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-OSU-09",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 无幂等与防重，连续提交生成多条记录且版本号不递增。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "aea212bcac5cbe3f6c36d69282585ad6",
-      "bugId": "219"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-030",
@@ -908,14 +908,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 未校验手术名称、手术日期、出院日期必填，空值可保存，无「手术日期不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1b921df0b18cb2ce9703a9b3ca309fbc",
-      "bugId": "220"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-031",
@@ -938,14 +938,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "同一患者同一手术日期再次录入生成新记录而非按更新处理，无重复提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "889dcdd58cc9bf02669ab40700f46873",
-      "bugId": "221"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-032",
@@ -968,14 +968,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "手术日期无格式校验，病理结果无 1000 字符上限，修改原因字段未建模，超长与非法值直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "afc9d7651e9da3dc1bdc8db2ecfa5adf",
-      "bugId": "222"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-033",
@@ -998,14 +998,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无访前评估保存与前置校验，评估缺失时仍可录入手术信息。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "274180f61c93ce8fb7916597c4ebf768",
-      "bugId": "223"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-034",
@@ -1028,14 +1028,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "接口仅校验登录态，未限制主责医护与本科室负责人，任意登录账号可录入他人患者手术信息。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "510bc3a15b762bcd82b0cb8b3cb41956",
-      "bugId": "224"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-035",
@@ -1058,14 +1058,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 无幂等与防重，连续提交生成多条记录且版本号不递增。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5d942e3a31e9350d27c8e6dce3d95312",
-      "bugId": "225"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-036",
@@ -1088,14 +1088,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "手术日期与出院日期先后关系未校验，晚于出院日期的值可直接保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "154d49e70e190760d877d734e6da5b8f",
-      "bugId": "226"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-037",
@@ -1118,14 +1118,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无病种随访模板配置与无模板提示逻辑。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "39688e52e6d01c5ee5ce2fc16f16c09c",
-      "bugId": "227"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-038",
@@ -1147,13 +1147,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未携带令牌调用 POST /medicalInformation/inputMedicalInfo 返回 {\"success\":false,\"code\":\"LOGIN_ERROR\",\"message\":\"token为空\"}，业务数据未返回；未登录访问前端业务路由跳转登录页，通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:12:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d0b2b1d8ff827f2b17070894ea1c9ada",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1176,13 +1176,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：系统仅内置管理员账号 15088889999（249970706），无普通医护与患者账号，无法构造跨角色越权；代码核查见接口仅校验登录态、未按数据归属过滤，越权风险已在规则类用例中记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e55d2fa5b1d47d0ab10ccc625a407114",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1204,13 +1204,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cc2cb4ee2bbe8ff847d4d0de98ba09f9",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1232,13 +1232,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e5c293d7c6043243b1bdcfcc3df6100e",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1260,13 +1260,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行 50 条操作日志抽查，系统目前仅记录登录与少量业务日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b94c663802c619aa6ec722cb134dcfd5",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1288,13 +1288,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：仅在本机 Windows 桌面浏览器验证接口与页面，未覆盖 Chrome 与 Edge 多版本分辨率矩阵。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e102cd48807e16972ffcc59f5c7efb1b",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1315,14 +1315,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OSU-01",
-      "status": "未通过",
-      "actual": "验收未达成：访前评估前置、版本号与历史版本、四个随访节点生成、出院日期修改留痕均未实现；实测接口 POST /medicalInformation/inputMedicalInfo。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3b7a93a363c038339aa7e6d252961326",
-      "bugId": "228"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-045",
@@ -1342,14 +1342,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OSU-02",
-      "status": "未通过",
-      "actual": "验收未达成：访前评估前置、版本号与历史版本、四个随访节点生成、出院日期修改留痕均未实现；实测接口 POST /medicalInformation/inputMedicalInfo。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d498e15cf3105a6626569814afb764f7",
-      "bugId": "229"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-046",
@@ -1369,14 +1369,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OSU-03",
-      "status": "未通过",
-      "actual": "验收未达成：访前评估前置、版本号与历史版本、四个随访节点生成、出院日期修改留痕均未实现；实测接口 POST /medicalInformation/inputMedicalInfo。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "eaf160e328ba1315a2d96150c49d5841",
-      "bugId": "230"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-047",
@@ -1396,14 +1396,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OSU-04",
-      "status": "未通过",
-      "actual": "验收未达成：访前评估前置、版本号与历史版本、四个随访节点生成、出院日期修改留痕均未实现；实测接口 POST /medicalInformation/inputMedicalInfo。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2269c69f424407ed6f38a0cf50b6893f",
-      "bugId": "231"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-048",
@@ -1423,14 +1423,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OSU-05",
-      "status": "未通过",
-      "actual": "验收未达成：访前评估前置、版本号与历史版本、四个随访节点生成、出院日期修改留痕均未实现；实测接口 POST /medicalInformation/inputMedicalInfo。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a35ff2fe82975509494b7929dcfbc9ff",
-      "bugId": "232"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-049",
@@ -1450,14 +1450,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OSU-06",
-      "status": "未通过",
-      "actual": "验收未达成：访前评估前置、版本号与历史版本、四个随访节点生成、出院日期修改留痕均未实现；实测接口 POST /medicalInformation/inputMedicalInfo。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d619229ec57690f3c0a1a71a3c95c6a1",
-      "bugId": "233"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-050",
@@ -1478,14 +1478,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-OSU-01",
-      "status": "未通过",
-      "actual": "规则未落实：录入手术信息规则未在接口层落实（无前置校验、无版本、无节点生成、无留痕）；对照规则「手术信息录入前须先保存访前评估，访前评估缺失时阻…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "df567553648f43f159359c05d29fdccb",
-      "bugId": "234"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-051",
@@ -1506,14 +1506,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-OSU-02",
-      "status": "未通过",
-      "actual": "规则未落实：录入手术信息规则未在接口层落实（无前置校验、无版本、无节点生成、无留痕）；对照规则「手术名称必填，长度 2-50 字符；手术日期与出…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e5cd1bef4c6b49f28352de75d01906c7",
-      "bugId": "235"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-052",
@@ -1534,14 +1534,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-OSU-03",
-      "status": "未通过",
-      "actual": "规则未落实：录入手术信息规则未在接口层落实（无前置校验、无版本、无节点生成、无留痕）；对照规则「手术日期不得晚于出院日期，可等于出院日期；违反时…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b74eb072011cb1e79db1255741633ac6",
-      "bugId": "236"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-053",
@@ -1562,14 +1562,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-OSU-04",
-      "status": "未通过",
-      "actual": "规则未落实：录入手术信息规则未在接口层落实（无前置校验、无版本、无节点生成、无留痕）；对照规则「同一患者重复录入手术信息时按更新处理，版本号加 …」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:13:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2b39941a80307c8357e6b6ca939c6d33",
-      "bugId": "237"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-054",
@@ -1590,14 +1590,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-OSU-05",
-      "status": "未通过",
-      "actual": "规则未落实：录入手术信息规则未在接口层落实（无前置校验、无版本、无节点生成、无留痕）；对照规则「保存手术信息后按病种模板生成术后 1 周、1 个…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:14:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1c2c3fe1dff6ca2fb5b3feeb7eab67ac",
-      "bugId": "238"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-055",
@@ -1618,14 +1618,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-OSU-06",
-      "status": "未通过",
-      "actual": "规则未落实：录入手术信息规则未在接口层落实（无前置校验、无版本、无节点生成、无留痕）；对照规则「修改出院日期须填写 2-100 字符修改原因，并…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:14:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "163e632920a0b618d5041ff8586998df",
-      "bugId": "239"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-056",
@@ -1646,14 +1646,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-OSU-07",
-      "status": "未通过",
-      "actual": "规则未落实：录入手术信息规则未在接口层落实（无前置校验、无版本、无节点生成、无留痕）；对照规则「同步值与手工录入值冲突时不静默覆盖，由主责医护确…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:14:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ad8983299d8fba10be066f8133be1087",
-      "bugId": "240"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-057",
@@ -1674,14 +1674,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-OSU-08",
-      "status": "未通过",
-      "actual": "规则未落实：录入手术信息规则未在接口层落实（无前置校验、无版本、无节点生成、无留痕）；对照规则「仅患者的主责医护与本科室负责人可录入与修改手术信…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:14:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "33ddea0c2cdd4820806a248066ac5d8b",
-      "bugId": "241"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-058",
@@ -1702,14 +1702,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-OSU-09",
-      "status": "未通过",
-      "actual": "规则未落实：录入手术信息规则未在接口层落实（无前置校验、无版本、无节点生成、无留痕）；对照规则「手术信息删除采用逻辑删除，历史版本与已生成随访计…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:14:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "eafd22c051ca2c350e378c9b8adcc1ee",
-      "bugId": "242"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-OSU-059",
@@ -1730,14 +1730,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-OSU-10",
-      "status": "未通过",
-      "actual": "规则未落实：录入手术信息规则未在接口层落实（无前置校验、无版本、无节点生成、无留痕）；对照规则「手术实体与手术信息管理共用，任一入口保存后另一入…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:14:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "80dbd5b082b1f1c3ea5e542d99d86a0e",
-      "bugId": "243"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     }
   ],
   "qualityGate": [

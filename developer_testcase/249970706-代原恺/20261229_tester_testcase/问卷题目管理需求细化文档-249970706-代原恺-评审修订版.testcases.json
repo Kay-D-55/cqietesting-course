@@ -30,13 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QIT-01",
-      "status": "通过",
-      "actual": "管理员登录后调用 POST /recordProblem/queryBaseProblemByPage 返回 success=true、totalCount=91、page=1、pageSize=5，list 含「体重（kg）」「年龄（岁）」等 91 条题目（字段 id、description、questionType：008001 选择、008002 简答、008003 多选）；queryDetailProblem/{id} 可查选项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:17:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b15dafeea118c5a4f42921ee9a42a215",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -60,13 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-QIT-01",
-      "status": "通过",
-      "actual": "默认分页加载：管理员登录后调用 POST /recordProblem/queryBaseProblemByPage 返回 success=true、totalCount=91、page=1、pageSize=5，list 含「体重（kg）」「年龄（岁）」等 91 条题目（字段 id、description、questionType：008001 选择、008002 简答、008003 多选）；queryDetailProblem/{id} 可查选项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:17:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ee20abf0bd748b61bb134453b2ec324e",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -90,13 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-QIT-01",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 description、questionType，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8ecdc8ed12b523caebfe4c9f8d03e907",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -121,14 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QIT-02",
-      "status": "未通过",
-      "actual": "POST /recordProblem/addProblem 未校验题干必填与 200 字符上限，选择题选项 0 项或 1 项也可保存，选项无长度校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2aa8315864419fe67bdbb802a10644d6",
-      "bugId": "284"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-005",
@@ -151,14 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-QIT-02",
-      "status": "未通过",
-      "actual": "addProblem 未校验题干必填，description 为空仍返回 success=true 并写入记录，无「题干不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "efc0ec449f1349ae9554358777c26a23",
-      "bugId": "285"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-006",
@@ -181,14 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-QIT-02",
-      "status": "未通过",
-      "actual": "题干无 2-200 字符校验，选项无 2-20 项与每项 100 字符限制，分值字段未建模，选项 1 项或 21 项均可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "aaa06b8b73ba8874ac838f1d31b7f848",
-      "bugId": "286"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-007",
@@ -211,14 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-QIT-02",
-      "status": "未通过",
-      "actual": "addProblem 无幂等与防重，连续提交生成多条相同题目。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c819e8a47fa70849d65744e617b0dcfc",
-      "bugId": "287"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-008",
@@ -242,14 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QIT-03",
-      "status": "未通过",
-      "actual": "POST /recordProblem/updateProblem 直接覆盖题干与选项，未校验题型与选项数量匹配，也未保存题干快照。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8fab33101c5120bf71068e2101b29b90",
-      "bugId": "288"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-009",
@@ -272,14 +272,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-QIT-03",
-      "status": "未通过",
-      "actual": "addProblem 未校验题干必填，description 为空仍返回 success=true 并写入记录，无「题干不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b0621fa760360a4f0e238daa9f655164",
-      "bugId": "289"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-010",
@@ -302,14 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-QIT-03",
-      "status": "未通过",
-      "actual": "题干无 2-200 字符校验，选项无 2-20 项与每项 100 字符限制，分值字段未建模，选项 1 项或 21 项均可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f0e3a79ba17c603b7e88153e470ec169",
-      "bugId": "290"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-011",
@@ -332,14 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-QIT-03",
-      "status": "未通过",
-      "actual": "addProblem 无幂等与防重，连续提交生成多条相同题目。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c2acf6d85a5a129275aa72b7dfadc2e1",
-      "bugId": "291"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-012",
@@ -363,14 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QIT-04",
-      "status": "未通过",
-      "actual": "题目表无顺序号字段与排序接口，list 顺序固定为创建顺序。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "663b2422e2c6368a238db9b85446f010",
-      "bugId": "292"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-013",
@@ -393,14 +393,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-QIT-04",
-      "status": "未通过",
-      "actual": "addProblem 未校验题干必填，description 为空仍返回 success=true 并写入记录，无「题干不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a96ee78997e450dbebb3e98caee319fe",
-      "bugId": "293"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-014",
@@ -423,14 +423,14 @@
         "列表条数不变"
       ],
       "trace": "F-QIT-04",
-      "status": "未通过",
-      "actual": "题干无 2-200 字符校验，选项无 2-20 项与每项 100 字符限制，分值字段未建模，选项 1 项或 21 项均可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "61a919d28b98ff79808975ba8931ec59",
-      "bugId": "294"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-015",
@@ -453,14 +453,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-QIT-04",
-      "status": "未通过",
-      "actual": "addProblem 无幂等与防重，连续提交生成多条相同题目。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4e3b81421131fddbaadf78c70464c4e5",
-      "bugId": "295"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-016",
@@ -484,14 +484,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QIT-05",
-      "status": "未通过",
-      "actual": "题目表无状态字段与启停接口，停用后不可被新问卷引用的约束未实现。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ec7b47d719af71cffe4aa1f7be39733e",
-      "bugId": "296"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-017",
@@ -514,13 +514,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-QIT-05",
-      "status": "跳过",
-      "actual": "题目表无启停状态字段与启停接口，本轮跳过停用类用例。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:18:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "59138f824f121c6a06a2c0594328b544",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -544,14 +544,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-QIT-05",
-      "status": "未通过",
-      "actual": "deleteProblem 直接 deleteById 物理删除，无逻辑删除字段、无引用计数拦截，历史答卷题目随删除丢失。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "175e7869dab2aedfaa0b1fa4c21322cd",
-      "bugId": "297"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-019",
@@ -575,14 +575,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QIT-06",
-      "status": "未通过",
-      "actual": "POST /recordProblem/deleteProblem 直接 deleteById 物理删除，无引用计数校验，已被答卷引用的题目也可删除。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4548ce37a9b9259c6b3fa91d4a713da7",
-      "bugId": "298"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-020",
@@ -605,13 +605,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-QIT-06",
-      "status": "跳过",
-      "actual": "题目表无启停状态字段与启停接口，本轮跳过停用类用例。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ab34c57b4c28beb940ead267d963416a",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -635,14 +635,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-QIT-06",
-      "status": "未通过",
-      "actual": "deleteProblem 直接 deleteById 物理删除，无逻辑删除字段、无引用计数拦截，历史答卷题目随删除丢失。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d560502b4b03483240b0ecbefc86e1d8",
-      "bugId": "299"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-022",
@@ -666,14 +666,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QIT-07",
-      "status": "未通过",
-      "actual": "无引用计数查询与删除拦截逻辑，deleteProblem 不返回引用数量。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2c07ef9484610a85894cb4fbecc8f82e",
-      "bugId": "300"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-023",
@@ -697,13 +697,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QIT-08",
-      "status": "通过",
-      "actual": "管理员登录后调用 POST /recordProblem/queryBaseProblemByPage 返回 success=true、totalCount=91、page=1、pageSize=5，list 含「体重（kg）」「年龄（岁）」等 91 条题目（字段 id、description、questionType：008001 选择、008002 简答、008003 多选）；queryDetailProblem/{id} 可查选项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d11686a5bddee729649041153ac09c6c",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -728,14 +728,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QIT-09",
-      "status": "未通过",
-      "actual": "无题目复制接口与选项复制逻辑。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c51abcd02c0fd90bf2c03d46c82e967c",
-      "bugId": "301"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-025",
@@ -758,14 +758,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "addProblem 未校验题干必填，description 为空仍返回 success=true 并写入记录，无「题干不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c66ec3603d32462495ec31a69a1e2e9d",
-      "bugId": "302"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-026",
@@ -788,14 +788,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "顺序号字段未建模，同一问卷内顺序号不重复约束未实现，重复顺序无法判定。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4d933eb6777b3da2927129bd40e11db2",
-      "bugId": "303"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-027",
@@ -818,14 +818,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "题干无 2-200 字符校验，选项无 2-20 项与每项 100 字符限制，分值字段未建模，选项 1 项或 21 项均可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "24b58acde8750ca4fbc8b7153ec29224",
-      "bugId": "304"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-028",
@@ -848,14 +848,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "接口仅校验登录态，未按角色限制题目维护，普通账号可调用 addProblem、updateProblem、deleteProblem。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1d3300b1ec723e1581eb0c76ed8fd3a7",
-      "bugId": "305"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-029",
@@ -878,14 +878,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "addProblem 未校验所属问卷是否存在与状态，无效 templateId 也可写入题目。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "389238a081902a4b7054b62a2b164496",
-      "bugId": "306"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-030",
@@ -908,14 +908,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "addProblem 无幂等与防重，连续提交生成多条相同题目。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "875af0d5c5d99defad40e97852f7f9d9",
-      "bugId": "307"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-031",
@@ -938,14 +938,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "题目被引用后仍可被 deleteProblem 删除，无引用数量提示与拦截。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "56d834e6b06594bb3081ef979f2433e7",
-      "bugId": "308"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-032",
@@ -968,14 +968,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "单选只配 1 个选项或 0 个选项也可通过 addProblem 保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:19:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4d55a899032c23e45336b035ef9bd494",
-      "bugId": "309"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-033",
@@ -997,13 +997,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未携带令牌调用 POST /recordProblem/queryBaseProblemByPage 返回 {\"success\":false,\"code\":\"LOGIN_ERROR\",\"message\":\"token为空\"}，业务数据未返回；未登录访问前端业务路由跳转登录页，通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7bafed3c822302fba36b4e3e07b902a4",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1026,13 +1026,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：系统仅内置管理员账号 15088889999（249970706），无普通医护与患者账号，无法构造跨角色越权；代码核查见接口仅校验登录态、未按数据归属过滤，越权风险已在规则类用例中记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9ac7e6bdea17ab4d8ad03afd3ae8e3ac",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1054,13 +1054,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a29320bcfc9cdc4adbd667b9706bb3fe",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1082,13 +1082,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7521a6f8d1e5ef90e75b896a19488465",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1110,13 +1110,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行 50 条操作日志抽查，系统目前仅记录登录与少量业务日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cf954de630a52853c8ee9e1f09c2159d",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1138,13 +1138,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：仅在本机 Windows 桌面浏览器验证接口与页面，未覆盖 Chrome 与 Edge 多版本分辨率矩阵。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cf087f8210f7235e44c8611ada2b7872",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1165,14 +1165,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-QIT-01",
-      "status": "未通过",
-      "actual": "验收未达成：题干长度校验、选项数量校验、引用拦截、顺序号唯一与快照均未实现；实测接口 POST /recordProblem/queryBaseProblemByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "96680a965f70b5d7f3523c6f0ac96f09",
-      "bugId": "310"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-040",
@@ -1192,14 +1192,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-QIT-02",
-      "status": "未通过",
-      "actual": "验收未达成：题干长度校验、选项数量校验、引用拦截、顺序号唯一与快照均未实现；实测接口 POST /recordProblem/queryBaseProblemByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d07c917887968c3d90d328ef034d4a0d",
-      "bugId": "311"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-041",
@@ -1219,14 +1219,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-QIT-03",
-      "status": "未通过",
-      "actual": "验收未达成：题干长度校验、选项数量校验、引用拦截、顺序号唯一与快照均未实现；实测接口 POST /recordProblem/queryBaseProblemByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "721114f502b1f297aadefdc0d82ed0dc",
-      "bugId": "312"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-042",
@@ -1246,14 +1246,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-QIT-04",
-      "status": "未通过",
-      "actual": "验收未达成：题干长度校验、选项数量校验、引用拦截、顺序号唯一与快照均未实现；实测接口 POST /recordProblem/queryBaseProblemByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4f61cc38b23527a37a22811160ee9e78",
-      "bugId": "313"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-043",
@@ -1273,14 +1273,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-QIT-05",
-      "status": "未通过",
-      "actual": "验收未达成：题干长度校验、选项数量校验、引用拦截、顺序号唯一与快照均未实现；实测接口 POST /recordProblem/queryBaseProblemByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "127a67c6590e1e3618f577a5be0d13d7",
-      "bugId": "314"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-044",
@@ -1300,14 +1300,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-QIT-06",
-      "status": "未通过",
-      "actual": "验收未达成：题干长度校验、选项数量校验、引用拦截、顺序号唯一与快照均未实现；实测接口 POST /recordProblem/queryBaseProblemByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a26a5f35f36b80a6a9e0bcecf7293367",
-      "bugId": "315"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-045",
@@ -1328,14 +1328,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QIT-01",
-      "status": "未通过",
-      "actual": "规则未落实：问卷题目规则在接口层缺失（无长度与选项校验、无引用拦截、物理删除）；对照规则「题干必填，长度 2-200 字符；题型必填并取单…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "451cfffe0e3164b5980eeeb09b94ecc8",
-      "bugId": "316"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-046",
@@ -1356,14 +1356,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QIT-02",
-      "status": "未通过",
-      "actual": "规则未落实：问卷题目规则在接口层缺失（无长度与选项校验、无引用拦截、物理删除）；对照规则「选择题选项数量为 2-20 项，每项内容不超过 …」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5b10d394c08bc2d78811c25123fcfbd1",
-      "bugId": "317"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-047",
@@ -1384,14 +1384,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QIT-03",
-      "status": "未通过",
-      "actual": "规则未落实：问卷题目规则在接口层缺失（无长度与选项校验、无引用拦截、物理删除）；对照规则「评分题分值取 0-100 的整数，必答标记必填并…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:20:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2cabbfa1866fa9fde0751b6b3d457682",
-      "bugId": "318"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-048",
@@ -1412,14 +1412,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QIT-04",
-      "status": "未通过",
-      "actual": "规则未落实：问卷题目规则在接口层缺失（无长度与选项校验、无引用拦截、物理删除）；对照规则「题目顺序号取 1-100 的整数，同一问卷内不允…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "36e253b0029cdba385c821b3b89a19b5",
-      "bugId": "319"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-049",
@@ -1440,14 +1440,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QIT-05",
-      "status": "未通过",
-      "actual": "规则未落实：问卷题目规则在接口层缺失（无长度与选项校验、无引用拦截、物理删除）；对照规则「被答卷或问卷引用的题目不可删除，可停用；停用后不…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "443541b42e523d33e263fa3d4e127aec",
-      "bugId": "320"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-050",
@@ -1468,14 +1468,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QIT-06",
-      "status": "未通过",
-      "actual": "规则未落实：问卷题目规则在接口层缺失（无长度与选项校验、无引用拦截、物理删除）；对照规则「题目删除采用逻辑删除，删除后列表默认不展示，历史…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "667fdf1d0f630d84839f0fa13c6e087d",
-      "bugId": "321"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-051",
@@ -1496,14 +1496,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QIT-07",
-      "status": "未通过",
-      "actual": "规则未落实：问卷题目规则在接口层缺失（无长度与选项校验、无引用拦截、物理删除）；对照规则「题目题干或选项变更后，历史答卷仍展示作答时的题干…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7a42cdf4ef3468ef814a450894432135",
-      "bugId": "322"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-052",
@@ -1524,14 +1524,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QIT-08",
-      "status": "未通过",
-      "actual": "规则未落实：问卷题目规则在接口层缺失（无长度与选项校验、无引用拦截、物理删除）；对照规则「仅科室负责人与授权医护可新增、编辑、排序、停用与…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7a3b9344a7caefa9bf75163e92f1e3bc",
-      "bugId": "323"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-053",
@@ -1552,14 +1552,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QIT-09",
-      "status": "未通过",
-      "actual": "规则未落实：问卷题目规则在接口层缺失（无长度与选项校验、无引用拦截、物理删除）；对照规则「题目新增、编辑、排序、停用、删除均写入操作日志，…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "092c4ced76f53dacb476766b1b00d492",
-      "bugId": "324"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QIT-054",
@@ -1580,14 +1580,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QIT-10",
-      "status": "未通过",
-      "actual": "规则未落实：问卷题目规则在接口层缺失（无长度与选项校验、无引用拦截、物理删除）；对照规则「复制题目生成新题并携带全部选项与必答标记，新题顺…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:21:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f82fe5e03839ef9f3770e1920fe69d6a",
-      "bugId": "325"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     }
   ],
   "qualityGate": [

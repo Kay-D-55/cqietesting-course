@@ -30,14 +30,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SUR-01",
-      "status": "未通过",
-      "actual": "系统仅提供 getOperationInfo/{patientId} 单患者查询，无分页与条件筛选接口，列表页无筛选能力。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6b54f22a8b4c896922e0d56eb54a9a75",
-      "bugId": "150"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-002",
@@ -60,14 +60,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-SUR-01",
-      "status": "未通过",
-      "actual": "系统仅提供 getOperationInfo/{patientId} 单患者查询，无分页与条件筛选接口，列表页无筛选能力。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0c362a2a40ca39d34c781aba91cc70f6",
-      "bugId": "151"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-003",
@@ -90,13 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-SUR-01",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 patientId（单患者查询），组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "220cb9316d06fb49f7b23cc9fe58de90",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -121,14 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SUR-02",
-      "status": "未通过",
-      "actual": "getOperationInfo 返回手术名称、手术日期、出院日期原始字段，未返回同步状态与修改前后值，病理结果字段未建模。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0b76e97f49d4136c96068ad0673f9cf0",
-      "bugId": "152"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-005",
@@ -152,14 +152,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SUR-03",
-      "status": "未通过",
-      "actual": "POST /medicalInformation/updateMedicalInfo 直接覆盖字段，不记录修改前后值与历史版本。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5aad5115c6cf5e5adbb8585b0bf2bff2",
-      "bugId": "153"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-006",
@@ -182,14 +182,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-SUR-03",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 未校验手术名称、手术日期、出院日期必填，空值可保存，无逐字段提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1d522226f4c90634b10d378c2c8931c3",
-      "bugId": "154"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-007",
@@ -212,14 +212,14 @@
         "列表条数不变"
       ],
       "trace": "F-SUR-03",
-      "status": "未通过",
-      "actual": "手术日期无 yyyy-MM-dd 格式校验与「不晚于出院日期」先后校验，2026-13-40 或晚于出院日期的值可直接保存；病理结果无 1000 字符上限。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "609f695e2820aef8ed5b577d1c57b1e5",
-      "bugId": "155"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-008",
@@ -242,14 +242,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-SUR-03",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 无幂等与防重，连续提交生成多条记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1d559455d9f213b8e9d9785e24cd0dcf",
-      "bugId": "156"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-009",
@@ -273,14 +273,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SUR-04",
-      "status": "未通过",
-      "actual": "无医院系统同步接口与同步任务，数据来源与同步状态字段均未实现。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a03708942127e0a1c415d9b5fa457392",
-      "bugId": "157"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-010",
@@ -304,14 +304,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SUR-05",
-      "status": "未通过",
-      "actual": "无同步冲突比对与人工确认流程。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a98688bb15b276172b665510e7faf37c",
-      "bugId": "158"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-011",
@@ -335,14 +335,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SUR-06",
-      "status": "未通过",
-      "actual": "手术信息表无状态字段与启停接口，停用后不可被随访计划引用的约束未实现。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6ce4e316697798b18292f45ce1af8a47",
-      "bugId": "159"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-012",
@@ -365,13 +365,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-SUR-06",
-      "status": "跳过",
-      "actual": "手术信息无启停状态字段，本轮跳过停用类用例。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a67c54933919fe745dd584b06fc07a9f",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -395,14 +395,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-SUR-06",
-      "status": "未通过",
-      "actual": "手术信息无删除接口与逻辑删除字段，无法作废误录记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d5772c5abeb728e7bc4e5f88f7b29998",
-      "bugId": "160"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-014",
@@ -426,14 +426,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SUR-07",
-      "status": "未通过",
-      "actual": "无手术信息删除接口与逻辑删除字段，误录记录无法作废。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "af5b846218d10d630d7f046d44d9c422",
-      "bugId": "161"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-015",
@@ -456,13 +456,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-SUR-07",
-      "status": "跳过",
-      "actual": "手术信息无启停状态字段，本轮跳过停用类用例。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f64e31fa43f3fcbe096a797c7c317ceb",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -486,14 +486,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-SUR-07",
-      "status": "未通过",
-      "actual": "手术信息无删除接口与逻辑删除字段，无法作废误录记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8e40d0887a1a36a667ee184353ed6305",
-      "bugId": "162"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-017",
@@ -517,14 +517,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SUR-08",
-      "status": "未通过",
-      "actual": "病理结果字段未建模，updateMedicalInfo 无可写入病理结果的字段，长度校验缺失。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9de889a7f2aa0d35046579f066f67e9f",
-      "bugId": "163"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-018",
@@ -547,14 +547,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-SUR-08",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 未校验手术名称、手术日期、出院日期必填，空值可保存，无逐字段提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8e3d34d3ab5de5f10ba1f46f28d8be4f",
-      "bugId": "164"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-019",
@@ -577,14 +577,14 @@
         "列表条数不变"
       ],
       "trace": "F-SUR-08",
-      "status": "未通过",
-      "actual": "手术日期无 yyyy-MM-dd 格式校验与「不晚于出院日期」先后校验，2026-13-40 或晚于出院日期的值可直接保存；病理结果无 1000 字符上限。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4c10e1efea55bd573fedd44a494cbbf3",
-      "bugId": "165"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-020",
@@ -607,14 +607,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-SUR-08",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 无幂等与防重，连续提交生成多条记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "01a350564f80c3d4c0fae431f9b75f2b",
-      "bugId": "166"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-021",
@@ -638,14 +638,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-SUR-09",
-      "status": "未通过",
-      "actual": "接口仅校验登录令牌，未校验科室与责任人，任意登录账号可按 patientId 查询他人手术信息。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d6c6d4bf6193eed23e772ba31508ba94",
-      "bugId": "167"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-022",
@@ -668,14 +668,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 未校验手术名称、手术日期、出院日期必填，空值可保存，无逐字段提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "51f6d9ee991a902fb053c97c503b5d4e",
-      "bugId": "168"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-023",
@@ -698,14 +698,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "同一患者同一手术日期重复录入生成多条记录，无「已存在手术记录」判重与提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "31ff5ba27ff17de4afa04e29a5ce298b",
-      "bugId": "169"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-024",
@@ -728,14 +728,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "手术日期无 yyyy-MM-dd 格式校验与「不晚于出院日期」先后校验，2026-13-40 或晚于出院日期的值可直接保存；病理结果无 1000 字符上限。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "908562c8043c57e851e063010083defe",
-      "bugId": "170"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-025",
@@ -758,14 +758,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "前后端均未校验手术日期与出院日期先后关系，晚于出院日期的值可直接保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2a9cc09463fef6b8973f710de5913120",
-      "bugId": "171"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-026",
@@ -788,14 +788,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "接口仅校验登录态，未限制科室负责人与主责医护的修改权限，越权请求不返回 403。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1087d082f3da043743c6ea21f225d383",
-      "bugId": "172"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-027",
@@ -818,14 +818,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "未校验患者档案是否存在与启用，无效 patientId 也可写入手术信息。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0a6b667de80ef191b5feb11d86e4dfeb",
-      "bugId": "173"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-028",
@@ -848,14 +848,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "inputMedicalInfo 无幂等与防重，连续提交生成多条记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2f3fe89264fdf44669fb52823fa612be",
-      "bugId": "174"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-029",
@@ -878,14 +878,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无同步任务与冲突提示，人工值不会被同步覆盖或确认。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:08:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "769df7ea66e3528ac1091d57fdc821ac",
-      "bugId": "175"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-030",
@@ -907,13 +907,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未携带令牌调用 GET /medicalInformation/getOperationInfo/{patientId} 返回 {\"success\":false,\"code\":\"LOGIN_ERROR\",\"message\":\"token为空\"}，业务数据未返回；未登录访问前端业务路由跳转登录页，通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "978d4c1a82ecaea909497e967620e7d9",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -936,13 +936,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：系统仅内置管理员账号 15088889999（249970706），无普通医护与患者账号，无法构造跨角色越权；代码核查见接口仅校验登录态、未按数据归属过滤，越权风险已在规则类用例中记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "74c192ac1f1e7c72d26d04fcc540f05d",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -964,13 +964,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ba9a5635605ba7df9f3877fb522c4740",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -992,13 +992,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2b483c7f46b7e3e6179f301b600fd038",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1020,13 +1020,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行 50 条操作日志抽查，系统目前仅记录登录与少量业务日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "dabebc005a061f96f90be1f8402c9de8",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1048,13 +1048,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：仅在本机 Windows 桌面浏览器验证接口与页面，未覆盖 Chrome 与 Edge 多版本分辨率矩阵。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "196fda90c88f68edcc3c555dbc91318f",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1075,14 +1075,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-SUR-01",
-      "status": "未通过",
-      "actual": "验收未达成：日期校验、重复判重、人工修改留痕与同步冲突确认均未实现；实测接口 GET /medicalInformation/getOperationInfo/{patientId}。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "407a97330173bfcf44dc9ec1b3b8f3a7",
-      "bugId": "176"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-037",
@@ -1102,14 +1102,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-SUR-02",
-      "status": "未通过",
-      "actual": "验收未达成：日期校验、重复判重、人工修改留痕与同步冲突确认均未实现；实测接口 GET /medicalInformation/getOperationInfo/{patientId}。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6224316444d02e1e2680178aa28f084b",
-      "bugId": "177"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-038",
@@ -1129,14 +1129,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-SUR-03",
-      "status": "未通过",
-      "actual": "验收未达成：日期校验、重复判重、人工修改留痕与同步冲突确认均未实现；实测接口 GET /medicalInformation/getOperationInfo/{patientId}。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "474fe978f76b69bc9efd0b00f6af4ea5",
-      "bugId": "178"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-039",
@@ -1156,14 +1156,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-SUR-04",
-      "status": "未通过",
-      "actual": "验收未达成：日期校验、重复判重、人工修改留痕与同步冲突确认均未实现；实测接口 GET /medicalInformation/getOperationInfo/{patientId}。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3abe75fd12ccc5781ea9db9e21ea05c9",
-      "bugId": "179"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-040",
@@ -1183,14 +1183,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-SUR-05",
-      "status": "未通过",
-      "actual": "验收未达成：日期校验、重复判重、人工修改留痕与同步冲突确认均未实现；实测接口 GET /medicalInformation/getOperationInfo/{patientId}。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1b7281a08b7cd8340dc9c014bd436fd0",
-      "bugId": "180"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-041",
@@ -1210,14 +1210,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-SUR-06",
-      "status": "未通过",
-      "actual": "验收未达成：日期校验、重复判重、人工修改留痕与同步冲突确认均未实现；实测接口 GET /medicalInformation/getOperationInfo/{patientId}。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1446015224d997a72cdf3722c86f2d03",
-      "bugId": "181"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-042",
@@ -1238,14 +1238,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SUR-01",
-      "status": "未通过",
-      "actual": "规则未落实：手术信息规则在接口层缺失（无列表分页、无日期先后校验、无留痕、无权限）；对照规则「手术名称必填，长度 2-50 字符；手术日期与出…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f077d76f7bd516f9c871092d94831117",
-      "bugId": "182"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-043",
@@ -1266,14 +1266,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SUR-02",
-      "status": "未通过",
-      "actual": "规则未落实：手术信息规则在接口层缺失（无列表分页、无日期先后校验、无留痕、无权限）；对照规则「手术日期不得晚于出院日期，可等于出院日期；违反时…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a1e4b76169fed5b7111935ee740c9702",
-      "bugId": "183"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-044",
@@ -1294,14 +1294,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SUR-03",
-      "status": "未通过",
-      "actual": "规则未落实：手术信息规则在接口层缺失（无列表分页、无日期先后校验、无留痕、无权限）；对照规则「同一患者同一手术日期仅允许一条有效手术记录，重复…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:09:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5785a358f95308e8fa3dfca80397d20d",
-      "bugId": "184"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-045",
@@ -1322,14 +1322,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SUR-04",
-      "status": "未通过",
-      "actual": "规则未落实：手术信息规则在接口层缺失（无列表分页、无日期先后校验、无留痕、无权限）；对照规则「同一患者存在多条手术记录时，列表按手术日期倒序排…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5996d2608408989678b11788ce6d4b02",
-      "bugId": "185"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-046",
@@ -1350,14 +1350,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SUR-05",
-      "status": "未通过",
-      "actual": "规则未落实：手术信息规则在接口层缺失（无列表分页、无日期先后校验、无留痕、无权限）；对照规则「同步字段以医院系统为来源；同步值与人工修正值不一…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7080e5a23c89693acdfb493c41803a5e",
-      "bugId": "186"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-047",
@@ -1378,14 +1378,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SUR-06",
-      "status": "未通过",
-      "actual": "规则未落实：手术信息规则在接口层缺失（无列表分页、无日期先后校验、无留痕、无权限）；对照规则「人工修正同步字段须记录修改前后值与操作人，供后续…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a1fe8f35579029659556b4107ccd4e3d",
-      "bugId": "187"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-048",
@@ -1406,14 +1406,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SUR-07",
-      "status": "未通过",
-      "actual": "规则未落实：手术信息规则在接口层缺失（无列表分页、无日期先后校验、无留痕、无权限）；对照规则「病理结果不超过 1000 字符，治疗方案不超过 …」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7caa0c3395538cfccc88c7ac963c974f",
-      "bugId": "188"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-049",
@@ -1434,14 +1434,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SUR-08",
-      "status": "未通过",
-      "actual": "规则未落实：手术信息规则在接口层缺失（无列表分页、无日期先后校验、无留痕、无权限）；对照规则「手术信息停用后不可被新建随访计划引用；状态变更即…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ee0c1fa224616eb15ceba555f02d5587",
-      "bugId": "189"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-050",
@@ -1462,14 +1462,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SUR-09",
-      "status": "未通过",
-      "actual": "规则未落实：手术信息规则在接口层缺失（无列表分页、无日期先后校验、无留痕、无权限）；对照规则「手术信息删除采用逻辑删除，同步历史与修改记录保留…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "46935fc51205f724e82e4d7a42e3f458",
-      "bugId": "190"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-SUR-051",
@@ -1490,14 +1490,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-SUR-10",
-      "status": "未通过",
-      "actual": "规则未落实：手术信息规则在接口层缺失（无列表分页、无日期先后校验、无留痕、无权限）；对照规则「仅科室负责人与患者的主责医护可修改手术信息，其他…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:10:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c59f2af2fee7d12f65cc4cde7cff7b94",
-      "bugId": "191"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     }
   ],
   "qualityGate": [

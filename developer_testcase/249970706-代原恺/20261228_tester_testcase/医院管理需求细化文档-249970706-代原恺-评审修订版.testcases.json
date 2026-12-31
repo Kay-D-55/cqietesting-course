@@ -30,13 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-HOS-01",
-      "status": "通过",
-      "actual": "管理员登录后调用 POST /medicalAuthorizedHospital/page（currentPage=1、pageSize=5）返回 success=true、total=2（重庆医科大学附属第一医院 code 000-001、重庆医科大学附属第二人民医院），ddlist 返回 2 条医院下拉，options 返回 data=null。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:50:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9317c13a85cba428319cf208c3988a0d",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -60,13 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-HOS-01",
-      "status": "通过",
-      "actual": "默认分页加载：管理员登录后调用 POST /medicalAuthorizedHospital/page（currentPage=1、pageSize=5）返回 success=true、total=2（重庆医科大学附属第一医院 code 000-001、重庆医科大学附属第二人民医院），ddlist 返回 2 条医院下拉，options 返回 data=null。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "96e848985d52b469872535809b400018",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -90,13 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-HOS-01",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 name、authorized、status，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "81c066c019ef1abde19e9202a1b9984d",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -120,13 +120,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-HOS-01",
-      "status": "跳过",
-      "actual": "医院授权状态仅禁用或启用，未实现已到期自动计算与停用二次确认，停用即时生效无独立启停口径，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "41b264effd250570cf6aeef5b137de64",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -150,14 +150,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-HOS-01",
-      "status": "未通过",
-      "actual": "POST /medicalAuthorizedHospital/remove/{id} 物理删除医院记录，无逻辑删除字段，未校验科室与医护引用。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f1547dfd972d13d9455fbe3bbe54fb1c",
-      "bugId": "680"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-006",
@@ -181,14 +181,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-HOS-02",
-      "status": "未通过",
-      "actual": "POST /medicalAuthorizedHospital/updateAuthorizedHospital/{id} 仅维护授权状态，医院名称、等级、地址与联系方式无独立编辑接口，修改不落库。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5242c7a0fb6e294d7751c68ad6b13abc",
-      "bugId": "681"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-007",
@@ -211,14 +211,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-HOS-02",
-      "status": "未通过",
-      "actual": "POST /medicalAuthorizedHospital/save 未校验医院名称与联系方式必填，空名称可保存，无「医院名称不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3d7c0cc85fef429c37a76f61a1486bef",
-      "bugId": "682"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-008",
@@ -241,14 +241,14 @@
         "列表条数不变"
       ],
       "trace": "F-HOS-02",
-      "status": "未通过",
-      "actual": "联系方式未校验座机或 11 位手机号格式，输入字母可保存；名称无 50 字符上限校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "171df9aa94b13713750d3861e78353af",
-      "bugId": "683"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-009",
@@ -271,14 +271,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-HOS-02",
-      "status": "未通过",
-      "actual": "save 无幂等键与防重，连续调用生成多条同名医院记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "01881903bb1dd1c7ab82652efdf465ae",
-      "bugId": "684"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-010",
@@ -302,14 +302,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-HOS-03",
-      "status": "未通过",
-      "actual": "无医院 logo 上传接口与格式校验，仅 save 可写 logoUrl，未限制 jpg/png 与 5MB。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5906ebc474f2130f64f49922491d64f3",
-      "bugId": "685"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-011",
@@ -333,14 +333,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-HOS-04",
-      "status": "未通过",
-      "actual": "无资质图片上传、删除与数量上限接口，医院表无资质图片字段。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c84d9f693501e84799a17d8e86eecc08",
-      "bugId": "686"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-012",
@@ -363,14 +363,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-HOS-04",
-      "status": "未通过",
-      "actual": "POST /medicalAuthorizedHospital/save 未校验医院名称与联系方式必填，空名称可保存，无「医院名称不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "43feac6b33a2a045d34cf696f28649d8",
-      "bugId": "687"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-013",
@@ -393,14 +393,14 @@
         "列表条数不变"
       ],
       "trace": "F-HOS-04",
-      "status": "未通过",
-      "actual": "联系方式未校验座机或 11 位手机号格式，输入字母可保存；名称无 50 字符上限校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9458e87c6aba6d28a43810b2e72fc6a5",
-      "bugId": "688"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-014",
@@ -423,14 +423,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-HOS-04",
-      "status": "未通过",
-      "actual": "save 无幂等键与防重，连续调用生成多条同名医院记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9b901c1a8b94cc5e538bda84fc20d4c9",
-      "bugId": "689"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-015",
@@ -453,13 +453,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-HOS-04",
-      "status": "跳过",
-      "actual": "医院授权状态仅禁用或启用，未实现已到期自动计算与停用二次确认，停用即时生效无独立启停口径，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "be3bde01e81be0705b7e3386599c910c",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -483,14 +483,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-HOS-04",
-      "status": "未通过",
-      "actual": "POST /medicalAuthorizedHospital/remove/{id} 物理删除医院记录，无逻辑删除字段，未校验科室与医护引用。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:51:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "04764d19423a95651755b4bb8b76afa1",
-      "bugId": "690"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-017",
@@ -514,14 +514,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-HOS-05",
-      "status": "未通过",
-      "actual": "phoneNumber 直接写入，未校验座机或 11 位手机号格式，输入字母可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8d168e17758afc98abad2db656c8be04",
-      "bugId": "691"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-018",
@@ -544,14 +544,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-HOS-05",
-      "status": "未通过",
-      "actual": "POST /medicalAuthorizedHospital/save 未校验医院名称与联系方式必填，空名称可保存，无「医院名称不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7b7b4f173d42d5c4dd004988f9d3d359",
-      "bugId": "692"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-019",
@@ -574,14 +574,14 @@
         "列表条数不变"
       ],
       "trace": "F-HOS-05",
-      "status": "未通过",
-      "actual": "联系方式未校验座机或 11 位手机号格式，输入字母可保存；名称无 50 字符上限校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9cd87eeceb6e4488528bc967af06ab63",
-      "bugId": "693"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-020",
@@ -604,14 +604,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-HOS-05",
-      "status": "未通过",
-      "actual": "save 无幂等键与防重，连续调用生成多条同名医院记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "eb1dcd1d0ecb74856ddffcde4bda1f85",
-      "bugId": "694"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-021",
@@ -635,14 +635,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-HOS-06",
-      "status": "未通过",
-      "actual": "status/{id} 仅禁用或启用授权状态，授权开始与结束日期无先后校验（结束日期早于开始日期可保存）。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "218a9dc2ba4978121f432883085217db",
-      "bugId": "695"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-022",
@@ -665,14 +665,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-HOS-06",
-      "status": "未通过",
-      "actual": "POST /medicalAuthorizedHospital/save 未校验医院名称与联系方式必填，空名称可保存，无「医院名称不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2cde76202a4bd5dd5c3a1e243a1b9bd3",
-      "bugId": "696"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-023",
@@ -695,14 +695,14 @@
         "列表条数不变"
       ],
       "trace": "F-HOS-06",
-      "status": "未通过",
-      "actual": "联系方式未校验座机或 11 位手机号格式，输入字母可保存；名称无 50 字符上限校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "044c03863870255c4b2dbab1a255c7d2",
-      "bugId": "697"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-024",
@@ -725,14 +725,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-HOS-06",
-      "status": "未通过",
-      "actual": "save 无幂等键与防重，连续调用生成多条同名医院记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9792b619e4cfb4b8f48947f37c242ac4",
-      "bugId": "698"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-025",
@@ -755,13 +755,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-HOS-06",
-      "status": "跳过",
-      "actual": "医院授权状态仅禁用或启用，未实现已到期自动计算与停用二次确认，停用即时生效无独立启停口径，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ec72b3104189ee4bbf466932db2f0042",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -785,14 +785,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-HOS-06",
-      "status": "未通过",
-      "actual": "POST /medicalAuthorizedHospital/remove/{id} 物理删除医院记录，无逻辑删除字段，未校验科室与医护引用。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "49d918d393226d65cc09cbd35567864c",
-      "bugId": "699"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-027",
@@ -816,14 +816,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-HOS-07",
-      "status": "未通过",
-      "actual": "无只读角色权限，接口仅校验登录令牌，系统管理员可调用写接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "46b2e397a01ddd3a22d9b81e04ea8b53",
-      "bugId": "700"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-028",
@@ -847,14 +847,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-HOS-08",
-      "status": "未通过",
-      "actual": "ddlist 与 noauth/ddlist 返回医院下拉 2 条，未过滤已停用医院。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f29976a585ab7ddf817f633dd9dd1a51",
-      "bugId": "701"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-029",
@@ -877,14 +877,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-HOS-08",
-      "status": "未通过",
-      "actual": "ddlist 与 noauth/ddlist 返回医院下拉 2 条，未过滤已停用医院。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5c6f8710d7db3e67d011adf133805f0f",
-      "bugId": "702"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-030",
@@ -907,13 +907,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-HOS-08",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 name、authorized、status，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4e36a2bfee32d8a3b3eec8dc595cc9c1",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -938,14 +938,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-HOS-09",
-      "status": "未通过",
-      "actual": "无医院信息变更日志表与接口，授权状态变更未记录操作日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:52:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6d1c31e07c7bec89aad5254be74ca570",
-      "bugId": "703"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-032",
@@ -968,14 +968,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-HOS-09",
-      "status": "未通过",
-      "actual": "POST /medicalAuthorizedHospital/save 未校验医院名称与联系方式必填，空名称可保存，无「医院名称不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "db7695703c3510ac655855e89c388c9d",
-      "bugId": "704"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-033",
@@ -998,14 +998,14 @@
         "列表条数不变"
       ],
       "trace": "F-HOS-09",
-      "status": "未通过",
-      "actual": "联系方式未校验座机或 11 位手机号格式，输入字母可保存；名称无 50 字符上限校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7f04d5427a0bac371cb308501be8d2d4",
-      "bugId": "705"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-034",
@@ -1028,14 +1028,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-HOS-09",
-      "status": "未通过",
-      "actual": "save 无幂等键与防重，连续调用生成多条同名医院记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9793350106ee78fea62bb0f7c640d364",
-      "bugId": "706"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-035",
@@ -1058,13 +1058,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-HOS-09",
-      "status": "跳过",
-      "actual": "医院授权状态仅禁用或启用，未实现已到期自动计算与停用二次确认，停用即时生效无独立启停口径，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ac82b53224d0ad37da48e8b3f2a1353a",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1088,14 +1088,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-HOS-09",
-      "status": "未通过",
-      "actual": "POST /medicalAuthorizedHospital/remove/{id} 物理删除医院记录，无逻辑删除字段，未校验科室与医护引用。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "76aafe7531098d47bc34fe7a2168c040",
-      "bugId": "707"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-037",
@@ -1118,14 +1118,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "POST /medicalAuthorizedHospital/save 未校验医院名称与联系方式必填，空名称可保存，无「医院名称不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b233bdfb20a402e111eecb6af88954c1",
-      "bugId": "708"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-038",
@@ -1148,14 +1148,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "联系方式未校验座机或 11 位手机号格式，输入字母可保存；名称无 50 字符上限校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b8612f87a1239b43ca3ed8582e491c4f",
-      "bugId": "709"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-039",
@@ -1178,14 +1178,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "联系方式未校验座机或 11 位手机号格式，输入字母可保存；名称无 50 字符上限校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c11add3396dbb6f1969d2ec1fd54e24b",
-      "bugId": "710"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-040",
@@ -1208,14 +1208,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "接口仅校验登录令牌，未按科室负责人与系统管理员区分权限，普通登录账号均可保存、禁用医院，未返回 403。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d922bbaf819f29026a260eda75c8e8f6",
-      "bugId": "711"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-041",
@@ -1238,14 +1238,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "保存与授权未校验操作人账号状态，已停用账号仍可调用保存接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e55fb46176961d215d9a33704d22bc61",
-      "bugId": "712"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-042",
@@ -1268,14 +1268,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "save 无幂等键与防重，连续调用生成多条同名医院记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "05987ee164286f02aedd01fe4099a795",
-      "bugId": "713"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-043",
@@ -1298,14 +1298,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "联系方式未校验座机或 11 位手机号格式，输入字母可保存；名称无 50 字符上限校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cc6add2473f511ac94bca024f7c780bd",
-      "bugId": "714"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-044",
@@ -1328,14 +1328,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "异常场景「查询无结果（名称与状态组合筛选无匹配记录）」：医院管理规则未在接口层落实（无必填与格式校验、无角色鉴权、无变更日志）（POST /medicalAuthorizedHospital/page）。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "885eeb16bb2f669cc9fb06aaa0c631ba",
-      "bugId": "715"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-045",
@@ -1357,13 +1357,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未携带令牌调用 POST /medicalAuthorizedHospital/page 返回 {\"success\":false,\"code\":\"LOGIN_ERROR\",\"message\":\"token为空\"}，业务数据未返回；未登录访问前端业务路由跳转登录页，通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1def252b56d272df9f70d2cb898899c4",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1386,13 +1386,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：系统仅内置管理员账号 15088889999（249970706），无普通医护与患者账号，无法构造跨角色越权；代码核查见接口仅校验登录态、未按数据归属过滤，越权风险已在规则类用例中记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:53:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "451ae601ad9fd88a071cd9028fee3812",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1414,13 +1414,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f600aa1a09c946f8eab59b9fe290fd69",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1442,13 +1442,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4e4a7932c7b089a662276e18bb3e0e1a",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1470,13 +1470,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行 50 条操作日志抽查，系统目前仅记录登录与少量业务日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1e42d277618771d094417f61d6baa343",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1498,13 +1498,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：仅在本机 Windows 桌面浏览器验证接口与页面，未覆盖 Chrome 与 Edge 多版本分辨率矩阵。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a57172c7cda421c4dfc3a8fc963ad1e5",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1525,14 +1525,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-HOS-01",
-      "status": "未通过",
-      "actual": "验收未达成：医院名称与联系方式校验、图片格式大小限制、特殊字符转义、角色鉴权与变更日志均未实现；实测接口 POST /medicalAuthorizedHospital/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "48577e6257731de2635e35dfb9d484a7",
-      "bugId": "716"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-052",
@@ -1552,14 +1552,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-HOS-02",
-      "status": "未通过",
-      "actual": "验收未达成：医院名称与联系方式校验、图片格式大小限制、特殊字符转义、角色鉴权与变更日志均未实现；实测接口 POST /medicalAuthorizedHospital/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d7cce910952a5591edd8afb032361e20",
-      "bugId": "717"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-053",
@@ -1579,14 +1579,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-HOS-03",
-      "status": "未通过",
-      "actual": "验收未达成：医院名称与联系方式校验、图片格式大小限制、特殊字符转义、角色鉴权与变更日志均未实现；实测接口 POST /medicalAuthorizedHospital/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ff1989b30e38d24da2965a7b2b87ceec",
-      "bugId": "718"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-054",
@@ -1606,14 +1606,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-HOS-04",
-      "status": "未通过",
-      "actual": "验收未达成：医院名称与联系方式校验、图片格式大小限制、特殊字符转义、角色鉴权与变更日志均未实现；实测接口 POST /medicalAuthorizedHospital/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c3a5193f03676efc0b33e704abc08208",
-      "bugId": "719"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-055",
@@ -1633,14 +1633,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-HOS-05",
-      "status": "未通过",
-      "actual": "验收未达成：医院名称与联系方式校验、图片格式大小限制、特殊字符转义、角色鉴权与变更日志均未实现；实测接口 POST /medicalAuthorizedHospital/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4af426f19e5e3b46f162c5aab9a1eb1e",
-      "bugId": "720"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-056",
@@ -1660,14 +1660,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-HOS-06",
-      "status": "未通过",
-      "actual": "验收未达成：医院名称与联系方式校验、图片格式大小限制、特殊字符转义、角色鉴权与变更日志均未实现；实测接口 POST /medicalAuthorizedHospital/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "009d4182b922f66ffb8d37135c6f5053",
-      "bugId": "721"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-057",
@@ -1688,14 +1688,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-HOS-01",
-      "status": "未通过",
-      "actual": "规则未落实：医院管理规则未在接口层落实（无必填与格式校验、无角色鉴权、无变更日志）；对照规则「医院名称必填且不超过 50 字符，缺失时提示「医…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d50919c7961453ad948802d7e02fffdc",
-      "bugId": "722"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-058",
@@ -1716,14 +1716,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-HOS-02",
-      "status": "未通过",
-      "actual": "规则未落实：医院管理规则未在接口层落实（无必填与格式校验、无角色鉴权、无变更日志）；对照规则「联系方式必填并符合座机格式区号-号码或 11 位…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "727b84c367a1195038b4e7aaf14d114d",
-      "bugId": "723"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-059",
@@ -1744,14 +1744,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-HOS-03",
-      "status": "未通过",
-      "actual": "规则未落实：医院管理规则未在接口层落实（无必填与格式校验、无角色鉴权、无变更日志）；对照规则「logo 与资质图片仅支持 jpg 与 png …」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cdc42f97d42fdd1a395fe44103112789",
-      "bugId": "724"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-060",
@@ -1772,14 +1772,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-HOS-04",
-      "status": "未通过",
-      "actual": "规则未落实：医院管理规则未在接口层落实（无必填与格式校验、无角色鉴权、无变更日志）；对照规则「医院名称、地址与资质说明中的 # & < > 特…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c0989ff9318cfab00c56e788dac30ff6",
-      "bugId": "725"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-061",
@@ -1800,14 +1800,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-HOS-05",
-      "status": "未通过",
-      "actual": "规则未落实：医院管理规则未在接口层落实（无必填与格式校验、无角色鉴权、无变更日志）；对照规则「仅科室负责人可编辑医院信息、上传图片与维护授权状…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:54:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "77bd8ab7cd4f0cbd35c32505f5baf2ce",
-      "bugId": "726"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-062",
@@ -1828,14 +1828,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-HOS-06",
-      "status": "未通过",
-      "actual": "规则未落实：医院管理规则未在接口层落实（无必填与格式校验、无角色鉴权、无变更日志）；对照规则「医院授权状态按授权结束日期与当前日期计算，状态流…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:55:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9d3ea411dec741ab6d814218af89329f",
-      "bugId": "727"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-063",
@@ -1856,14 +1856,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-HOS-07",
-      "status": "未通过",
-      "actual": "规则未落实：医院管理规则未在接口层落实（无必填与格式校验、无角色鉴权、无变更日志）；对照规则「授权结束日期不得早于授权开始日期，不满足时阻止保…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:55:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e6cc4629d2b1d25b2d945c305c921558",
-      "bugId": "728"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-064",
@@ -1884,14 +1884,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-HOS-08",
-      "status": "未通过",
-      "actual": "规则未落实：医院管理规则未在接口层落实（无必填与格式校验、无角色鉴权、无变更日志）；对照规则「个人二维码生成时 hosp 字段取本院医院编号 …」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:55:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "803ac453ca6a85dde81661745dce3dd0",
-      "bugId": "729"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-065",
@@ -1912,14 +1912,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-HOS-09",
-      "status": "未通过",
-      "actual": "规则未落实：医院管理规则未在接口层落实（无必填与格式校验、无角色鉴权、无变更日志）；对照规则「医院信息被科室、医护档案或二维码引用时不得删除；…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:55:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "39c70d47846f378853f34a187dbd7fdf",
-      "bugId": "730"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-HOS-066",
@@ -1940,14 +1940,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-HOS-10",
-      "status": "未通过",
-      "actual": "规则未落实：医院管理规则未在接口层落实（无必填与格式校验、无角色鉴权、无变更日志）；对照规则「医院信息编辑、图片变更与授权状态变更均记录操作日…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:55:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a180bb2c24abe3b063f4a3bff2ddb306",
-      "bugId": "731"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     }
   ],
   "qualityGate": [

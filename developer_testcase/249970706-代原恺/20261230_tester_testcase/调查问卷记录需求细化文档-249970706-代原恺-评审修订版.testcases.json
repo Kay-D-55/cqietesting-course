@@ -30,14 +30,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QRE-01",
-      "status": "未通过",
-      "actual": "无满意度问卷推送接口与推送记录表，无法按患者生成推送记录与填写提醒。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:32:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "04f8e0c7fbeba2eff5a58aabe31109a7",
-      "bugId": "462"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-002",
@@ -60,14 +60,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-QRE-01",
-      "status": "未通过",
-      "actual": "addUpdateContent 未校验评价分值与必答项必填，空答卷可提交成功，无逐题提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:32:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8ccc3c9ab498dc68b5d04badb5853c1b",
-      "bugId": "463"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-003",
@@ -90,14 +90,14 @@
         "列表条数不变"
       ],
       "trace": "F-QRE-01",
-      "status": "未通过",
-      "actual": "评价分值无 0-100 整数校验，建议无 500 字符上限，超长与非法分值可直接入库。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:32:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "84e3dcfa40ff803d42047bb54e1d005d",
-      "bugId": "464"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-004",
@@ -120,14 +120,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-QRE-01",
-      "status": "未通过",
-      "actual": "答卷提交无幂等与防重，连续提交生成重复答卷或覆盖答案。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:32:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "08aae620cc7a34610d3ba5897c694ba2",
-      "bugId": "465"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-005",
@@ -151,14 +151,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QRE-02",
-      "status": "未通过",
-      "actual": "无问卷记录分页查询接口，无法按患者、问卷与回收情况筛选。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:32:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c8366f128981bb91289a9c58167c5a2a",
-      "bugId": "466"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-006",
@@ -181,14 +181,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-QRE-02",
-      "status": "未通过",
-      "actual": "无问卷记录分页查询接口，无法按患者、问卷与回收情况筛选。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:32:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8d18f91fad0fa158923216770dfc45d6",
-      "bugId": "467"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-007",
@@ -211,13 +211,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-QRE-02",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 无（无记录列表接口），组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:32:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5a7180be5121b139a6b206e08ec76cda",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -242,14 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QRE-03",
-      "status": "未通过",
-      "actual": "addUpdateContent 仅按题目保存答案，无回收状态回写、评价分值与建议字段。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0eaa93bf7a440be1ef71aba55d45749a",
-      "bugId": "468"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-009",
@@ -272,14 +272,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-QRE-03",
-      "status": "未通过",
-      "actual": "addUpdateContent 未校验评价分值与必答项必填，空答卷可提交成功，无逐题提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "45026981117a754145a809aabec53a97",
-      "bugId": "469"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-010",
@@ -302,14 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-QRE-03",
-      "status": "未通过",
-      "actual": "评价分值无 0-100 整数校验，建议无 500 字符上限，超长与非法分值可直接入库。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0118601ee76e18caa22d3dff374fe8e4",
-      "bugId": "470"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-011",
@@ -332,14 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-QRE-03",
-      "status": "未通过",
-      "actual": "答卷提交无幂等与防重，连续提交生成重复答卷或覆盖答案。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3b87cd234a3ba4435e1e2f7a7f3297c3",
-      "bugId": "471"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-012",
@@ -362,13 +362,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-QRE-03",
-      "status": "跳过",
-      "actual": "记录状态（待作答、已回收、未回收）未建模，本轮跳过停用类用例。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4f321b6de7b22c48bfccf85677d0a32a",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -392,14 +392,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-QRE-03",
-      "status": "未通过",
-      "actual": "答卷与记录无逻辑删除字段，删除策略未定义，提交记录不可追溯作废。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ef693ea9909a62c37ba9cb6e0bc72722",
-      "bugId": "472"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-014",
@@ -423,14 +423,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QRE-04",
-      "status": "未通过",
-      "actual": "提交答案未校验必答项完整性与多选至少 1 项，缺答仍可写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f7d5591360db07fa04e386b4b76d84a0",
-      "bugId": "473"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-015",
@@ -454,14 +454,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QRE-05",
-      "status": "未通过",
-      "actual": "无 7 天超时扫描任务与未回收标记，无提醒记录与提醒次数。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e6e156f055b78a8435dab51e9497227d",
-      "bugId": "474"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-016",
@@ -485,14 +485,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QRE-06",
-      "status": "未通过",
-      "actual": "已提交答卷可再次提交并覆盖答案，无「您已填写过该问卷」拦截。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "108cd6cd299aa0341b641316de9f8ef8",
-      "bugId": "475"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-017",
@@ -516,14 +516,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QRE-07",
-      "status": "未通过",
-      "actual": "无满意度均值、回收数、推送数与回收率统计接口与报表。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "90ff7f718ec912587e26a0e037896c4a",
-      "bugId": "476"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-018",
@@ -546,14 +546,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-QRE-07",
-      "status": "未通过",
-      "actual": "无满意度均值、回收数、推送数与回收率统计接口与报表。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9ba59896f03e2d3ed22fa0ff94575ed6",
-      "bugId": "477"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-019",
@@ -576,13 +576,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-QRE-07",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 无（无记录列表接口），组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1b942b9811e02c7c38a10aa540210d3d",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -607,14 +607,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QRE-08",
-      "status": "未通过",
-      "actual": "无问卷记录导出接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d015dae62cf4cfcd1885cffbbcfc91e6",
-      "bugId": "478"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-021",
@@ -637,14 +637,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-QRE-08",
-      "status": "未通过",
-      "actual": "无问卷记录导出接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e66909fd8f89f5b47f3e0662e1f8f61f",
-      "bugId": "479"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-022",
@@ -667,13 +667,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-QRE-08",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 无（无记录列表接口），组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:33:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "37d92c56638e67a8ec980db53bd05d61",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -698,14 +698,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-QRE-09",
-      "status": "未通过",
-      "actual": "无答卷详情接口，答案按题目 id 存储且未保存题目快照，题目修改后历史答卷展示随之变化。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ca460113f52323c1dce124cb35c89397",
-      "bugId": "480"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-024",
@@ -728,14 +728,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "addUpdateContent 未校验评价分值与必答项必填，空答卷可提交成功，无逐题提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "27a8d764b7c6de7f16e80a7c8249bd43",
-      "bugId": "481"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-025",
@@ -758,14 +758,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "答卷提交无幂等与防重，连续提交生成重复答卷或覆盖答案。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "810a392271744edb490062123151bc94",
-      "bugId": "482"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-026",
@@ -788,14 +788,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "评价分值无 0-100 整数校验，建议无 500 字符上限，超长与非法分值可直接入库。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0fdfca3552d503a7cd2d67cbac240264",
-      "bugId": "483"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-027",
@@ -818,14 +818,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "接口仅校验登录态，未校验答卷是否属于当前患者，任意登录账号可按记录 id 提交他人答卷。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "14ff1d5810c32c9cd668f6d70c9fd01f",
-      "bugId": "484"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-028",
@@ -848,14 +848,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "未校验问卷状态与患者档案状态，已下线问卷与停用患者仍可提交答卷。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e6208f3034a512ef5c68382c6f03a01d",
-      "bugId": "485"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-029",
@@ -878,14 +878,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "异常场景「必答校验失败（多选题目 0 项或必答项留空）」：调查问卷记录规则未在接口层落实（无记录表、无状态、无超时任务、无统计）（POST /recordTemplate/queryTemplateByPage）。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "73ed90fb406118a1f56dced56eaf7efb",
-      "bugId": "486"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-030",
@@ -908,14 +908,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无 7 天超时扫描与未回收标记，无提醒记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c1dcb59b07a5f6d91893412b355a5b28",
-      "bugId": "487"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-031",
@@ -938,14 +938,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "评价分值无 0-100 整数校验，建议无 500 字符上限，超长与非法分值可直接入库。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ab54e6c1ee8c0d2c7a570ea3001bce39",
-      "bugId": "488"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-032",
@@ -967,13 +967,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未携带令牌调用 POST /recordTemplate/queryTemplateByPage 返回 {\"success\":false,\"code\":\"LOGIN_ERROR\",\"message\":\"token为空\"}，业务数据未返回；未登录访问前端业务路由跳转登录页，通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d4a3e6a2f78735f1b28eb6a3b6c4882c",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -996,13 +996,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：系统仅内置管理员账号 15088889999（249970706），无普通医护与患者账号，无法构造跨角色越权；代码核查见接口仅校验登录态、未按数据归属过滤，越权风险已在规则类用例中记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0d2d6446656d0b1960597286719f651b",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1024,13 +1024,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f5dbf6188b525c9a1df1261fa28f56e7",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1052,13 +1052,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7ae272e4725caf34d392eaef30781afe",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1080,13 +1080,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行 50 条操作日志抽查，系统目前仅记录登录与少量业务日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "63dc6beb0eeeb33857cb9a1ec8d23bf1",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1108,13 +1108,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：仅在本机 Windows 桌面浏览器验证接口与页面，未覆盖 Chrome 与 Edge 多版本分辨率矩阵。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:34:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f15b538195a2b6f4997c8ac86d206b16",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1135,14 +1135,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-QRE-01",
-      "status": "未通过",
-      "actual": "验收未达成：7 天未回收标记与提醒、重复提交拦截、必答校验、回收率统计与题目快照均未实现；实测接口 POST /recordTemplate/queryTemplateByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9dc7b1fd0c98a550cef25a845761922d",
-      "bugId": "489"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-039",
@@ -1162,14 +1162,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-QRE-02",
-      "status": "未通过",
-      "actual": "验收未达成：7 天未回收标记与提醒、重复提交拦截、必答校验、回收率统计与题目快照均未实现；实测接口 POST /recordTemplate/queryTemplateByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4f0fa497b8429e81cb05f4d80d55dd68",
-      "bugId": "490"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-040",
@@ -1189,14 +1189,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-QRE-03",
-      "status": "未通过",
-      "actual": "验收未达成：7 天未回收标记与提醒、重复提交拦截、必答校验、回收率统计与题目快照均未实现；实测接口 POST /recordTemplate/queryTemplateByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "51a66a4a8a9a926d2729af3b14bb780c",
-      "bugId": "491"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-041",
@@ -1216,14 +1216,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-QRE-04",
-      "status": "未通过",
-      "actual": "验收未达成：7 天未回收标记与提醒、重复提交拦截、必答校验、回收率统计与题目快照均未实现；实测接口 POST /recordTemplate/queryTemplateByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ddafb2e2460ead2bdeb13768be71d9e7",
-      "bugId": "492"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-042",
@@ -1243,14 +1243,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-QRE-05",
-      "status": "未通过",
-      "actual": "验收未达成：7 天未回收标记与提醒、重复提交拦截、必答校验、回收率统计与题目快照均未实现；实测接口 POST /recordTemplate/queryTemplateByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "66776b5c8c346b4e33893e47f06621fc",
-      "bugId": "493"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-043",
@@ -1270,14 +1270,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-QRE-06",
-      "status": "未通过",
-      "actual": "验收未达成：7 天未回收标记与提醒、重复提交拦截、必答校验、回收率统计与题目快照均未实现；实测接口 POST /recordTemplate/queryTemplateByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "492d63a700052fb9d92c53cb1d746e83",
-      "bugId": "494"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-044",
@@ -1298,14 +1298,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QRE-01",
-      "status": "未通过",
-      "actual": "规则未落实：调查问卷记录规则未在接口层落实（无记录表、无状态、无超时任务、无统计）；对照规则「满意度问卷推送须选择状态为已发布的满意度问卷与患…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d3154cdc74c37ed4c3ee364bcf94bf59",
-      "bugId": "495"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-045",
@@ -1326,14 +1326,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QRE-02",
-      "status": "未通过",
-      "actual": "规则未落实：调查问卷记录规则未在接口层落实（无记录表、无状态、无超时任务、无统计）；对照规则「推送后超过 7 天未提交答卷的记录标记未回收，并…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ec2e7bb66c9f9878fd902bf9c73c6bdb",
-      "bugId": "496"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-046",
@@ -1354,14 +1354,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QRE-03",
-      "status": "未通过",
-      "actual": "规则未落实：调查问卷记录规则未在接口层落实（无记录表、无状态、无超时任务、无统计）；对照规则「已回收记录不可重复提交，患者再次提交时提示已填写…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2e32aed6064d0513ba8990fc3208d8a6",
-      "bugId": "497"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-047",
@@ -1382,14 +1382,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QRE-04",
-      "status": "未通过",
-      "actual": "规则未落实：调查问卷记录规则未在接口层落实（无记录表、无状态、无超时任务、无统计）；对照规则「患者提交答卷前须完成全部必答项，多选题至少选择 …」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "058a172a862f2d2c43815c21e27dd9d6",
-      "bugId": "498"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-048",
@@ -1410,14 +1410,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QRE-05",
-      "status": "未通过",
-      "actual": "规则未落实：调查问卷记录规则未在接口层落实（无记录表、无状态、无超时任务、无统计）；对照规则「回收率等于统计区间内回收数除以推送数，统计区间包…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7e1a6b6487498dff82874718d97773aa",
-      "bugId": "499"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-049",
@@ -1438,14 +1438,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QRE-06",
-      "status": "未通过",
-      "actual": "规则未落实：调查问卷记录规则未在接口层落实（无记录表、无状态、无超时任务、无统计）；对照规则「记录状态取待作答、已回收、未回收三值；已回收不可…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a2c9e1fa2403dcfedbb07ff5234b8e2a",
-      "bugId": "500"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-050",
@@ -1466,14 +1466,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QRE-07",
-      "status": "未通过",
-      "actual": "规则未落实：调查问卷记录规则未在接口层落实（无记录表、无状态、无超时任务、无统计）；对照规则「答卷提交后不可修改，删除按逻辑删除处理；已回收答…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d890dc1c6eaf7b59c058740f672eb009",
-      "bugId": "501"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-051",
@@ -1494,14 +1494,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QRE-08",
-      "status": "未通过",
-      "actual": "规则未落实：调查问卷记录规则未在接口层落实（无记录表、无状态、无超时任务、无统计）；对照规则「列表、详情与导出均对患者手机号脱敏展示，保留前 …」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "234f74ba8ad9e215c089b5e9a26151aa",
-      "bugId": "502"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-052",
@@ -1522,14 +1522,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QRE-09",
-      "status": "未通过",
-      "actual": "规则未落实：调查问卷记录规则未在接口层落实（无记录表、无状态、无超时任务、无统计）；对照规则「仅患者本人可提交答卷；医护人员可查看名下患者答卷…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:35:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5add0149cf2f4c703f89b36271ffb11b",
-      "bugId": "503"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-QRE-053",
@@ -1550,14 +1550,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-QRE-10",
-      "status": "未通过",
-      "actual": "规则未落实：调查问卷记录规则未在接口层落实（无记录表、无状态、无超时任务、无统计）；对照规则「推送、提醒、答卷回收与导出均写入操作日志，记录操…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:36:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "20a8212d0b2644a3edf72ec830386f45",
-      "bugId": "504"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     }
   ],
   "qualityGate": [

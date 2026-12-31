@@ -30,13 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CFG-01",
-      "status": "通过",
-      "actual": "管理员登录后调用 GET /dataDictionary/getAllDictionaryType 返回 success=true，data 含 000 至 008 共 9 类字典类型（推送文章状态、随访记录沟通状态、随访记录状态、随访记录模板类型、随访记录模板状态、用户表身份状态、宣教表模板类型、宣教模板状态、随访记录问题类型）；getAllDictionary 返回按类型分组的字典项，getDictionaryByType 查询 005 返回空列表；无随访次数与在线预约参数配置接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:03:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "379fe48797c8780b3c4141e7b84d9f3e",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -60,13 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-CFG-01",
-      "status": "通过",
-      "actual": "默认分页加载：管理员登录后调用 GET /dataDictionary/getAllDictionaryType 返回 success=true，data 含 000 至 008 共 9 类字典类型（推送文章状态、随访记录沟通状态、随访记录状态、随访记录模板类型、随访记录模板状态、用户表身份状态、宣教表模板类型、宣教模板状态、随访记录问题类型）；getAllDictionary 返回按类型分组的字典项，getDictionaryByType 查询 005 返回空列表；无随访次数与在线预约参数配置接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:03:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f292b704c254edfbff01d144f4411946",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -90,13 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-CFG-01",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 typeCode、label、status，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:03:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8c683928d4a198233ca5c3ac28537c2f",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -121,14 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CFG-02",
-      "status": "未通过",
-      "actual": "getDictionaryByType 与 getAllDictionary 可按类型返回字典项，但无分页、无状态与标签筛选，单类型字典项一次全量返回。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:03:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9729be4d01581355c9f29a7130068608",
-      "bugId": "824"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-005",
@@ -151,14 +151,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-CFG-02",
-      "status": "未通过",
-      "actual": "getDictionaryByType 与 getAllDictionary 可按类型返回字典项，但无分页、无状态与标签筛选，单类型字典项一次全量返回。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:03:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d4dce923b794a7e98e1969f5a2230aa5",
-      "bugId": "825"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-006",
@@ -181,13 +181,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-CFG-02",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 typeCode、label、status，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:03:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0b88313f7676cd5de8491139b36f7278",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -211,13 +211,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-CFG-02",
-      "status": "跳过",
-      "actual": "updateDictionaryValid 仅切换启停状态位，停用项未在新表单下拉中过滤，停用即时生效无法验证，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:03:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "dda9e11f52d74a36ddf2389385f85ac9",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -241,14 +241,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-CFG-02",
-      "status": "未通过",
-      "actual": "DELETE /dataDictionary/deleteDataDictionary/{id} 物理删除字典项，无逻辑删除字段，未拦截被业务引用的字典项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:03:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "dd1b6eb278e52e365389b1e5382a2983",
-      "bugId": "826"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-009",
@@ -272,14 +272,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CFG-03",
-      "status": "未通过",
-      "actual": "addDataDictionary 直接写入类型码、标签、键值与排序，未校验键值唯一与长度为 2-32 位。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:03:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "87a9499770217a149bb8a69888f08ccf",
-      "bugId": "827"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-010",
@@ -302,14 +302,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-CFG-03",
-      "status": "未通过",
-      "actual": "addDataDictionary 未校验类型码、标签、键值与排序必填，空标签可写入字典项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:03:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "572aaa15bb2ab7e91dc66eafe9a9884b",
-      "bugId": "828"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-011",
@@ -332,14 +332,14 @@
         "列表条数不变"
       ],
       "trace": "F-CFG-03",
-      "status": "未通过",
-      "actual": "键值无 2-32 位字母数字下划线校验、排序号无 1-999 整数校验，超长与负数排序可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:03:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ac7b4fed7a1f4eab53e8db9673556004",
-      "bugId": "829"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-012",
@@ -362,14 +362,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-CFG-03",
-      "status": "未通过",
-      "actual": "addDataDictionary 无幂等键与防重，连续调用生成多条相同字典项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:03:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "954d74adf18766612e2c36c57cfd90bc",
-      "bugId": "830"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-013",
@@ -392,13 +392,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-CFG-03",
-      "status": "跳过",
-      "actual": "updateDictionaryValid 仅切换启停状态位，停用项未在新表单下拉中过滤，停用即时生效无法验证，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:03:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "eb0931dca08f939b88d6671da340d7fa",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -422,14 +422,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-CFG-03",
-      "status": "未通过",
-      "actual": "DELETE /dataDictionary/deleteDataDictionary/{id} 物理删除字典项，无逻辑删除字段，未拦截被业务引用的字典项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "076f5fec6c953464a1fa4ad37c3e08d5",
-      "bugId": "831"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-015",
@@ -453,14 +453,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CFG-04",
-      "status": "未通过",
-      "actual": "updateDataDictionary 直接更新字段，键值改为同类型已存在值不提示「键值已存在」。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8a859917e477ffc3ebe9b39f321dcea7",
-      "bugId": "832"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-016",
@@ -483,14 +483,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-CFG-04",
-      "status": "未通过",
-      "actual": "addDataDictionary 未校验类型码、标签、键值与排序必填，空标签可写入字典项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "91726f876804126746d42a4223e7f6c9",
-      "bugId": "833"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-017",
@@ -513,14 +513,14 @@
         "列表条数不变"
       ],
       "trace": "F-CFG-04",
-      "status": "未通过",
-      "actual": "键值无 2-32 位字母数字下划线校验、排序号无 1-999 整数校验，超长与负数排序可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "aeff711d04e281ca53ce1c1ada89aaf7",
-      "bugId": "834"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-018",
@@ -543,14 +543,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-CFG-04",
-      "status": "未通过",
-      "actual": "addDataDictionary 无幂等键与防重，连续调用生成多条相同字典项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5ae06f46dc3642616f57fa681ed25b92",
-      "bugId": "835"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-019",
@@ -574,14 +574,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CFG-05",
-      "status": "未通过",
-      "actual": "updateDictionaryValid 可切换启停，但无二次确认与变更原因，停用项未在业务下拉接口过滤。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0934a80b8ed8c44645f5fa56a20ba467",
-      "bugId": "836"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-020",
@@ -604,13 +604,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-CFG-05",
-      "status": "跳过",
-      "actual": "updateDictionaryValid 仅切换启停状态位，停用项未在新表单下拉中过滤，停用即时生效无法验证，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0d1c6d4242f7e7a52614e37223759fb4",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -634,14 +634,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-CFG-05",
-      "status": "未通过",
-      "actual": "DELETE /dataDictionary/deleteDataDictionary/{id} 物理删除字典项，无逻辑删除字段，未拦截被业务引用的字典项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "616e724473eedd8b99c09bc7f68988c2",
-      "bugId": "837"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-022",
@@ -665,14 +665,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CFG-06",
-      "status": "未通过",
-      "actual": "deleteDataDictionary/{id} 直接删除字典项，无逻辑删除字段，未拦截被病种、随访方式引用的字典项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "247aec31d6c14b42822c521c8ded3634",
-      "bugId": "838"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-023",
@@ -695,13 +695,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-CFG-06",
-      "status": "跳过",
-      "actual": "updateDictionaryValid 仅切换启停状态位，停用项未在新表单下拉中过滤，停用即时生效无法验证，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3c9b59ef2e75918c22da24fbafefd083",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -725,14 +725,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-CFG-06",
-      "status": "未通过",
-      "actual": "DELETE /dataDictionary/deleteDataDictionary/{id} 物理删除字典项，无逻辑删除字段，未拦截被业务引用的字典项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9136f73bb8c94ee374acfac572b51995",
-      "bugId": "839"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-025",
@@ -756,14 +756,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CFG-07",
-      "status": "未通过",
-      "actual": "addDataDictionary 未做同类型键值唯一校验，重复键值可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4ee2eea58d76231db56a9f96179a98bf",
-      "bugId": "840"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-026",
@@ -787,14 +787,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CFG-08",
-      "status": "未通过",
-      "actual": "无随访次数参数配置接口与存储字段，随访次数 1-12 默认 5 不可配置。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "71c0d08d6e40a38420f0f39ebfd051cb",
-      "bugId": "841"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-027",
@@ -817,14 +817,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-CFG-08",
-      "status": "未通过",
-      "actual": "addDataDictionary 未校验类型码、标签、键值与排序必填，空标签可写入字典项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5e9e356d972181fe541a347a0e4e1418",
-      "bugId": "842"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-028",
@@ -847,14 +847,14 @@
         "列表条数不变"
       ],
       "trace": "F-CFG-08",
-      "status": "未通过",
-      "actual": "键值无 2-32 位字母数字下划线校验、排序号无 1-999 整数校验，超长与负数排序可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:04:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "86dc35952f1c313bd1b2b9f7931770b1",
-      "bugId": "843"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-029",
@@ -877,14 +877,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-CFG-08",
-      "status": "未通过",
-      "actual": "addDataDictionary 无幂等键与防重，连续调用生成多条相同字典项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "dca948f8b3a9c320239853f5aa96b4b8",
-      "bugId": "844"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-030",
@@ -908,14 +908,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CFG-09",
-      "status": "未通过",
-      "actual": "无在线预约开关、可预约时段 08:00-17:00 与可提前 1-7 天的配置接口与存储。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1203ce0c6592d59db4316a0211114c23",
-      "bugId": "845"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-031",
@@ -938,14 +938,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "addDataDictionary 未校验类型码、标签、键值与排序必填，空标签可写入字典项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a69f08e030ec539c3b82bb96b3a39ec9",
-      "bugId": "846"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-032",
@@ -968,14 +968,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "同类型下键值无唯一校验，重复键值可保存并导致下拉选项重复。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "fd356af00ffc8321f86ee87bd093eacd",
-      "bugId": "847"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-033",
@@ -998,14 +998,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "键值无 2-32 位字母数字下划线校验、排序号无 1-999 整数校验，超长与负数排序可保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b12bbc58b7484a83abbea6f66cdf2d08",
-      "bugId": "848"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-034",
@@ -1028,14 +1028,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "接口仅校验登录令牌，未按系统管理员角色鉴权，任意登录账号可新增、修改与删除字典项，未返回 403。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "01dab98d5ae17977b76bd59c0cab63e4",
-      "bugId": "849"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-035",
@@ -1058,14 +1058,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "新增字典项未校验类型码是否存在，不存在的类型码可写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "047b7cb6606d5e1763138459ffb6fb2e",
-      "bugId": "850"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-036",
@@ -1088,14 +1088,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "addDataDictionary 无幂等键与防重，连续调用生成多条相同字典项。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "74d3b191a86fe19ab5794ac187a9a65c",
-      "bugId": "851"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-037",
@@ -1118,14 +1118,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无随访次数参数配置接口，0、-1、13 与 2.5 的拒绝逻辑无法验证。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "259a53d08b77b95ff7a9cafb2a7a2dc1",
-      "bugId": "852"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-038",
@@ -1148,14 +1148,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "DELETE /dataDictionary/deleteDataDictionary/{id} 直接删除字典项，未拦截被病种、随访方式等下拉引用的字典项，无引用数量提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f842cd75ac5ad1fd1676118e1396276f",
-      "bugId": "853"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-039",
@@ -1177,13 +1177,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未携带令牌调用 POST /dataDictionary/getAllDictionary 返回 {\"success\":false,\"code\":\"LOGIN_ERROR\",\"message\":\"token为空\"}，业务数据未返回；未登录访问前端业务路由跳转登录页，通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "78fe729abc0f2f6723672eaf8bd368d7",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1206,13 +1206,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：系统仅内置管理员账号 15088889999（249970706），无普通医护与患者账号，无法构造跨角色越权；代码核查见接口仅校验登录态、未按数据归属过滤，越权风险已在规则类用例中记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ce6b03be77e6e75ba4571659b4ca9e8a",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1234,13 +1234,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "105d0deeb735cf28ca7d180095442a76",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1262,13 +1262,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0d5875a96cea272306b3944949bc15db",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1290,13 +1290,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行 50 条操作日志抽查，系统目前仅记录登录与少量业务日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:05:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "96d80348c213c2aa81a464af556b5e6e",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1318,13 +1318,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：仅在本机 Windows 桌面浏览器验证接口与页面，未覆盖 Chrome 与 Edge 多版本分辨率矩阵。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "33b2a856c82590c2a9c3e6d7e4915244",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1345,14 +1345,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CFG-01",
-      "status": "未通过",
-      "actual": "验收未达成：键值唯一与格式校验、停用项不可选、随访次数 1-12 配置、在线预约时段与可提前天数配置均未实现；实测接口 POST /dataDictionary/getAllDictionary。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0f9cd02f5bacf5ea96afa8e319a02c08",
-      "bugId": "854"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-046",
@@ -1372,14 +1372,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CFG-02",
-      "status": "未通过",
-      "actual": "验收未达成：键值唯一与格式校验、停用项不可选、随访次数 1-12 配置、在线预约时段与可提前天数配置均未实现；实测接口 POST /dataDictionary/getAllDictionary。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e86fbc06ab908bdcc49e189bbb79df94",
-      "bugId": "855"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-047",
@@ -1399,14 +1399,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CFG-03",
-      "status": "未通过",
-      "actual": "验收未达成：键值唯一与格式校验、停用项不可选、随访次数 1-12 配置、在线预约时段与可提前天数配置均未实现；实测接口 POST /dataDictionary/getAllDictionary。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a9c88ba3ac4409941286f17b37036f02",
-      "bugId": "856"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-048",
@@ -1426,14 +1426,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CFG-04",
-      "status": "未通过",
-      "actual": "验收未达成：键值唯一与格式校验、停用项不可选、随访次数 1-12 配置、在线预约时段与可提前天数配置均未实现；实测接口 POST /dataDictionary/getAllDictionary。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "327cbd2b36cb66b4743a29f9268fd8ba",
-      "bugId": "857"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-049",
@@ -1453,14 +1453,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CFG-05",
-      "status": "未通过",
-      "actual": "验收未达成：键值唯一与格式校验、停用项不可选、随访次数 1-12 配置、在线预约时段与可提前天数配置均未实现；实测接口 POST /dataDictionary/getAllDictionary。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "506977dbe37cf914ca2b7312013396bc",
-      "bugId": "858"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-050",
@@ -1480,14 +1480,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CFG-06",
-      "status": "未通过",
-      "actual": "验收未达成：键值唯一与格式校验、停用项不可选、随访次数 1-12 配置、在线预约时段与可提前天数配置均未实现；实测接口 POST /dataDictionary/getAllDictionary。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1550476905e2661e663dff1f7fd121fa",
-      "bugId": "859"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-051",
@@ -1508,14 +1508,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CFG-01",
-      "status": "未通过",
-      "actual": "规则未落实：参数配置规则未在接口层落实（无唯一校验、无引用拦截、无随访次数与在线预约参数配置）；对照规则「同类型下字典项键值唯一，重复时提示「键值已存在」…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e8a640d4f6d65881356538058c163f02",
-      "bugId": "860"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-052",
@@ -1536,14 +1536,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CFG-02",
-      "status": "未通过",
-      "actual": "规则未落实：参数配置规则未在接口层落实（无唯一校验、无引用拦截、无随访次数与在线预约参数配置）；对照规则「同类型下字典项标签唯一，类型码必须为已存在的字典…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "521c13d983ffee0e085fd8579f2d2982",
-      "bugId": "861"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-053",
@@ -1564,14 +1564,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CFG-03",
-      "status": "未通过",
-      "actual": "规则未落实：参数配置规则未在接口层落实（无唯一校验、无引用拦截、无随访次数与在线预约参数配置）；对照规则「字典项停用后新表单不可选、历史数据保留原文并标注…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f406033a9a825d659226ffd963d31b3f",
-      "bugId": "862"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-054",
@@ -1592,14 +1592,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CFG-04",
-      "status": "未通过",
-      "actual": "规则未落实：参数配置规则未在接口层落实（无唯一校验、无引用拦截、无随访次数与在线预约参数配置）；对照规则「排序号取 1-999 整数，非整数或越界时提示非…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e052e50841016c2206e340bc377d1cfb",
-      "bugId": "863"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-055",
@@ -1620,14 +1620,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CFG-05",
-      "status": "未通过",
-      "actual": "规则未落实：参数配置规则未在接口层落实（无唯一校验、无引用拦截、无随访次数与在线预约参数配置）；对照规则「删除字典项按删除策略处理：被病种、随访方式或随访…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4fef51ffc421e4664ccf139779e32c5e",
-      "bugId": "864"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-056",
@@ -1648,14 +1648,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CFG-06",
-      "status": "未通过",
-      "actual": "规则未落实：参数配置规则未在接口层落实（无唯一校验、无引用拦截、无随访次数与在线预约参数配置）；对照规则「随访次数取 1-12 整数，取 0、-1、13 …」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "dfa83dda101585fc4b4bc98849bf6477",
-      "bugId": "865"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-057",
@@ -1676,14 +1676,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CFG-07",
-      "status": "未通过",
-      "actual": "规则未落实：参数配置规则未在接口层落实（无唯一校验、无引用拦截、无随访次数与在线预约参数配置）；对照规则「随访次数保存后，出院登记按新值生成对应条数随访记…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4a4f70463238f5179af2fbf066100f2a",
-      "bugId": "866"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-058",
@@ -1704,14 +1704,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CFG-08",
-      "status": "未通过",
-      "actual": "规则未落实：参数配置规则未在接口层落实（无唯一校验、无引用拦截、无随访次数与在线预约参数配置）；对照规则「在线预约时段取 08:00-17:00，结束时间…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:06:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b9a8c21266c63e85a40720c553bfe1d7",
-      "bugId": "867"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-059",
@@ -1732,14 +1732,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CFG-09",
-      "status": "未通过",
-      "actual": "规则未落实：参数配置规则未在接口层落实（无唯一校验、无引用拦截、无随访次数与在线预约参数配置）；对照规则「参数配置变更记录变更原因、变更人、变更前后值并写…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f778ce98bc80c4c7080a16bf406b292f",
-      "bugId": "868"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CFG-060",
@@ -1760,14 +1760,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CFG-10",
-      "status": "未通过",
-      "actual": "规则未落实：参数配置规则未在接口层落实（无唯一校验、无引用拦截、无随访次数与在线预约参数配置）；对照规则「仅系统管理员可查询、新增、编辑、停用、启用与删除…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "65779394626f7b5ae57ab78a6c20409f",
-      "bugId": "869"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     }
   ],
   "qualityGate": [

@@ -30,13 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CON-01",
-      "status": "通过",
-      "actual": "管理员登录后调用 POST /chatConsultationRecord/getNurseHistoryChat（currentPage=1、pageSize=5）返回 success=true、totalCount=0、list=[]；系统有 insertChatInfo 存储问诊信息及 queryChatByNurse、queryPatientChat、queryById 接口，无会话归档与转接记录表。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5b69c25038134012cc3b2d393caf22d4",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -60,13 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-CON-01",
-      "status": "通过",
-      "actual": "默认分页加载：管理员登录后调用 POST /chatConsultationRecord/getNurseHistoryChat（currentPage=1、pageSize=5）返回 success=true、totalCount=0、list=[]；系统有 insertChatInfo 存储问诊信息及 queryChatByNurse、queryPatientChat、queryById 接口，无会话归档与转接记录表。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4439963e8dbd29b96a1e037167c166be",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -90,13 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-CON-01",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 patientName、status，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "beba8b688c8f800441d5827dc4389cd7",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -120,13 +120,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-CON-01",
-      "status": "跳过",
-      "actual": "会话状态（待回复、已回复、已归档）未建模，本轮跳过停用类用例。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "85b3172c357ec7854d3c982c7bb80d50",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -150,14 +150,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-CON-01",
-      "status": "未通过",
-      "actual": "会话消息无删除接口与逻辑删除字段，留存不少于 1 年的口径无字段支撑。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e95a4ca2b69380ca1a70c6e382933728",
-      "bugId": "591"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-006",
@@ -181,14 +181,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CON-02",
-      "status": "未通过",
-      "actual": "POST /chatConsultationRecord/insertChatInfo 仅存聊天内容，无会话实体与状态字段，未按主责医护转接，无离线判定。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5d189ae801ce31298cdcce7ccce50e14",
-      "bugId": "592"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-007",
@@ -212,14 +212,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CON-03",
-      "status": "未通过",
-      "actual": "insertChatInfo 可写入回复内容，但未校验 1-1000 字符上限，图片附件类型与 5MB 限制未校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "86461a034b4fc4d982127444695bc7a4",
-      "bugId": "593"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-008",
@@ -242,14 +242,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-CON-03",
-      "status": "未通过",
-      "actual": "insertChatInfo 未校验咨询问题与回复内容必填，空内容可写入 chat 表并返回成功，无「请填写咨询问题」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2f85784ccaf68475a8ec11541bd5db2b",
-      "bugId": "594"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-009",
@@ -272,14 +272,14 @@
         "列表条数不变"
       ],
       "trace": "F-CON-03",
-      "status": "未通过",
-      "actual": "咨询问题无 2-500 字符、回复无 1-1000 字符校验，图片无 jpg/png 与 5MB 限制，超长与非法附件可直接提交。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "538ae3a338774ff368ae2593a653bdeb",
-      "bugId": "595"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-010",
@@ -302,14 +302,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-CON-03",
-      "status": "未通过",
-      "actual": "insertChatInfo 无幂等与防重，连续点击发送生成多条相同消息。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2f174e465e7e649beb41d8eafca0b5d1",
-      "bugId": "596"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-011",
@@ -333,14 +333,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CON-04",
-      "status": "未通过",
-      "actual": "无医护在线状态判断、离线提示与转接日志表，无法转接其他在线医护。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f47c5d7ab49d54fd3e0f359f53937ed8",
-      "bugId": "597"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-012",
@@ -364,14 +364,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CON-05",
-      "status": "未通过",
-      "actual": "无会话状态字段与归档接口，患者无法确认解决并归档。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "af9ee23d225cdf100b87caf128c3ed10",
-      "bugId": "598"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-013",
@@ -395,14 +395,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CON-06",
-      "status": "未通过",
-      "actual": "无「从会话提取问答生成宣教草稿」接口与字段映射，知识需人工重新录入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8cd021eed08c69d61e31d5c841f43b4b",
-      "bugId": "599"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-014",
@@ -425,14 +425,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-CON-06",
-      "status": "未通过",
-      "actual": "insertChatInfo 未校验咨询问题与回复内容必填，空内容可写入 chat 表并返回成功，无「请填写咨询问题」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a2fd1bcb7d057ac8210fa96e80ca6d11",
-      "bugId": "600"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-015",
@@ -455,14 +455,14 @@
         "列表条数不变"
       ],
       "trace": "F-CON-06",
-      "status": "未通过",
-      "actual": "咨询问题无 2-500 字符、回复无 1-1000 字符校验，图片无 jpg/png 与 5MB 限制，超长与非法附件可直接提交。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "46a33cc72f6333d3d5673a72b1d4eed3",
-      "bugId": "601"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-016",
@@ -485,14 +485,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-CON-06",
-      "status": "未通过",
-      "actual": "insertChatInfo 无幂等与防重，连续点击发送生成多条相同消息。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "56db8b5080ff72c54e540686bb3793a6",
-      "bugId": "602"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-017",
@@ -516,14 +516,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CON-07",
-      "status": "未通过",
-      "actual": "queryPatientChat 返回消息原文，消息中手机号未脱敏，也无已读与回复状态。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e1a04f2964b94f8f95a115d2746657a8",
-      "bugId": "603"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-018",
@@ -547,14 +547,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CON-08",
-      "status": "未通过",
-      "actual": "无咨询会话导出接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3e3bac7834cf2b61d308911329dc69e2",
-      "bugId": "604"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-019",
@@ -577,14 +577,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-CON-08",
-      "status": "未通过",
-      "actual": "无咨询会话导出接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "614189e28b16265d94e640a14e2eb026",
-      "bugId": "605"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-020",
@@ -607,13 +607,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-CON-08",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 patientName、status，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "849b14a23bc812850f62b5ddc1512087",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -638,14 +638,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-CON-09",
-      "status": "未通过",
-      "actual": "接口仅校验登录态，queryPatientChat 可按患者 id 查询任意患者会话，非会话参与人也可访问，未返回 403。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "bf7a1ec7d3532446474edd74a1387c24",
-      "bugId": "606"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-022",
@@ -668,14 +668,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "insertChatInfo 未校验咨询问题与回复内容必填，空内容可写入 chat 表并返回成功，无「请填写咨询问题」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f8d293c372f2a3747172a46ba92a1726",
-      "bugId": "607"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-023",
@@ -698,14 +698,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "insertChatInfo 无幂等与防重，连续点击发送生成多条相同消息。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "94e8f4674e2c084c0ac2cb9f0572674f",
-      "bugId": "608"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-024",
@@ -728,14 +728,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "咨询问题无 2-500 字符、回复无 1-1000 字符校验，图片无 jpg/png 与 5MB 限制，超长与非法附件可直接提交。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:44:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "40d2b7c1705a8143dbca632bab3dc892",
-      "bugId": "609"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-025",
@@ -758,14 +758,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "接口仅校验登录态，未校验会话参与人身份，queryPatientChat 可按 patientId 读取他人会话，越权不返回 403。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "efca557236d1b4df78c0d84878fea0d6",
-      "bugId": "610"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-026",
@@ -788,14 +788,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "未校验患者档案与接诊医护状态，停用医护仍可被转接。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5c96714b2cc1c5218878653cbf944941",
-      "bugId": "611"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-027",
@@ -818,14 +818,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "insertChatInfo 无幂等与防重，连续点击发送生成多条相同消息。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7b4ce7a3f9dd08658a0a81fb0c2dc32d",
-      "bugId": "612"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-028",
@@ -848,14 +848,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无医护在线状态与离线判定，主责医护离线时无提示与转接逻辑。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7cc3924cd8ea65373d7186609ee2c0c4",
-      "bugId": "613"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-029",
@@ -878,14 +878,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "咨询问题无 2-500 字符、回复无 1-1000 字符校验，图片无 jpg/png 与 5MB 限制，超长与非法附件可直接提交。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "74ef8894c9071b521d37bf32739d6652",
-      "bugId": "614"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-030",
@@ -907,13 +907,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未携带令牌调用 POST /chatConsultationRecord/getNurseHistoryChat 返回 {\"success\":false,\"code\":\"LOGIN_ERROR\",\"message\":\"token为空\"}，业务数据未返回；未登录访问前端业务路由跳转登录页，通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "10b58b2a5fdd5c51064f3a443713b2cf",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -936,13 +936,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：系统仅内置管理员账号 15088889999（249970706），无普通医护与患者账号，无法构造跨角色越权；代码核查见接口仅校验登录态、未按数据归属过滤，越权风险已在规则类用例中记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "20e8dd1a04652aea8eafc855673665e5",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -964,13 +964,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4f2381ddd7a986f49b92dd317c054441",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -992,13 +992,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "65330eae5975f112e8a6f40c33483a21",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1020,13 +1020,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行 50 条操作日志抽查，系统目前仅记录登录与少量业务日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8058f70db868732265f45c40db8a7b01",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1048,13 +1048,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：仅在本机 Windows 桌面浏览器验证接口与页面，未覆盖 Chrome 与 Edge 多版本分辨率矩阵。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "665c7f7af49833d275be8e2c51c55689",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1075,14 +1075,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CON-01",
-      "status": "未通过",
-      "actual": "验收未达成：离线提示与转接、长度校验、会话归档、问答沉淀宣教草稿、越权拦截均未实现；实测接口 POST /chatConsultationRecord/getNurseHistoryChat。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "73d616c98b34fc8bc3539dfb64cb6967",
-      "bugId": "615"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-037",
@@ -1102,14 +1102,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CON-02",
-      "status": "未通过",
-      "actual": "验收未达成：离线提示与转接、长度校验、会话归档、问答沉淀宣教草稿、越权拦截均未实现；实测接口 POST /chatConsultationRecord/getNurseHistoryChat。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d9dc062abb5c0c33dacd87470bd858f3",
-      "bugId": "616"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-038",
@@ -1129,14 +1129,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CON-03",
-      "status": "未通过",
-      "actual": "验收未达成：离线提示与转接、长度校验、会话归档、问答沉淀宣教草稿、越权拦截均未实现；实测接口 POST /chatConsultationRecord/getNurseHistoryChat。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "bdfe3c9dc92731f67f692234620555b8",
-      "bugId": "617"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-039",
@@ -1156,14 +1156,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CON-04",
-      "status": "未通过",
-      "actual": "验收未达成：离线提示与转接、长度校验、会话归档、问答沉淀宣教草稿、越权拦截均未实现；实测接口 POST /chatConsultationRecord/getNurseHistoryChat。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:45:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "16da1d78688a810653eb861c7f7942ae",
-      "bugId": "618"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-040",
@@ -1183,14 +1183,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CON-05",
-      "status": "未通过",
-      "actual": "验收未达成：离线提示与转接、长度校验、会话归档、问答沉淀宣教草稿、越权拦截均未实现；实测接口 POST /chatConsultationRecord/getNurseHistoryChat。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3800b5bafac884b195e3cfdd481ec218",
-      "bugId": "619"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-041",
@@ -1210,14 +1210,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-CON-06",
-      "status": "未通过",
-      "actual": "验收未达成：离线提示与转接、长度校验、会话归档、问答沉淀宣教草稿、越权拦截均未实现；实测接口 POST /chatConsultationRecord/getNurseHistoryChat。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "643e1d2d0711ceca0437aab659e91061",
-      "bugId": "620"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-042",
@@ -1238,14 +1238,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CON-01",
-      "status": "未通过",
-      "actual": "规则未落实：人工咨询规则未在接口层落实（无会话状态、无离线转接、无归档、无权限校验）；对照规则「患者发起咨询须填写 2-500 字符咨询问题；提…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "385fcf3eed567556f0f37ba23fc09b76",
-      "bugId": "621"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-043",
@@ -1266,14 +1266,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CON-02",
-      "status": "未通过",
-      "actual": "规则未落实：人工咨询规则未在接口层落实（无会话状态、无离线转接、无归档、无权限校验）；对照规则「主责医护离线时提示患者可留言或转接其他在线医护；…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "583aebaf02e112a7b139de86c936c109",
-      "bugId": "622"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-044",
@@ -1294,14 +1294,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CON-03",
-      "status": "未通过",
-      "actual": "规则未落实：人工咨询规则未在接口层落实（无会话状态、无离线转接、无归档、无权限校验）；对照规则「医护回复内容必填，长度 1-1000 字符；图片…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "edcca00cf3bedd1445ccc32ccb4028af",
-      "bugId": "623"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-045",
@@ -1322,14 +1322,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CON-04",
-      "status": "未通过",
-      "actual": "规则未落实：人工咨询规则未在接口层落实（无会话状态、无离线转接、无归档、无权限校验）；对照规则「患者确认问题解决后会话归档，归档后会话不可继续发…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "30180d6c6e5856372eb9e1b1fb61d220",
-      "bugId": "624"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-046",
@@ -1350,14 +1350,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CON-05",
-      "status": "未通过",
-      "actual": "规则未落实：人工咨询规则未在接口层落实（无会话状态、无离线转接、无归档、无权限校验）；对照规则「已归档会话可由科室负责人提取问答生成宣教知识草稿…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1d8e18e73c230b3fe0ea6dc62c9e8824",
-      "bugId": "625"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-047",
@@ -1378,14 +1378,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CON-06",
-      "status": "未通过",
-      "actual": "规则未落实：人工咨询规则未在接口层落实（无会话状态、无离线转接、无归档、无权限校验）；对照规则「会话与消息留存不少于 1 年；会话消息不可删除，…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "eebc92571429efc459fdee73c7e2f9c0",
-      "bugId": "626"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-048",
@@ -1406,14 +1406,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CON-07",
-      "status": "未通过",
-      "actual": "规则未落实：人工咨询规则未在接口层落实（无会话状态、无离线转接、无归档、无权限校验）；对照规则「仅会话双方与本科室负责人可查看会话；其他角色越权…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "456e06c35c36b163573af9df7afb5008",
-      "bugId": "627"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-049",
@@ -1434,14 +1434,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CON-08",
-      "status": "未通过",
-      "actual": "规则未落实：人工咨询规则未在接口层落实（无会话状态、无离线转接、无归档、无权限校验）；对照规则「会话内容与导出文件中的手机号脱敏展示，保留前 3…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "429171a208ded1f2693059b3cbc1ecc5",
-      "bugId": "628"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-050",
@@ -1462,14 +1462,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CON-09",
-      "status": "未通过",
-      "actual": "规则未落实：人工咨询规则未在接口层落实（无会话状态、无离线转接、无归档、无权限校验）；对照规则「会话按发起时间倒序展示，默认每页 10 条并显示…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ebe244a6c41d64d5af5507790c4c8d1e",
-      "bugId": "629"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-CON-051",
@@ -1490,14 +1490,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-CON-10",
-      "status": "未通过",
-      "actual": "规则未落实：人工咨询规则未在接口层落实（无会话状态、无离线转接、无归档、无权限校验）；对照规则「发起咨询、转接、回复与归档均写入操作日志，记录操…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:46:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a0bf790c4fa5dbdee76a6a7640cf846d",
-      "bugId": "630"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     }
   ],
   "qualityGate": [

@@ -30,13 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-REC-01",
-      "status": "通过",
-      "actual": "管理员登录后调用 POST /recordFollowUp/queryBasicRecordByPage 返回 success=true，page=1、pageSize=5、total=0、list=[]，分页结构正常无报错（库内随访记录 0 条）。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:10:06",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e4ac8d23a35d9303dc206f66b09c9178",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -60,13 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-REC-01",
-      "status": "通过",
-      "actual": "默认分页查询返回 page=1、totalCount=0、list=[]，空列表结构正常，未报错。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:10:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b64b47377c7c331c4816be240d14f16e",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -90,13 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-REC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：库内 record_follow_up 为 0 条，无数据可验证组合筛选；接口可正常接收 status/patientName/nurseName 条件。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:10:19",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "62c7d9b0049e7347d9a4d9c168377667",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -120,13 +120,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-REC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：随访记录无「停用」状态，需求未定义该对象，用例不适用。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:10:25",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9c51d25e70093df720cbc003242900a1",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -150,14 +150,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-REC-01",
-      "status": "未通过",
-      "actual": "系统提供 POST /recordFollowUp/deleteRecord，直接 removeById 物理删除随访记录并 deleteBatchIds 删除已填答案，无逻辑作废、历史数据不可保留、无二次确认，与需求「不提供删除入口、逻辑作废且历史保留」不符。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:10:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3d37055f455e64e854b007f59d8e59c0",
-      "bugId": "26"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-006",
@@ -181,14 +181,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-REC-02",
-      "status": "未通过",
-      "actual": "提交入口 POST /recordWriteContent/addUpdateContent 只按题目写答案，record_follow_up 表无随访方式、主诉、备注、异常情况、干预措施字段，录入内容不完整。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:10:38",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "04034fbc7d95b4a9cb4a4655344a9f71",
-      "bugId": "27"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-007",
@@ -211,14 +211,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-REC-02",
-      "status": "未通过",
-      "actual": "提交接口未做必答项完整性校验，缺项不提示「还有 N 题未填写」，空答案也能写入；仅当题目全部作答才把状态置 002002。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:10:51",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4384b817086f0dd491680044aa5a1a12",
-      "bugId": "28"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-008",
@@ -241,14 +241,14 @@
         "列表条数不变"
       ],
       "trace": "F-REC-02",
-      "status": "未通过",
-      "actual": "随访记录表无主诉等文本字段，提交答案无长度上限与格式校验，超长内容直接入库无提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:11:06",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b6ee1d21bb1a5403b9ce68bbbebe7515",
-      "bugId": "29"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-009",
@@ -271,14 +271,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-REC-02",
-      "status": "未通过",
-      "actual": "无幂等键，重复提交同一记录走更新已有答案分支，无「请勿重复提交」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:11:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e15893e64246f032775545d42429dd0a",
-      "bugId": "30"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-010",
@@ -302,14 +302,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-REC-03",
-      "status": "未通过",
-      "actual": "无「待核实」状态与护士核实接口，提交完成后状态直接由 002001 置为 002002，无核实环节。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:11:42",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0fb28fff9145169c8b4112d44b6e05c4",
-      "bugId": "31"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-011",
@@ -332,14 +332,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-REC-03",
-      "status": "未通过",
-      "actual": "首次随访提交无必答项为空校验，缺项可写入且无「XX不能为空」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:12:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "125bff19c6ec4687b6c676dff01e6fe7",
-      "bugId": "32"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-012",
@@ -362,14 +362,14 @@
         "列表条数不变"
       ],
       "trace": "F-REC-03",
-      "status": "未通过",
-      "actual": "问卷答案无长度上限与格式校验，超长内容直接入库无提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:12:18",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c76f9ca52645c10455b539f7bc756151",
-      "bugId": "33"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-013",
@@ -392,14 +392,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-REC-03",
-      "status": "未通过",
-      "actual": "无首次随访重复提交幂等拦截，也无待核实状态可回退。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:12:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "055259d049e108790bf90cac14540395",
-      "bugId": "34"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-014",
@@ -423,14 +423,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-REC-04",
-      "status": "未通过",
-      "actual": "全模块无退回重填实现：record_follow_up 表无退回原因列，控制器无退回接口，患者端无「待重新填写」状态。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:12:54",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b7d3f0ecd1a7e04706028a6fc68ac71d",
-      "bugId": "35"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-015",
@@ -453,14 +453,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-REC-04",
-      "status": "未通过",
-      "actual": "无退回流程，退回原因必填与 2-200 字符校验不存在。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:13:31",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9089babcc77164f2d430316764316696",
-      "bugId": "36"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-016",
@@ -483,14 +483,14 @@
         "列表条数不变"
       ],
       "trace": "F-REC-04",
-      "status": "未通过",
-      "actual": "无退回原因字段，无法验证超长退回原因拦截。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:13:49",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b2c1fcbf6006155e8aa19603299dcc3c",
-      "bugId": "37"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-017",
@@ -513,14 +513,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-REC-04",
-      "status": "未通过",
-      "actual": "无退回接口，重复提交幂等拦截未实现。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:14:07",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a0c5f5de9763966d02e8351df4d165b2",
-      "bugId": "38"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-018",
@@ -544,14 +544,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-REC-05",
-      "status": "未通过",
-      "actual": "无记录重开接口与重开原因，未见重开为待核实及历史版本保存实现（version 列为行版本字段）。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:14:26",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4293448637d914b4d4d71f67b1d9052a",
-      "bugId": "39"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-019",
@@ -575,14 +575,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-REC-06",
-      "status": "未通过",
-      "actual": "未发现异常指标判定（分维度下降不低于 20%）与预警词表实现，无干预提醒生成及通知责任护士逻辑。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:14:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "237d61a61ef5c49b5b62491467aa363d",
-      "bugId": "40"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-020",
@@ -606,14 +606,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-REC-07",
-      "status": "未通过",
-      "actual": "无本地暂存草稿、保留 30 分钟与幂等键补传实现，断网后仅能重试提交。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:15:02",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2e84d0f71e0ddd5d89d6a54dc60fab83",
-      "bugId": "41"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-021",
@@ -637,14 +637,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-REC-08",
-      "status": "未通过",
-      "actual": "定时任务 UpdateRecordStatusScheduled 仅把到期未完成 002001 置为 002003，无逾期 3 天标记、无失访候选 14 天、无核实完成后自动取消。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:15:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5e6b24cebd2ac50a23bf7670067656ba",
-      "bugId": "42"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-022",
@@ -668,14 +668,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-REC-09",
-      "status": "未通过",
-      "actual": "后端无康复分析报告与随访率统计相关控制器与接口，记录核实后无下游刷新逻辑。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:15:51",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3db72d54c8db0a4bb1abbb66dae1a493",
-      "bugId": "43"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-023",
@@ -698,14 +698,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "构造必答项为空提交时未返回「还有 N 题未填写」提示，无定位首个未完成项，缺项答案仍被保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:16:09",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "de00d0037923e6df0cfe8149b730568e",
-      "bugId": "44"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-024",
@@ -728,14 +728,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无幂等键与唯一约束设计，重复补传不返回首次处理结果，也无「请勿重复提交」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:16:27",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c598bd0b78204fcc9919477c4569b9dd",
-      "bugId": "45"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-025",
@@ -758,14 +758,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无主诉字段与 500 字符长度校验，无「主诉不能超过 500 字符」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:16:45",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4a32931a96059146748adcb9eabed11f",
-      "bugId": "46"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-026",
@@ -788,14 +788,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "接口仅按角色常量校验，非责任医护调用返回业务错误「当前登录用户无接口权限」而非 403，未写越权安全日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:17:02",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d962f573a6b783fcee43b857440aad95",
-      "bugId": "47"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-027",
@@ -818,14 +818,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "提交时未校验随访问卷发布或下线状态，也无账号停用阻断提示；环境无停用账号样本。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:17:21",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "60eb1fc0f42a119c1e364db635ffab4f",
-      "bugId": "48"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-028",
@@ -848,14 +848,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无重复提交幂等拦截与「请勿重复提交」提示，连续提交走更新已有答案逻辑。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:17:38",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "26f74039df5c0e544323e6da9ab07ff7",
-      "bugId": "49"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-029",
@@ -878,14 +878,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无护士核实与退回操作，退回原因无存储，患者端无「已退回：退回原因」展示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:18:19",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2ea09d8177927b41214c63c1bc31e9ad",
-      "bugId": "50"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-030",
@@ -908,14 +908,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无本地暂存与自动补传，断网时无「网络异常，已本地暂存」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:18:37",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e2c1e8f7e436938bab892efb862a4b57",
-      "bugId": "51"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-031",
@@ -937,13 +937,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未携带 token 调用 POST /recordFollowUp/queryBasicRecordByPage 与 GET /recordFollowUp/queryRecordById/1，均返回 success=false、code=LOGIN_ERROR、message=token为空，未返回业务数据。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:18:50",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "eaea0466d70b9f9dde2eec49baadacda",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -966,13 +966,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：base_user_info 仅管理员 1 个账号，无普通医护与患者账号，无法构造越权访问；代码已按角色与归属校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:19:03",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8a81b4d17e02f7d60112c5c53cbee570",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -994,13 +994,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无压测工具与 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:19:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5999f3b15711afbe474a95f21c94cb19",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1022,13 +1022,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发提交压测环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:19:25",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "419dcbbc61bf93d08a215e4f2160f594",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1050,13 +1050,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行断网补传 100 次可靠性测试，需小程序端断网模拟环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:27:37",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "65fd78d0a91ec2add1d3c743c5e63531",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1078,13 +1078,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：仅在本机浏览器内核环境验证接口，未覆盖 Chrome 与 Edge 多版本分辨率兼容矩阵。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:33:23",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e1124957f28f3e71bdb211f90ed01a30",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1105,14 +1105,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-REC-01",
-      "status": "未通过",
-      "actual": "合法答案提交后记录状态直接置 002002，无「已核实」状态；且库内无随访记录任务数据，列表 total 仍为 0。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:33:35",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "283558aba88842511ae27dc3f13505f5",
-      "bugId": "52"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-038",
@@ -1132,14 +1132,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-REC-02",
-      "status": "未通过",
-      "actual": "必答项未填完提交未阻止、无「还有 N 题未填写」提示与首个未完成项定位。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:33:47",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9f0ed22d9c3cd107e65be75564d6e70e",
-      "bugId": "53"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-039",
@@ -1159,14 +1159,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-REC-03",
-      "status": "未通过",
-      "actual": "无退回功能：核实异常退回不存在，退回原因无存储，患者端无退回展示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:33:59",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c3ba3fdda04d74b2f517f3546d5571f5",
-      "bugId": "54"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-040",
@@ -1186,14 +1186,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-REC-04",
-      "status": "未通过",
-      "actual": "无重开功能：状态不会回到待核实，无版本号递增与历史版本查询。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:34:11",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8e2eb0fbcb07cd19fbd93ee148d52441",
-      "bugId": "55"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-041",
@@ -1213,14 +1213,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-REC-05",
-      "status": "未通过",
-      "actual": "无异常阈值判定与预警词匹配，不生成干预提醒，无通知责任护士。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:34:23",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "493fa8569a5a105e87b017a019ca325c",
-      "bugId": "56"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-042",
@@ -1240,14 +1240,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-REC-06",
-      "status": "未通过",
-      "actual": "无本地暂存与补传，无幂等键，断网恢复后无法自动补传。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:34:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "84226b8b32cb8b6a2541d0f78638dced",
-      "bugId": "57"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-043",
@@ -1268,14 +1268,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-REC-01",
-      "status": "未通过",
-      "actual": "首次随访提交后直接置 002002，无待核实状态与护士核实；患者角色仅可填写默认问卷，无核实流程。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:35:14",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f0f222f657a4b7cff4d2d6b6b56a3422",
-      "bugId": "58"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-044",
@@ -1296,14 +1296,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-REC-02",
-      "status": "未通过",
-      "actual": "必答项未全部填写时不阻止提交，无「还有 N 题未填写」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:35:26",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "132e0f65adb2786e9d44943d103a3bba",
-      "bugId": "59"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-045",
@@ -1324,14 +1324,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-REC-03",
-      "status": "未通过",
-      "actual": "无退回接口与退回原因字段，2-200 字符必填校验不存在。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:35:38",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7d63098e76bb03ec3a9210d902430fef",
-      "bugId": "60"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-046",
@@ -1352,14 +1352,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-REC-04",
-      "status": "未通过",
-      "actual": "无重开接口与重开原因，未发现版本递增与历史版本保存。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:35:50",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "eb4bd7f7e464cf032049006fbdd3569a",
-      "bugId": "61"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-047",
@@ -1380,14 +1380,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-REC-05",
-      "status": "未通过",
-      "actual": "未发现分维度得分下降不低于 20% 或主诉命中预警词的判定实现，无提醒生成。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:36:02",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a02038d22db5a56b2420cac99f1966e0",
-      "bugId": "62"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-048",
@@ -1408,14 +1408,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-REC-06",
-      "status": "未通过",
-      "actual": "未发现预警词表及参数配置维护入口，无词表变更生效范围控制。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:36:14",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f06e2f6edd77152df47068766ccc0866",
-      "bugId": "63"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-049",
@@ -1436,14 +1436,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-REC-07",
-      "status": "未通过",
-      "actual": "无本地草稿暂存 30 分钟与幂等键补传实现。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:36:26",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2f1135950cb066751aa37583a52d7fe4",
-      "bugId": "64"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-050",
@@ -1464,14 +1464,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-REC-08",
-      "status": "未通过",
-      "actual": "仅按到期把 002001 置 002003 失访，无逾期 3 天标记、失访候选 14 天与完成后自动取消。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:37:06",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "44320a7fe939679155735507120266f2",
-      "bugId": "65"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-051",
@@ -1492,14 +1492,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-REC-09",
-      "status": "未通过",
-      "actual": "接口按角色常量校验返回业务错误而非 403，无安全日志；无护士与科室负责人账号可验证正常操作。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:37:18",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "aa941f60150c6ca6b7021265e505cf67",
-      "bugId": "66"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-REC-052",
@@ -1520,14 +1520,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-REC-10",
-      "status": "未通过",
-      "actual": "无康复分析报告与随访率统计实现，核实后无下游刷新，退回与重开排除规则无从验证。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-28 11:37:30",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "675a960ab1e18123fe43e7d3386dcbf0",
-      "bugId": "67"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     }
   ],
   "qualityGate": [

@@ -30,13 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-FAM-01",
-      "status": "通过",
-      "actual": "管理员登录后调用 POST /baseDependentsInfo/page（currentPage=1、pageSize=5）返回 success=true、total=1，data 含 1 条家属记录（付1，关系=配偶，patientId=109，手机号 15088889990 明文）；库内家属表 1 条。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:00:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e24834d1248c5f33173ad9003e278a80",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -60,13 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-FAM-01",
-      "status": "通过",
-      "actual": "默认分页加载：管理员登录后调用 POST /baseDependentsInfo/page（currentPage=1、pageSize=5）返回 success=true、total=1，data 含 1 条家属记录（付1，关系=配偶，patientId=109，手机号 15088889990 明文）；库内家属表 1 条。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:00:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5314547e9a592a844de784c89560fa34",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -90,13 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-FAM-01",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 name、phoneNumber、relation、patientId，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:00:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "dcaae8dec34edbf2f46b16f1f57592e2",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -121,14 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-FAM-02",
-      "status": "未通过",
-      "actual": "POST /baseDependentsInfo/add 直接按字段写库，未做同一患者「姓名+关系+手机号」判重与手机号全局唯一校验，可保存重复家属并出现多名主要照护人。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:00:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "555fc9faff476dd7a1476904c8d67756",
-      "bugId": "68"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-005",
@@ -151,14 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-FAM-02",
-      "status": "未通过",
-      "actual": "POST /baseDependentsInfo/add 未做必填校验，name、relation、phoneNumber 传空仍返回 success=true 并写入空记录，无逐字段提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:00:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "349e5ec3c8bd70c07cb016c4ba41630e",
-      "bugId": "69"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-006",
@@ -181,14 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-FAM-02",
-      "status": "未通过",
-      "actual": "手机号未按 11 位、1 开头第二位 3-9 校验，10 位或 12 位号码可入库；姓名无 2-20 字符长度校验，超长直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:00:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "aaeb5aa4ca36f67d96072bf8ffa4e115",
-      "bugId": "70"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-007",
@@ -211,14 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-FAM-02",
-      "status": "未通过",
-      "actual": "无幂等键与防重，连续调用 add 生成两条完全相同的家属记录，无「请勿重复提交」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:00:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "04f67be3aac728aaf07f254a757e1a00",
-      "bugId": "71"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-008",
@@ -242,14 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-FAM-03",
-      "status": "未通过",
-      "actual": "系统仅有 add 与 delete 接口，无家属编辑接口，姓名、关系、手机号与主要照护人标记均无法修改。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:00:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "24e1c8bf216cb00e8468705cb3d3380a",
-      "bugId": "72"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-009",
@@ -272,14 +272,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-FAM-03",
-      "status": "未通过",
-      "actual": "POST /baseDependentsInfo/add 未做必填校验，name、relation、phoneNumber 传空仍返回 success=true 并写入空记录，无逐字段提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:00:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1734b3e86fb9f6e84430abef008b365e",
-      "bugId": "73"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-010",
@@ -302,14 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-FAM-03",
-      "status": "未通过",
-      "actual": "手机号未按 11 位、1 开头第二位 3-9 校验，10 位或 12 位号码可入库；姓名无 2-20 字符长度校验，超长直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:00:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "95c4ba3d5a97a6c6bbbba0cfd43b03de",
-      "bugId": "74"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-011",
@@ -332,14 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-FAM-03",
-      "status": "未通过",
-      "actual": "无幂等键与防重，连续调用 add 生成两条完全相同的家属记录，无「请勿重复提交」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:00:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2e15de3653e1fd5ccf00818c651a06b5",
-      "bugId": "75"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-012",
@@ -363,14 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-FAM-04",
-      "status": "未通过",
-      "actual": "无主要照护人切换接口，add 直接写入主要照护人标记，原主要照护人不会自动取消。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:00:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b4cc0b11b08a4478b87bf71aff4a7b0c",
-      "bugId": "76"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-013",
@@ -394,14 +394,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-FAM-05",
-      "status": "未通过",
-      "actual": "GET /baseDependentsInfo/delete/{id} 为物理删除，删除后不可查，无移除原因与二次确认。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:00:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9e56807ea26967c9d21beea78a517f10",
-      "bugId": "77"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-014",
@@ -425,14 +425,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-FAM-06",
-      "status": "未通过",
-      "actual": "add 接口无「患者+姓名+关系+手机号」判重逻辑，重复提交生成多条家属记录，无冲突提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:00:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d1fe44a17a03c96ff94ceedd5ee0004b",
-      "bugId": "78"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-015",
@@ -455,14 +455,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-FAM-06",
-      "status": "未通过",
-      "actual": "POST /baseDependentsInfo/add 未做必填校验，name、relation、phoneNumber 传空仍返回 success=true 并写入空记录，无逐字段提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "66d8514709ff70c9baa0a61206a0294e",
-      "bugId": "79"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-016",
@@ -485,14 +485,14 @@
         "列表条数不变"
       ],
       "trace": "F-FAM-06",
-      "status": "未通过",
-      "actual": "手机号未按 11 位、1 开头第二位 3-9 校验，10 位或 12 位号码可入库；姓名无 2-20 字符长度校验，超长直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4023007e57329b8985144f583e1a9fac",
-      "bugId": "80"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-017",
@@ -515,14 +515,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-FAM-06",
-      "status": "未通过",
-      "actual": "无幂等键与防重，连续调用 add 生成两条完全相同的家属记录，无「请勿重复提交」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "21c8cc0eff1371e10f06ffefc5461488",
-      "bugId": "81"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-018",
@@ -546,14 +546,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-FAM-07",
-      "status": "未通过",
-      "actual": "无家属导出接口与导出入口，列表仅展示当前页。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6c4086ed14e6d68a44a1defcbe7b1548",
-      "bugId": "82"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-019",
@@ -576,14 +576,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-FAM-07",
-      "status": "未通过",
-      "actual": "无家属导出接口与导出入口，列表仅展示当前页。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "08aeb20559749ff9bd8dec25b8b0d8cc",
-      "bugId": "83"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-020",
@@ -606,13 +606,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-FAM-07",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 name、phoneNumber、relation、patientId，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f22fc3ca5253e1d5dd5f6a7f49ee630e",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -637,13 +637,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-FAM-08",
-      "status": "通过",
-      "actual": "管理员登录后调用 POST /baseDependentsInfo/page（currentPage=1、pageSize=5）返回 success=true、total=1，data 含 1 条家属记录（付1，关系=配偶，patientId=109，手机号 15088889990 明文）；库内家属表 1 条。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e50281f0f74e6da474cddf9e15101374",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -668,14 +668,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-FAM-09",
-      "status": "未通过",
-      "actual": "随访任务与留言按患者本人手机号触达，未读取主要照护人手机号，主要照护人字段未参与业务。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4688a02705269f35923ebadb3fa3a417",
-      "bugId": "84"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-023",
@@ -698,14 +698,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "POST /baseDependentsInfo/add 未做必填校验，name、relation、phoneNumber 传空仍返回 success=true 并写入空记录，无逐字段提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "203607e0801e8bb0eaa55f7465dc819e",
-      "bugId": "85"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-024",
@@ -728,14 +728,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "手机号无全局唯一校验，同号可在多名患者下登记；同一患者重复提交同姓名同关系同手机号生成多条记录，无「该家属已存在」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cdfae17144e1f6ac6efdefa07444880a",
-      "bugId": "86"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-025",
@@ -758,14 +758,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "手机号无全局唯一校验，同号可在多名患者下登记；同一患者重复提交同姓名同关系同手机号生成多条记录，无「该家属已存在」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2552db5e6a3928faa818b9dd761c988a",
-      "bugId": "87"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-026",
@@ -788,14 +788,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "手机号未按 11 位、1 开头第二位 3-9 校验，10 位或 12 位号码可入库；姓名无 2-20 字符长度校验，超长直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cb416c3ea9da7d8d985ac1e17276ff29",
-      "bugId": "88"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-027",
@@ -818,14 +818,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "接口仅校验登录令牌，未校验操作人是否为患者责任医护或本科室负责人，任意登录账号可按 patientId 读写他人患者家属。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6f9c7a7c03f25797d2fd83b40720971b",
-      "bugId": "89"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-028",
@@ -848,14 +848,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "add 仅按 patientId 写入，未校验患者档案是否存在与状态是否有效，不存在的 patientId 也可写入家属记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "52b3589bb5cf13f1ffbf40c2a9cab504",
-      "bugId": "90"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-029",
@@ -878,14 +878,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无幂等键与防重，连续调用 add 生成两条完全相同的家属记录，无「请勿重复提交」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:01:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "38ef8123e7b03c676f00557a124e20cd",
-      "bugId": "91"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-030",
@@ -908,14 +908,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无同一患者 20 名家属上限校验，可无限新增家属记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "77710b003cc56092ac1781f443d30403",
-      "bugId": "92"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-031",
@@ -937,13 +937,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未携带令牌调用 POST /baseDependentsInfo/page 返回 {\"success\":false,\"code\":\"LOGIN_ERROR\",\"message\":\"token为空\"}，业务数据未返回；未登录访问前端业务路由跳转登录页，通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "bf106009cf702b00bbad0674f905c98c",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -966,13 +966,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：系统仅内置管理员账号 15088889999（249970706），无普通医护与患者账号，无法构造跨角色越权；代码核查见接口仅校验登录态、未按数据归属过滤，越权风险已在规则类用例中记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "70ae5b1214a663e02fca5bff493cd9be",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -994,13 +994,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4aec593fcfe6d5390b7ce1670f2541f4",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1022,13 +1022,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "891b94c47d3b935a4f8e2aeb2ed2ee5c",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1050,13 +1050,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行 50 条操作日志抽查，系统目前仅记录登录与少量业务日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "97da626541d41fb68a4b1bb877776091",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1078,13 +1078,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：仅在本机 Windows 桌面浏览器验证接口与页面，未覆盖 Chrome 与 Edge 多版本分辨率矩阵。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b7a2939e619b0d4ab0d5d401de3e9471",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1105,14 +1105,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-FAM-01",
-      "status": "未通过",
-      "actual": "验收未达成：家属重复校验、唯一主要照护人、手机号唯一与逻辑删除均未实现；实测接口 POST /baseDependentsInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9c068108a6b00435dea876d798b775a8",
-      "bugId": "93"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-038",
@@ -1132,14 +1132,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-FAM-02",
-      "status": "未通过",
-      "actual": "验收未达成：家属重复校验、唯一主要照护人、手机号唯一与逻辑删除均未实现；实测接口 POST /baseDependentsInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6708f347137cf25801bf7d2e79f43af6",
-      "bugId": "94"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-039",
@@ -1159,14 +1159,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-FAM-03",
-      "status": "未通过",
-      "actual": "验收未达成：家属重复校验、唯一主要照护人、手机号唯一与逻辑删除均未实现；实测接口 POST /baseDependentsInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "dc5e1b46a0a3eeab515a78447b88aafb",
-      "bugId": "95"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-040",
@@ -1186,14 +1186,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-FAM-04",
-      "status": "未通过",
-      "actual": "验收未达成：家属重复校验、唯一主要照护人、手机号唯一与逻辑删除均未实现；实测接口 POST /baseDependentsInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "04d502d5bb29d2a502d18b35a290f870",
-      "bugId": "96"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-041",
@@ -1213,14 +1213,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-FAM-05",
-      "status": "未通过",
-      "actual": "验收未达成：家属重复校验、唯一主要照护人、手机号唯一与逻辑删除均未实现；实测接口 POST /baseDependentsInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "de0f3081fadc11b7322946c5d4ef602e",
-      "bugId": "97"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-042",
@@ -1240,14 +1240,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-FAM-06",
-      "status": "未通过",
-      "actual": "验收未达成：家属重复校验、唯一主要照护人、手机号唯一与逻辑删除均未实现；实测接口 POST /baseDependentsInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "490aebff3693979cf3f6415a60ed5606",
-      "bugId": "98"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-043",
@@ -1268,14 +1268,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-FAM-01",
-      "status": "未通过",
-      "actual": "规则未落实：家属管理规则在接口层大部分缺失（无编辑接口、无判重、无逻辑删除、无权限校验）；对照规则「同一患者可登记多名家属，同一患者下姓名、关系、手…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2cb6f92b0683f5f6fa143bb22cdcd37c",
-      "bugId": "99"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-044",
@@ -1296,14 +1296,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-FAM-02",
-      "status": "未通过",
-      "actual": "规则未落实：家属管理规则在接口层大部分缺失（无编辑接口、无判重、无逻辑删除、无权限校验）；对照规则「同一患者名下最多 1 名主要照护人；将某位家属设…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:02:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b417e2b6559cacff6d9f23caeaf8bbaf",
-      "bugId": "100"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-045",
@@ -1324,14 +1324,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-FAM-03",
-      "status": "未通过",
-      "actual": "规则未落实：家属管理规则在接口层大部分缺失（无编辑接口、无判重、无逻辑删除、无权限校验）；对照规则「家属手机号在全局范围唯一，与医护账号手机号、其他…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "bc986b61ed06a5b9338dcf45dfa33ac0",
-      "bugId": "101"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-046",
@@ -1352,14 +1352,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-FAM-04",
-      "status": "未通过",
-      "actual": "规则未落实：家属管理规则在接口层大部分缺失（无编辑接口、无判重、无逻辑删除、无权限校验）；对照规则「家属姓名必填，长度 2-20 字符；与患者关系必…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "510750ba29136adf815a374bc5456e35",
-      "bugId": "102"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-047",
@@ -1380,14 +1380,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-FAM-05",
-      "status": "未通过",
-      "actual": "规则未落实：家属管理规则在接口层大部分缺失（无编辑接口、无判重、无逻辑删除、无权限校验）；对照规则「家属移除采用逻辑删除，移除后不再参与随访联系与宣…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6d6eb63867275e4034696e683e0eb04d",
-      "bugId": "103"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-048",
@@ -1408,14 +1408,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-FAM-06",
-      "status": "未通过",
-      "actual": "规则未落实：家属管理规则在接口层大部分缺失（无编辑接口、无判重、无逻辑删除、无权限校验）；对照规则「仅本科室负责人与患者的主责医护、协同医护可新增、…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4169099ab72c5ec8177864fa27376102",
-      "bugId": "104"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-049",
@@ -1436,14 +1436,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-FAM-07",
-      "status": "未通过",
-      "actual": "规则未落实：家属管理规则在接口层大部分缺失（无编辑接口、无判重、无逻辑删除、无权限校验）；对照规则「账号停用后不可再新增或编辑家属，已登记家属信息保…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "52c525582fdcc9fff53b50aeb3fe6b32",
-      "bugId": "105"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-050",
@@ -1464,14 +1464,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-FAM-08",
-      "status": "未通过",
-      "actual": "规则未落实：家属管理规则在接口层大部分缺失（无编辑接口、无判重、无逻辑删除、无权限校验）；对照规则「同一患者名下家属上限为 20 名，达到上限后阻止…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "41323780050c5e81da81b3906e326416",
-      "bugId": "106"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-051",
@@ -1492,14 +1492,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-FAM-09",
-      "status": "未通过",
-      "actual": "规则未落实：家属管理规则在接口层大部分缺失（无编辑接口、无判重、无逻辑删除、无权限校验）；对照规则「家属列表、详情与导出均对手机号脱敏展示，保留前 …」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3a24b1f1d3e5f450169ecdab9227685b",
-      "bugId": "107"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-FAM-052",
@@ -1520,14 +1520,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-FAM-10",
-      "status": "未通过",
-      "actual": "规则未落实：家属管理规则在接口层大部分缺失（无编辑接口、无判重、无逻辑删除、无权限校验）；对照规则「新增、编辑、切换、移除操作均记录操作人、操作时间…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e63e4cc3841d91fa3d5c95552b58d3cf",
-      "bugId": "108"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     }
   ],
   "qualityGate": [

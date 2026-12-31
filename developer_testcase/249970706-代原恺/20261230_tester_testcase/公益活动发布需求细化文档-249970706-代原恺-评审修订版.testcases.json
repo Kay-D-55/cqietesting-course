@@ -30,13 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ACT-01",
-      "status": "通过",
-      "actual": "管理员登录后调用 POST /activeInfo/queryByPage（currentPage=1、pageSize=5）返回 success=true、totalCount=1，list 含 1 条活动（标题「“胃”您守护，健康“肠”伴——打造“五心”精品护理」，状态 000002 审核通过，阅读 22）；系统无活动报名表与报名接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:39:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "648d103f9eb55e155eedd637f11b82b8",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -60,13 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-ACT-01",
-      "status": "通过",
-      "actual": "默认分页加载：管理员登录后调用 POST /activeInfo/queryByPage（currentPage=1、pageSize=5）返回 success=true、totalCount=1，list 含 1 条活动（标题「“胃”您守护，健康“肠”伴——打造“五心”精品护理」，状态 000002 审核通过，阅读 22）；系统无活动报名表与报名接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:39:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2ec97d90181494f5da9e7f3794af6cf0",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -90,13 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-ACT-01",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 title、status、beginTime、endTime，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:39:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c1bf84a4e0d88ae5d140e607581af68d",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -120,13 +120,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-ACT-01",
-      "status": "跳过",
-      "actual": "活动无启停双态（状态为审核状态 000001 至 000003），本轮跳过停用类用例。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "547350b47c94513e6c3029d33b5306a5",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -150,14 +150,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-ACT-01",
-      "status": "未通过",
-      "actual": "POST /activeInfo/deleteById/{id} 物理删除活动，无逻辑删除字段；报名记录未建模，历史保留无法实现。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "067f88dafd3a80f01384ff23845b7a6f",
-      "bugId": "549"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-006",
@@ -181,14 +181,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ACT-02",
-      "status": "未通过",
-      "actual": "POST /activeInfo/addActive 未校验活动名称 2-40 字符、名额 1-1000 与活动时间不早于当前时间，开始与结束时间可直接写入历史时间。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ad383e733a66ff70cbd38d3b2e2ac0c9",
-      "bugId": "550"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-007",
@@ -211,14 +211,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-ACT-02",
-      "status": "未通过",
-      "actual": "addActive 未校验活动名称、时间、地点、名额必填，空字段可保存并返回成功，无逐字段提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3aa05c62cfb791c1212bdb91a2f9b8fa",
-      "bugId": "551"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-008",
@@ -241,14 +241,14 @@
         "列表条数不变"
       ],
       "trace": "F-ACT-02",
-      "status": "未通过",
-      "actual": "活动名称无 2-40 字符校验，名额无 1-1000 整数校验，活动时间无「不早于当前时间」校验，非法与超长值可直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c59a16ba613c398c776ee464c821c49f",
-      "bugId": "552"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-009",
@@ -271,14 +271,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-ACT-02",
-      "status": "未通过",
-      "actual": "addActive 与报名无幂等与防重（无报名接口），连续提交生成多条活动或报名记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c64d6d65b8e77f13cc7c857c57497309",
-      "bugId": "553"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-010",
@@ -302,14 +302,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ACT-03",
-      "status": "未通过",
-      "actual": "PUT /activeInfo/updateActive 直接覆盖，已有报名时名额与时间修改约束未实现（无报名数据模型）。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c415a0d5de60657eba6dc16078eec1ff",
-      "bugId": "554"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-011",
@@ -332,14 +332,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-ACT-03",
-      "status": "未通过",
-      "actual": "addActive 未校验活动名称、时间、地点、名额必填，空字段可保存并返回成功，无逐字段提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "10f97c8fecbee73e7c9cdb9cc2f9bf33",
-      "bugId": "555"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-012",
@@ -362,14 +362,14 @@
         "列表条数不变"
       ],
       "trace": "F-ACT-03",
-      "status": "未通过",
-      "actual": "活动名称无 2-40 字符校验，名额无 1-1000 整数校验，活动时间无「不早于当前时间」校验，非法与超长值可直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3db9b1bc9873542c225dfa55c8e6c4ac",
-      "bugId": "556"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-013",
@@ -392,14 +392,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-ACT-03",
-      "status": "未通过",
-      "actual": "addActive 与报名无幂等与防重（无报名接口），连续提交生成多条活动或报名记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a0eefdd51b1877be65f35707301eba86",
-      "bugId": "557"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-014",
@@ -423,14 +423,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ACT-04",
-      "status": "未通过",
-      "actual": "PUT /activeInfo/updateKnowledgeStatus 可改状态，但状态取值为审核状态 000001 至 000003，与报名中、已满、已下线、已结束不一致。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4b417d88ddb3a4b309671b3fd7a4c361",
-      "bugId": "558"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-015",
@@ -454,14 +454,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ACT-05",
-      "status": "未通过",
-      "actual": "无活动报名表与报名接口，患者端无法提交报名，名额不扣减。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c898fda30856ec2d94fa62fcb3b6b00e",
-      "bugId": "559"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-016",
@@ -485,14 +485,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ACT-06",
-      "status": "未通过",
-      "actual": "无报名记录与取消接口，无二次确认与名额回退。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "97cfab3ff911de9b1ad66482ef7ebb61",
-      "bugId": "560"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-017",
@@ -516,14 +516,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ACT-07",
-      "status": "未通过",
-      "actual": "活动表无名额字段与剩余名额计算逻辑，无已满状态自动流转。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "27255f7d3495968c682e56c3926dec3f",
-      "bugId": "561"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-018",
@@ -546,13 +546,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-ACT-07",
-      "status": "跳过",
-      "actual": "活动无启停双态（状态为审核状态 000001 至 000003），本轮跳过停用类用例。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:40:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cf8650514f6312528fcb34efb318d0fa",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -576,14 +576,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-ACT-07",
-      "status": "未通过",
-      "actual": "POST /activeInfo/deleteById/{id} 物理删除活动，无逻辑删除字段；报名记录未建模，历史保留无法实现。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5f9c7a6fcfd8df21ac22099caea758f9",
-      "bugId": "562"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-020",
@@ -607,14 +607,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ACT-08",
-      "status": "未通过",
-      "actual": "无报名名单数据与分页查询接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a1259310e26115e318d074f50b29e81c",
-      "bugId": "563"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-021",
@@ -637,14 +637,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-ACT-08",
-      "status": "未通过",
-      "actual": "无报名名单数据与分页查询接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5cb75e816667745905489c7559cea757",
-      "bugId": "564"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-022",
@@ -667,13 +667,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-ACT-08",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 title、status、beginTime、endTime，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "27ef70c273b8502e387d052540680be6",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -698,14 +698,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ACT-09",
-      "status": "未通过",
-      "actual": "无报名名单导出接口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3edd1149efaa54683a743e7090c26990",
-      "bugId": "565"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-024",
@@ -729,14 +729,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ACT-10",
-      "status": "未通过",
-      "actual": "无活动时间、剩余名额与重复报名校验逻辑。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0490dcb9d6bc2cce2ca132468db9851b",
-      "bugId": "566"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-025",
@@ -759,14 +759,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "addActive 未校验活动名称、时间、地点、名额必填，空字段可保存并返回成功，无逐字段提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0721cf38f87e2504594f5809f04e46eb",
-      "bugId": "567"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-026",
@@ -789,14 +789,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "患者重复报名同一活动无判重与「您已报名该活动」提示（无报名表）；活动名称重名无校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8042fbae9267b5ec0cfff4f6f3a71359",
-      "bugId": "568"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-027",
@@ -819,14 +819,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "活动名称无 2-40 字符校验，名额无 1-1000 整数校验，活动时间无「不早于当前时间」校验，非法与超长值可直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2d48e043971f8db85619a5f127596b05",
-      "bugId": "569"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-028",
@@ -849,14 +849,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "接口仅校验登录态，未限制科室负责人发布，普通账号可调用 addActive、updateActive、updateKnowledgeStatus。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b59d16167c933242ce92c6e5664dfb33",
-      "bugId": "570"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-029",
@@ -879,14 +879,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无报名依赖数据；活动已下线状态下患者仍可按 id 查询活动详情，无状态过滤校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0839e8b2ae1ad9fc5c2417ce3f8fcbeb",
-      "bugId": "571"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-030",
@@ -909,14 +909,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "addActive 与报名无幂等与防重（无报名接口），连续提交生成多条活动或报名记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e7bc1c0cf6338f5da8a4ef8df0a331e8",
-      "bugId": "572"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-031",
@@ -939,14 +939,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "活动表无名额字段与剩余名额计算，名额为 0 时不会自动变为已满，报名已满无法判定。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3d807e7e3aed3e7af675d400a67027b0",
-      "bugId": "573"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-032",
@@ -969,14 +969,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "活动时间早于当前时间仍可保存，无「活动时间不能早于当前时间」提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "90deac9aa834fc12220a614b2489cc76",
-      "bugId": "574"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-033",
@@ -998,13 +998,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未携带令牌调用 POST /activeInfo/queryByPage 返回 {\"success\":false,\"code\":\"LOGIN_ERROR\",\"message\":\"token为空\"}，业务数据未返回；未登录访问前端业务路由跳转登录页，通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:41:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6ecb3903dc2fa312cb39fcadae326737",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1027,13 +1027,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：系统仅内置管理员账号 15088889999（249970706），无普通医护与患者账号，无法构造跨角色越权；代码核查见接口仅校验登录态、未按数据归属过滤，越权风险已在规则类用例中记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cde16255aaa875dfaae3ed1578bf09d6",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1055,13 +1055,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "27f9aaef506ebf4fe8523babdb19f305",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1083,13 +1083,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3018e5dbe9e514c48873dcb1c28b1940",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1111,13 +1111,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行 50 条操作日志抽查，系统目前仅记录登录与少量业务日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a8e007f04445190c3bfa4ea25f32e77e",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1139,13 +1139,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：仅在本机 Windows 桌面浏览器验证接口与页面，未覆盖 Chrome 与 Edge 多版本分辨率矩阵。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8b8f19fdeec6199480cafc78c6771642",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1166,14 +1166,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-01",
-      "status": "未通过",
-      "actual": "验收未达成：名称与名额校验、剩余名额计算、报名与取消报名、重复报名拦截、下线不可见均未实现；实测接口 POST /activeInfo/queryByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "fdc5eba7f3321a4c947955043a18de61",
-      "bugId": "575"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-040",
@@ -1193,14 +1193,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-02",
-      "status": "未通过",
-      "actual": "验收未达成：名称与名额校验、剩余名额计算、报名与取消报名、重复报名拦截、下线不可见均未实现；实测接口 POST /activeInfo/queryByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8abd9081a4683ec6944940eef9fcc4b1",
-      "bugId": "576"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-041",
@@ -1220,14 +1220,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-03",
-      "status": "未通过",
-      "actual": "验收未达成：名称与名额校验、剩余名额计算、报名与取消报名、重复报名拦截、下线不可见均未实现；实测接口 POST /activeInfo/queryByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7c06f940fa4c39949c1dc5af708805cd",
-      "bugId": "577"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-042",
@@ -1247,14 +1247,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-04",
-      "status": "未通过",
-      "actual": "验收未达成：名称与名额校验、剩余名额计算、报名与取消报名、重复报名拦截、下线不可见均未实现；实测接口 POST /activeInfo/queryByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "65aa2edd93c8539e72e3e6647302afd6",
-      "bugId": "578"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-043",
@@ -1274,14 +1274,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-05",
-      "status": "未通过",
-      "actual": "验收未达成：名称与名额校验、剩余名额计算、报名与取消报名、重复报名拦截、下线不可见均未实现；实测接口 POST /activeInfo/queryByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "943a9c99af31dc20019e2bd89e53ece7",
-      "bugId": "579"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-044",
@@ -1301,14 +1301,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-06",
-      "status": "未通过",
-      "actual": "验收未达成：名称与名额校验、剩余名额计算、报名与取消报名、重复报名拦截、下线不可见均未实现；实测接口 POST /activeInfo/queryByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5ac241a77c9f894f49a7e1f6ba4bfd99",
-      "bugId": "580"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-045",
@@ -1329,14 +1329,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-ACT-01",
-      "status": "未通过",
-      "actual": "规则未落实：公益活动规则未在接口层落实（无报名模型、无名额计算、无时间校验、无状态流转）；对照规则「活动名称必填，长度 2-40 字符；活动时间必填…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e4afc335ce8b5e40dae729b6c68da992",
-      "bugId": "581"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-046",
@@ -1357,14 +1357,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-ACT-02",
-      "status": "未通过",
-      "actual": "规则未落实：公益活动规则未在接口层落实（无报名模型、无名额计算、无时间校验、无状态流转）；对照规则「活动状态取报名中、已满、已下线、已结束四值；已满…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f2a6d56325765ab5646f7cc33c4adecf",
-      "bugId": "582"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-047",
@@ -1385,14 +1385,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-ACT-03",
-      "status": "未通过",
-      "actual": "规则未落实：公益活动规则未在接口层落实（无报名模型、无名额计算、无时间校验、无状态流转）；对照规则「活动下线后患者端不可见、不可报名，历史报名记录保…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "77a4294e1521544078810473aa820f6e",
-      "bugId": "583"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-048",
@@ -1413,14 +1413,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-ACT-04",
-      "status": "未通过",
-      "actual": "规则未落实：公益活动规则未在接口层落实（无报名模型、无名额计算、无时间校验、无状态流转）；对照规则「剩余名额等于活动名额减去有效报名数；报名成功名额…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:42:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1ff2a19ae33b26d017835df8770d81b4",
-      "bugId": "584"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-049",
@@ -1441,14 +1441,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-ACT-05",
-      "status": "未通过",
-      "actual": "规则未落实：公益活动规则未在接口层落实（无报名模型、无名额计算、无时间校验、无状态流转）；对照规则「患者仅可报名状态为报名中且剩余名额大于 0 的活…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ab3ea9cd7d9209c6575cb27a441bf8a9",
-      "bugId": "585"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-050",
@@ -1469,14 +1469,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-ACT-06",
-      "status": "未通过",
-      "actual": "规则未落实：公益活动规则未在接口层落实（无报名模型、无名额计算、无时间校验、无状态流转）；对照规则「取消报名仅限本人操作，取消后报名状态变为已取消并…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "21b5065c2bdacef4e282998021251b47",
-      "bugId": "586"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-051",
@@ -1497,14 +1497,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-ACT-07",
-      "status": "未通过",
-      "actual": "规则未落实：公益活动规则未在接口层落实（无报名模型、无名额计算、无时间校验、无状态流转）；对照规则「活动名额修改不得小于当前有效报名数；活动已有报名…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4c0a4b035b83ea80173516bc8ffe596e",
-      "bugId": "587"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-052",
@@ -1525,14 +1525,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-ACT-08",
-      "status": "未通过",
-      "actual": "规则未落实：公益活动规则未在接口层落实（无报名模型、无名额计算、无时间校验、无状态流转）；对照规则「报名记录不可删除，误操作按逻辑删除处理并保留审计…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "aa82fd46822e0708320e3aa480b63f22",
-      "bugId": "588"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-053",
@@ -1553,14 +1553,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-ACT-09",
-      "status": "未通过",
-      "actual": "规则未落实：公益活动规则未在接口层落实（无报名模型、无名额计算、无时间校验、无状态流转）；对照规则「仅科室负责人可发布、编辑与下线活动；患者可报名与…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c16ff4d698555683fb7d182009641a3e",
-      "bugId": "589"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-ACT-054",
@@ -1581,14 +1581,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-ACT-10",
-      "status": "未通过",
-      "actual": "规则未落实：公益活动规则未在接口层落实（无报名模型、无名额计算、无时间校验、无状态流转）；对照规则「活动发布、编辑、下线、报名与取消报名均写入操作日…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:43:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2d59408aa8bf93ee3a88ab0e31ac7a53",
-      "bugId": "590"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     }
   ],
   "qualityGate": [

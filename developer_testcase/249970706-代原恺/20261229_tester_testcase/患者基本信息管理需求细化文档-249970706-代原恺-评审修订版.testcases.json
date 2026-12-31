@@ -30,13 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PAT-01",
-      "status": "通过",
-      "actual": "管理员登录后调用 POST /basePatientInfo/page 返回 success=true、total=0、data=[]；queryPatientByPage 返回 totalCount=0、list=[]，库内患者档案 0 条。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4f7b0cbb16dca00d73c8d0d5a4b46e93",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -60,13 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-PAT-01",
-      "status": "通过",
-      "actual": "默认分页加载：管理员登录后调用 POST /basePatientInfo/page 返回 success=true、total=0、data=[]；queryPatientByPage 返回 totalCount=0、list=[]，库内患者档案 0 条。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "88197800552993661d93cd0555313de2",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -90,13 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-PAT-01",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 name、patientName、date，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b5b1b7aa59d901cf65cc448584abc5a1",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -121,14 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PAT-02",
-      "status": "未通过",
-      "actual": "POST /basePatientInfo/save 直接写入 base_patient_info，未做手机号全局唯一、APPID 唯一、年龄 0-120 与手机号格式校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "766c0686f53f5383be95d8ab749b5548",
-      "bugId": "109"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-005",
@@ -151,14 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-PAT-02",
-      "status": "未通过",
-      "actual": "POST /basePatientInfo/save 未校验 name、sex、age、phoneNumber 必填，空值可保存成功，无逐字段提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b9d547a573eba09758428451bd1c7557",
-      "bugId": "110"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-006",
@@ -181,14 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-PAT-02",
-      "status": "未通过",
-      "actual": "年龄未限定 0-120 整数，手机号未按 11 位规则校验，住址无 100 字符上限，非法与超长值直接入库。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6790ac79492fdf2b24dea3714482adf9",
-      "bugId": "111"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-007",
@@ -211,14 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-PAT-02",
-      "status": "未通过",
-      "actual": "save 无幂等与防重，连续提交生成两条患者档案。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:03:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2a6812d3b2f9a145aa1b959111e9e339",
-      "bugId": "112"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-008",
@@ -242,14 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PAT-03",
-      "status": "未通过",
-      "actual": "POST /basePatientInfo/updateUserInfo 直接更新字段，手机号改为已存在号码不触发合并提示与冲突校验。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8fc72279ce48e9022a4e41528b286d20",
-      "bugId": "113"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-009",
@@ -272,14 +272,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-PAT-03",
-      "status": "未通过",
-      "actual": "POST /basePatientInfo/save 未校验 name、sex、age、phoneNumber 必填，空值可保存成功，无逐字段提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "59618f5483dd7d89561d89fde7c9f791",
-      "bugId": "114"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-010",
@@ -302,14 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-PAT-03",
-      "status": "未通过",
-      "actual": "年龄未限定 0-120 整数，手机号未按 11 位规则校验，住址无 100 字符上限，非法与超长值直接入库。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f55789cb645e664354d2b58fe8d6ca43",
-      "bugId": "115"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-011",
@@ -332,14 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-PAT-03",
-      "status": "未通过",
-      "actual": "save 无幂等与防重，连续提交生成两条患者档案。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5551483be2e3a2679e11224e715a93f3",
-      "bugId": "116"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-012",
@@ -363,14 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PAT-04",
-      "status": "未通过",
-      "actual": "无合并入口与合并逻辑，手机号重复时直接生成第二条患者档案，未归并家属、随访任务与留言，无合并日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "54ee95f860a98dafc34c9e71df60ab6c",
-      "bugId": "117"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-013",
@@ -394,14 +394,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PAT-05",
-      "status": "未通过",
-      "actual": "GET /basePatientInfo/detail/{id} 返回手机号原文未脱敏，身份证号字段缺失。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "9a902cf9290b87e044890685fc2ac2ef",
-      "bugId": "118"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-014",
@@ -425,14 +425,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PAT-06",
-      "status": "未通过",
-      "actual": "base_patient_info 无状态字段与启停接口，停用后不可被新随访任务引用的约束未实现。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6e3231393fdc57097b8086d679d81183",
-      "bugId": "119"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-015",
@@ -455,13 +455,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-PAT-06",
-      "status": "跳过",
-      "actual": "患者档案无启停状态字段与启停接口，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "fb35b89c4cb51dba147d69281c013456",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -485,14 +485,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-PAT-06",
-      "status": "未通过",
-      "actual": "remove/{id} 为物理删除，非逻辑删除，删除后患者不可查且无二次确认。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0835de7191ca158e15a3b1da91a6a5b6",
-      "bugId": "120"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-017",
@@ -516,14 +516,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PAT-07",
-      "status": "未通过",
-      "actual": "POST /basePatientInfo/remove/{id} 直接删除患者记录，非逻辑删除，关联家属与随访未做保留处理。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e23e75621c994a9e6b83666de4d32bf2",
-      "bugId": "121"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-018",
@@ -546,13 +546,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-PAT-07",
-      "status": "跳过",
-      "actual": "患者档案无启停状态字段与启停接口，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f13633da14a58828eb1f5f657fb0cb5f",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -576,14 +576,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-PAT-07",
-      "status": "未通过",
-      "actual": "remove/{id} 为物理删除，非逻辑删除，删除后患者不可查且无二次确认。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cb37ac01b1aee2e595f43b5a8a387699",
-      "bugId": "122"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-020",
@@ -607,14 +607,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PAT-08",
-      "status": "未通过",
-      "actual": "无患者清单导出接口与导出入口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1f68190927eb894310dcb31fa23f4060",
-      "bugId": "123"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-021",
@@ -637,14 +637,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-PAT-08",
-      "status": "未通过",
-      "actual": "无患者清单导出接口与导出入口。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "afb28d1a4d1e6c16f4ae4289b52c17db",
-      "bugId": "124"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-022",
@@ -667,13 +667,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-PAT-08",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 name、patientName、date，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:04:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "bc075d026d84dfd1593cc055586925d1",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -698,14 +698,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PAT-09",
-      "status": "未通过",
-      "actual": "save 未校验手机号与 APPID 唯一，重复提交生成重复患者档案，无合并确认提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "dd6449a5f0a9ee9586b7796ce6b5c4ae",
-      "bugId": "125"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-024",
@@ -728,14 +728,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "POST /basePatientInfo/save 未校验 name、sex、age、phoneNumber 必填，空值可保存成功，无逐字段提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "eb824973aef44ebbb66f59bf36bc374a",
-      "bugId": "126"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-025",
@@ -758,14 +758,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "手机号与 APPID 均无唯一校验，重复手机号提交生成第二条档案，未弹出合并确认提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2cb10bb09d0c0c211b7623a9e55c603b",
-      "bugId": "127"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-026",
@@ -788,14 +788,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "手机号与 APPID 均无唯一校验，重复手机号提交生成第二条档案，未弹出合并确认提示。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e612d19a593840a31545288e5aef7b95",
-      "bugId": "128"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-027",
@@ -818,14 +818,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "年龄未限定 0-120 整数，手机号未按 11 位规则校验，住址无 100 字符上限，非法与超长值直接入库。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "08b390af28868ff58e95ffce43664c40",
-      "bugId": "129"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-028",
@@ -848,14 +848,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "接口仅校验登录态，未按绑定关系与科室归属限制患者数据，任意登录账号可按 id 读写他人患者档案。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2be3724e69c9167b639e10049708829f",
-      "bugId": "130"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-029",
@@ -878,14 +878,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "save 未校验科室归属，无效科室可直接写入。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4ce66111a9aa3b52c7f176086280d8fd",
-      "bugId": "131"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-030",
@@ -908,14 +908,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "save 无幂等与防重，连续提交生成两条患者档案。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3626e81412862c963acfc5dde82c4a90",
-      "bugId": "132"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-031",
@@ -938,14 +938,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无合并事务与合并日志，原档案字段不补齐、冲突字段不保留。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e3e42457b9d0c8398cc600e6bf05636c",
-      "bugId": "133"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-032",
@@ -967,13 +967,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未携带令牌调用 POST /basePatientInfo/page 返回 {\"success\":false,\"code\":\"LOGIN_ERROR\",\"message\":\"token为空\"}，业务数据未返回；未登录访问前端业务路由跳转登录页，通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "01ce78142b5461cb5ef78e5ff4543b9a",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -996,13 +996,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：系统仅内置管理员账号 15088889999（249970706），无普通医护与患者账号，无法构造跨角色越权；代码核查见接口仅校验登录态、未按数据归属过滤，越权风险已在规则类用例中记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7afd1a128783c201cca7cee5f8188a9d",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1024,13 +1024,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ee06560e90415d20479fc9e7a68ca308",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1052,13 +1052,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "31cf04427766b80d66a665150718759b",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1080,13 +1080,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行 50 条操作日志抽查，系统目前仅记录登录与少量业务日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e7ddef6071ba83a3c2f7ae609825d921",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1108,13 +1108,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：仅在本机 Windows 桌面浏览器验证接口与页面，未覆盖 Chrome 与 Edge 多版本分辨率矩阵。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:05:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b2bb6791ea162a5f33931e1be386ef56",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1135,14 +1135,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PAT-01",
-      "status": "未通过",
-      "actual": "验收未达成：手机号合并、唯一校验、年龄与手机号格式校验、脱敏展示均未实现；实测接口 POST /basePatientInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "00f3e8dfb42225cc5dd1171797b5d059",
-      "bugId": "134"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-039",
@@ -1162,14 +1162,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PAT-02",
-      "status": "未通过",
-      "actual": "验收未达成：手机号合并、唯一校验、年龄与手机号格式校验、脱敏展示均未实现；实测接口 POST /basePatientInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cb21314e86b427df76dfad41daec3978",
-      "bugId": "135"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-040",
@@ -1189,14 +1189,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PAT-03",
-      "status": "未通过",
-      "actual": "验收未达成：手机号合并、唯一校验、年龄与手机号格式校验、脱敏展示均未实现；实测接口 POST /basePatientInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "271a2b606b4c83277577b9006eecb6c0",
-      "bugId": "136"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-041",
@@ -1216,14 +1216,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PAT-04",
-      "status": "未通过",
-      "actual": "验收未达成：手机号合并、唯一校验、年龄与手机号格式校验、脱敏展示均未实现；实测接口 POST /basePatientInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "90692f77295a6b53167f34caf16a0ee3",
-      "bugId": "137"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-042",
@@ -1243,14 +1243,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PAT-05",
-      "status": "未通过",
-      "actual": "验收未达成：手机号合并、唯一校验、年龄与手机号格式校验、脱敏展示均未实现；实测接口 POST /basePatientInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "fd5d33f3fd3517573037a4dbc255246d",
-      "bugId": "138"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-043",
@@ -1270,14 +1270,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PAT-06",
-      "status": "未通过",
-      "actual": "验收未达成：手机号合并、唯一校验、年龄与手机号格式校验、脱敏展示均未实现；实测接口 POST /basePatientInfo/page。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c07005efb9218391f6a67f02095fafee",
-      "bugId": "139"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-044",
@@ -1298,14 +1298,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PAT-01",
-      "status": "未通过",
-      "actual": "规则未落实：患者档案规则未在接口层落实（无合并、无唯一校验、无停用状态、物理删除）；对照规则「患者手机号在全局范围唯一，提交已存在手机号时弹出…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "caede4cf6f497f9056a05e43265f727b",
-      "bugId": "140"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-045",
@@ -1326,14 +1326,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PAT-02",
-      "status": "未通过",
-      "actual": "规则未落实：患者档案规则未在接口层落实（无合并、无唯一校验、无停用状态、物理删除）；对照规则「选择合并时，在一个事务内将新表单家属、随访任务与…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e5445809a0997913a3ab90b139aa8418",
-      "bugId": "141"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-046",
@@ -1354,14 +1354,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PAT-03",
-      "status": "未通过",
-      "actual": "规则未落实：患者档案规则未在接口层落实（无合并、无唯一校验、无停用状态、物理删除）；对照规则「APPID 在全局范围唯一，重复时阻止保存并提示…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "452a9269d5e50db6c4395cfa57e0b379",
-      "bugId": "142"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-047",
@@ -1382,14 +1382,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PAT-04",
-      "status": "未通过",
-      "actual": "规则未落实：患者档案规则未在接口层落实（无合并、无唯一校验、无停用状态、物理删除）；对照规则「姓名、性别、年龄、病种、手机号为必填；年龄取 0…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4b1d0ddcb2a0f6c2acf1b076a4563772",
-      "bugId": "143"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-048",
@@ -1410,14 +1410,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PAT-05",
-      "status": "未通过",
-      "actual": "规则未落实：患者档案规则未在接口层落实（无合并、无唯一校验、无停用状态、物理删除）；对照规则「患者档案仅可由本人、主责医护与本科室负责人查看完…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "75239189a979757bf9298e525a0311c7",
-      "bugId": "144"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-049",
@@ -1438,14 +1438,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PAT-06",
-      "status": "未通过",
-      "actual": "规则未落实：患者档案规则未在接口层落实（无合并、无唯一校验、无停用状态、物理删除）；对照规则「患者档案停用后不可被新建随访计划与随访任务选择；…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "74ec9153f548a0ab6fd727c1656ee427",
-      "bugId": "145"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-050",
@@ -1466,14 +1466,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PAT-07",
-      "status": "未通过",
-      "actual": "规则未落实：患者档案规则未在接口层落实（无合并、无唯一校验、无停用状态、物理删除）；对照规则「患者档案删除采用逻辑删除，删除后列表默认不展示，…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6bd4830af22ad8ead3eb64de1e7d00bb",
-      "bugId": "146"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-051",
@@ -1494,14 +1494,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PAT-08",
-      "status": "未通过",
-      "actual": "规则未落实：患者档案规则未在接口层落实（无合并、无唯一校验、无停用状态、物理删除）；对照规则「手机号与身份证号在页面、列表、导出与接口返回中脱…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "167125f8b16fddb5feefbbaa7f57fa79",
-      "bugId": "147"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-052",
@@ -1522,14 +1522,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PAT-09",
-      "status": "未通过",
-      "actual": "规则未落实：患者档案规则未在接口层落实（无合并、无唯一校验、无停用状态、物理删除）；对照规则「年龄、姓名、住址字段超出长度或格式非法时阻止保存…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:06:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "dfc4102cbc54cec18f0ea65a439059d1",
-      "bugId": "148"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PAT-053",
@@ -1550,14 +1550,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PAT-10",
-      "status": "未通过",
-      "actual": "规则未落实：患者档案规则未在接口层落实（无合并、无唯一校验、无停用状态、物理删除）；对照规则「建档、编辑、合并、停用、删除均写入操作日志，日志…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 09:07:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "96e86991a5412824b875c74d378946b5",
-      "bugId": "149"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     }
   ],
   "qualityGate": [

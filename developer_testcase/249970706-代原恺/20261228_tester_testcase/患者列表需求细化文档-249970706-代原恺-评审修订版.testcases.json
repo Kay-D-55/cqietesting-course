@@ -30,13 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PLT-01",
-      "status": "通过",
-      "actual": "管理员登录后调用 POST /basePatientInfo/queryPatientByPage（currentPage=1、pageSize=5）返回 success=true、totalCount=0、list=[]；POST /basePatientInfo/page 返回 total=0、data=[]，库内患者档案 0 条，无绑定关系数据。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "479a22fb9c32e57ac5cba587e95c3a1a",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -60,13 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-PLT-01",
-      "status": "通过",
-      "actual": "默认分页加载：管理员登录后调用 POST /basePatientInfo/queryPatientByPage（currentPage=1、pageSize=5）返回 success=true、totalCount=0、list=[]；POST /basePatientInfo/page 返回 total=0、data=[]，库内患者档案 0 条，无绑定关系数据。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "52baba51ffe5658ae51afa6a0e835d23",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -90,13 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-PLT-01",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 patientName、diseaseType、followUpStatus，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1cd49f829604be8319786a941d1e3c29",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -120,13 +120,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-PLT-01",
-      "status": "跳过",
-      "actual": "无绑定关系状态与启停接口，绑定与解绑的状态流转无法验证，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "af78a43dca6de36ac009c14910895e2e",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -150,14 +150,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-PLT-01",
-      "status": "未通过",
-      "actual": "解除绑定无接口与逻辑删除字段，历史随访记录保留口径无法验证。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f48ff77185b6db59895f8f6688da66c1",
-      "bugId": "870"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-006",
@@ -181,14 +181,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PLT-02",
-      "status": "未通过",
-      "actual": "queryPatientByPage 仅返回患者基本信息字段，无当前随访节点、随访状态、计划随访日期与最近随访时间。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "1dde2fe8aba5b7918e16fa654d5253f3",
-      "bugId": "871"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-007",
@@ -211,13 +211,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-PLT-02",
-      "status": "跳过",
-      "actual": "无绑定关系状态与启停接口，绑定与解绑的状态流转无法验证，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3fccf199627e1b5d11c7837452fcc1ff",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -241,14 +241,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-PLT-02",
-      "status": "未通过",
-      "actual": "解除绑定无接口与逻辑删除字段，历史随访记录保留口径无法验证。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "3215428e6c3bc0937ac33fb7bae85474",
-      "bugId": "872"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-009",
@@ -272,14 +272,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PLT-03",
-      "status": "未通过",
-      "actual": "无计划随访日与逾期天数计算，没有红色「逾期」标记字段。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "374e7294034691aaca5c11e2caf557e5",
-      "bugId": "873"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-010",
@@ -303,14 +303,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PLT-04",
-      "status": "未通过",
-      "actual": "无超过 14 天未随访的失访候选计算与筛选条件。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e5e186077262462537795418c40ad084",
-      "bugId": "874"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-011",
@@ -333,14 +333,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-PLT-04",
-      "status": "未通过",
-      "actual": "无超过 14 天未随访的失访候选计算与筛选条件。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b90f01f3194923aa331cc1f80a8f2bc2",
-      "bugId": "875"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-012",
@@ -363,13 +363,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-PLT-04",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 patientName、diseaseType、followUpStatus，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "843d7936b2c46dfb45d87be44877144e",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -394,14 +394,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PLT-05",
-      "status": "未通过",
-      "actual": "列表默认按创建时间倒序，无按随访状态与计划随访日期排序，无每页 10 条默认值。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:07:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ed2a362c8f85cdd613fa94621ee36cb6",
-      "bugId": "876"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-014",
@@ -424,14 +424,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-PLT-05",
-      "status": "未通过",
-      "actual": "列表默认按创建时间倒序，无按随访状态与计划随访日期排序，无每页 10 条默认值。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "223f09efd14e98ff3f4f9afe002c81f6",
-      "bugId": "877"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-015",
@@ -454,13 +454,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-PLT-05",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 patientName、diseaseType、followUpStatus，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "491653a18712e989e59e511a5e29f78b",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -484,13 +484,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-PLT-05",
-      "status": "跳过",
-      "actual": "无绑定关系状态与启停接口，绑定与解绑的状态流转无法验证，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "5557f4a23d0961eca9e27c0522a77cd9",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -514,14 +514,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-PLT-05",
-      "status": "未通过",
-      "actual": "解除绑定无接口与逻辑删除字段，历史随访记录保留口径无法验证。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "dfa62cb3018134d6ff3230309ab35f99",
-      "bugId": "878"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-018",
@@ -545,14 +545,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PLT-06",
-      "status": "未通过",
-      "actual": "queryPatientByPage 按当前登录用户返回数据，但仅校验登录态，未按主责与协同绑定关系过滤，无绑定表。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "33ba8b911a367bbdfbe28d0af59a87ca",
-      "bugId": "879"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-019",
@@ -575,14 +575,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-PLT-06",
-      "status": "未通过",
-      "actual": "queryPatientByPage 按当前登录用户返回数据，但仅校验登录态，未按主责与协同绑定关系过滤，无绑定表。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7415b164c8a828fb05b248731cec56b4",
-      "bugId": "880"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-020",
@@ -605,13 +605,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-PLT-06",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 patientName、diseaseType、followUpStatus，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f2802afbed7cacb35a2a90f3d2881ae3",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -636,14 +636,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PLT-07",
-      "status": "未通过",
-      "actual": "无患者随访清单导出接口与导出文件。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a1e1bc14aba2fd70365bbbedb260d191",
-      "bugId": "881"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-022",
@@ -666,14 +666,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-PLT-07",
-      "status": "未通过",
-      "actual": "无患者随访清单导出接口与导出文件。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e35ee0d5dd8eabeaa6af3bdf44af41c6",
-      "bugId": "882"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-023",
@@ -696,13 +696,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-PLT-07",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 patientName、diseaseType、followUpStatus，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "79387295262ac6962f4e1b6668040ab2",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -727,14 +727,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PLT-08",
-      "status": "未通过",
-      "actual": "无患者与医护绑定表与绑定、解绑接口，queryPatientByPage 仅按登录用户过滤，无协同医护。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "251e3bd50e383034964f1aabbf5c93bc",
-      "bugId": "883"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-025",
@@ -757,14 +757,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-PLT-08",
-      "status": "未通过",
-      "actual": "无患者绑定保存接口，绑定未选择患者或主责医护时的必填校验无法执行。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "67772c5dc6835f0f03d5630ee9c82c8d",
-      "bugId": "884"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-026",
@@ -787,14 +787,14 @@
         "列表条数不变"
       ],
       "trace": "F-PLT-08",
-      "status": "未通过",
-      "actual": "列表筛选未校验日期格式与姓名长度，非法日期格式返回 totalCount=0 而不提示格式要求。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ede80456f8d16538a6fdd69b66fb21e7",
-      "bugId": "885"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-027",
@@ -817,14 +817,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-PLT-08",
-      "status": "未通过",
-      "actual": "绑定保存无幂等键与防重，连续点击无法验证仅生成 1 条绑定记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "fa25c29fba1cdee9a17044ec40ee2442",
-      "bugId": "886"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-028",
@@ -848,14 +848,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-PLT-09",
-      "status": "未通过",
-      "actual": "库内患者 0 条时返回 totalCount=0、list=[]，无空状态文案与引导字段。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:08:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8044c0e6777411f60320a969dde52f6b",
-      "bugId": "887"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-029",
@@ -878,14 +878,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-PLT-09",
-      "status": "未通过",
-      "actual": "库内患者 0 条时返回 totalCount=0、list=[]，无空状态文案与引导字段。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d814cc1b0aee1219b37894d0db536c94",
-      "bugId": "888"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-030",
@@ -908,13 +908,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-PLT-09",
-      "status": "跳过",
-      "actual": "本轮跳过：库内可用数据有限，未构造多条件组合数据；查询 DTO 支持字段 patientName、diseaseType、followUpStatus，组合筛选列入回归。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "475b9f9eca38588aaf773697f25780ee",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -938,13 +938,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-PLT-09",
-      "status": "跳过",
-      "actual": "无绑定关系状态与启停接口，绑定与解绑的状态流转无法验证，本轮跳过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cc96bdfbda2774bdf3350a1d7882b661",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -968,14 +968,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-PLT-09",
-      "status": "未通过",
-      "actual": "解除绑定无接口与逻辑删除字段，历史随访记录保留口径无法验证。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "40f96f53f6fbdb52fe17383132fd7938",
-      "bugId": "889"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-033",
@@ -998,14 +998,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无患者绑定保存接口，绑定未选择患者或主责医护时的必填校验无法执行。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "ab0100bd477fec33e7facca2415a09b8",
-      "bugId": "890"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-034",
@@ -1028,14 +1028,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无患者绑定关系表与绑定接口，主责与协同医护上限 5 人无法验证。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "e0de8282cdd8c3e7ea131f02a3500e9d",
-      "bugId": "891"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-035",
@@ -1058,14 +1058,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "列表筛选未校验日期格式与姓名长度，非法日期格式返回 totalCount=0 而不提示格式要求。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "003add611dd059125eba6cf331612b09",
-      "bugId": "892"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-036",
@@ -1088,14 +1088,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "接口仅校验登录令牌，未按绑定关系与科室归属隔离，护士可按条件查询他人患者，未返回 403。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "38f4f0d05867bde7338f1ca28c1f59b9",
-      "bugId": "893"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-037",
@@ -1118,14 +1118,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无患者绑定关系表与绑定接口，主责与协同医护上限 5 人无法验证。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "69fdd8e83817316de144c52ef57bb9b4",
-      "bugId": "894"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-038",
@@ -1148,14 +1148,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "绑定保存无幂等键与防重，连续点击无法验证仅生成 1 条绑定记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "285acc476d2391f4f33cfb3856aefbf9",
-      "bugId": "895"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-039",
@@ -1178,14 +1178,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无患者绑定关系表与绑定接口，主责与协同医护上限 5 人无法验证。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2acab21e86f68acb47eefda38bb24d99",
-      "bugId": "896"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-040",
@@ -1208,14 +1208,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "异常场景「查询无结果（姓名、病种与状态组合筛选无匹配）」：患者列表规则未在接口层落实（无计划随访日与状态字段、无绑定表、无隔离与逾期计算）（POST /basePatientInfo/queryPatientByPage）。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "a5dc251a7d311b166d35b40ba9c82317",
-      "bugId": "897"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-041",
@@ -1237,13 +1237,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未携带令牌调用 POST /basePatientInfo/queryPatientByPage 返回 {\"success\":false,\"code\":\"LOGIN_ERROR\",\"message\":\"token为空\"}，业务数据未返回；未登录访问前端业务路由跳转登录页，通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "188b003b3d317985e16d49aa42eed11e",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1266,13 +1266,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "本轮跳过：系统仅内置管理员账号 15088889999（249970706），无普通医护与患者账号，无法构造跨角色越权；代码核查见接口仅校验登录态、未按数据归属过滤，越权风险已在规则类用例中记录。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "4fd2f86920e0aa01500dbc8329250dca",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1294,13 +1294,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:09:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "2be1179ff5ce78e910610ed2366cef66",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1322,13 +1322,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行压测，无 200 并发、10 万条数据测试环境。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "da03587f10ce003abb34c2ffdeb4978f",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1350,13 +1350,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：未执行 50 条操作日志抽查，系统目前仅记录登录与少量业务日志。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "811ac23e428c0a4ce00f3a0843605cca",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1378,13 +1378,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "本轮跳过：仅在本机 Windows 桌面浏览器验证接口与页面，未覆盖 Chrome 与 Edge 多版本分辨率矩阵。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "b758db932095c9dddf706654cc2ca321",
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
       "bugId": ""
     },
     {
@@ -1405,14 +1405,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PLT-01",
-      "status": "未通过",
-      "actual": "验收未达成：随访概况字段、逾期与失访计算、绑定关系与数据隔离、导出与空状态提示均未实现；实测接口 POST /basePatientInfo/queryPatientByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "cae468713b07e4877ef2e478e2400cf6",
-      "bugId": "898"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-048",
@@ -1432,14 +1432,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PLT-02",
-      "status": "未通过",
-      "actual": "验收未达成：随访概况字段、逾期与失访计算、绑定关系与数据隔离、导出与空状态提示均未实现；实测接口 POST /basePatientInfo/queryPatientByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:16",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "7f57c4828ce9ec1f923a4ea8425b8d28",
-      "bugId": "899"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-049",
@@ -1459,14 +1459,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PLT-03",
-      "status": "未通过",
-      "actual": "验收未达成：随访概况字段、逾期与失访计算、绑定关系与数据隔离、导出与空状态提示均未实现；实测接口 POST /basePatientInfo/queryPatientByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:20",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "618d3ad32f25dcad5bd283fc6d176fb7",
-      "bugId": "900"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-050",
@@ -1486,14 +1486,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PLT-04",
-      "status": "未通过",
-      "actual": "验收未达成：随访概况字段、逾期与失访计算、绑定关系与数据隔离、导出与空状态提示均未实现；实测接口 POST /basePatientInfo/queryPatientByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:24",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "adcf793eab8a3754866e0560dd9da073",
-      "bugId": "901"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-051",
@@ -1513,14 +1513,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PLT-05",
-      "status": "未通过",
-      "actual": "验收未达成：随访概况字段、逾期与失访计算、绑定关系与数据隔离、导出与空状态提示均未实现；实测接口 POST /basePatientInfo/queryPatientByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:28",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "338e45d3e97835cbb40f24a5593c0662",
-      "bugId": "902"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-052",
@@ -1540,14 +1540,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PLT-06",
-      "status": "未通过",
-      "actual": "验收未达成：随访概况字段、逾期与失访计算、绑定关系与数据隔离、导出与空状态提示均未实现；实测接口 POST /basePatientInfo/queryPatientByPage。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:32",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8c723d5b0a9b47455229f0e002401a0f",
-      "bugId": "903"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-053",
@@ -1568,14 +1568,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PLT-01",
-      "status": "未通过",
-      "actual": "规则未落实：患者列表规则未在接口层落实（无计划随访日与状态字段、无绑定表、无隔离与逾期计算）；对照规则「患者列表仅展示当前登录医护名下已绑定患者；科室负…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:36",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "f815756b28100e9a50976cf38c97ac8d",
-      "bugId": "904"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-054",
@@ -1596,14 +1596,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PLT-02",
-      "status": "未通过",
-      "actual": "规则未落实：患者列表规则未在接口层落实（无计划随访日与状态字段、无绑定表、无隔离与逾期计算）；对照规则「列表字段含姓名、病种、手术日期、当前随访节点与随…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:40",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "544b2fb7c5cea37ea761ca338b47f6f8",
-      "bugId": "905"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-055",
@@ -1624,14 +1624,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PLT-03",
-      "status": "未通过",
-      "actual": "规则未落实：患者列表规则未在接口层落实（无计划随访日与状态字段、无绑定表、无隔离与逾期计算）；对照规则「支持姓名模糊、病种与随访状态三项筛选；无匹配时展…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:44",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "0f48aa189d7afd408bad790831046d5d",
-      "bugId": "906"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-056",
@@ -1652,14 +1652,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PLT-04",
-      "status": "未通过",
-      "actual": "规则未落实：患者列表规则未在接口层落实（无计划随访日与状态字段、无绑定表、无隔离与逾期计算）；对照规则「逾期口径：超过计划随访日 3 天未完成随访标记红…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:48",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "6ac2433a8fbc9f2fa29806b57a402c09",
-      "bugId": "907"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-057",
@@ -1680,14 +1680,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PLT-05",
-      "status": "未通过",
-      "actual": "规则未落实：患者列表规则未在接口层落实（无计划随访日与状态字段、无绑定表、无隔离与逾期计算）；对照规则「失访候选口径：超过计划随访日 14 天未完成随访…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:52",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "d1398fb7e08bb76e13e988a73e5e8058",
-      "bugId": "908"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-058",
@@ -1708,14 +1708,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PLT-06",
-      "status": "未通过",
-      "actual": "规则未落实：患者列表规则未在接口层落实（无计划随访日与状态字段、无绑定表、无隔离与逾期计算）；对照规则「患者与医护绑定为多对多关系，同一患者最多 1 名…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:10:56",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "c536c22ff4447d089aeee3713a475183",
-      "bugId": "909"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-059",
@@ -1736,14 +1736,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PLT-07",
-      "status": "未通过",
-      "actual": "规则未落实：患者列表规则未在接口层落实（无计划随访日与状态字段、无绑定表、无隔离与逾期计算）；对照规则「患者绑定、解除协同绑定与导出均写操作日志，日志留…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:11:00",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8b1de980bd72d129e5e9a30217bd5151",
-      "bugId": "910"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-060",
@@ -1764,14 +1764,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PLT-08",
-      "status": "未通过",
-      "actual": "规则未落实：患者列表规则未在接口层落实（无计划随访日与状态字段、无绑定表、无隔离与逾期计算）；对照规则「仅科室负责人与主责医护可维护绑定关系；其他账号越…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:11:04",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "8a5a3d6a28bf8701531d4de2a0cba171",
-      "bugId": "911"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-061",
@@ -1792,14 +1792,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PLT-09",
-      "status": "未通过",
-      "actual": "规则未落实：患者列表规则未在接口层落实（无计划随访日与状态字段、无绑定表、无隔离与逾期计算）；对照规则「导出患者清单按当前筛选条件输出，手机号脱敏展示前…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:11:08",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "33e646f54c3e5c35e0009bf18277b9e6",
-      "bugId": "912"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     },
     {
       "id": "TC-PLT-062",
@@ -1820,14 +1820,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-PLT-10",
-      "status": "未通过",
-      "actual": "规则未落实：患者列表规则未在接口层落实（无计划随访日与状态字段、无绑定表、无隔离与逾期计算）；对照规则「患者档案停用后列表标注「已停用」且不可新建随访任…」核对未通过。",
-      "executor": "代原恺",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
       "studentId": "249970706",
-      "executedAt": "2026-12-31 10:11:12",
-      "deviceId": "0BAF-114A-BCA9-0AEF",
-      "signature": "87627b09230582572fb7c6f62bf4c7b5",
-      "bugId": "913"
+      "executedAt": "",
+      "deviceId": "",
+      "signature": "",
+      "bugId": ""
     }
   ],
   "qualityGate": [
